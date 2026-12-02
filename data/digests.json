@@ -11,6 +11,473 @@
   },
   "digests": [
     {
+      "id": "2026-12-02",
+      "label": "12月2日 · 周三",
+      "coverage": "过去约 24–48 小时（上海时区）",
+      "summary": "巴菲特去世，享年96岁；黄仁勋在国会山接受闭门问询；广电总局部署微短剧专项治理八项举措；A股12月1日回落，两市成交缩量超4200亿。",
+      "categories": [
+        {
+          "id": "tech",
+          "heading": "科技与 AI",
+          "stories": [
+            {
+              "id": "nrta-short-drama-campaign",
+              "title": "广电总局部署微短剧专项治理，八方面举措盯住低俗与套路化",
+              "excerpt": "新华社12月1日报道，国家广播电视总局1日在京召开微短剧专项治理推进会，部署八个方面重点治理举措，针对流量至上、过度娱乐化、内容低俗化同质化和格调不高等问题。八项举措包括：纠治拜金炫富、不良婚恋、渲染暴力、封建糟粕等有害低俗内容，强化榜单、推荐流、剧场页治理；大幅降低「霸总」「重生」「逆袭」「甜宠」「穿越」等题材占比，推荐算法不得优先推送、加权加热；儿童类微短剧提级审核并建立健全「未成年人模式」；年底前全量取消「看剧送现金」功能、加大休息提醒频次；个人上传必须走专门入口、全量纳入审核；落实「凡播必审」「全量人审」；开展平台播出合规核查；专项治理期间可通报批评、暂停节目更新。\n\n据广电总局微信公众号消息（IT之家12月2日转述），会议称今年以来全网下线有害低俗微短剧19.5万部次，清理各类同质化作品28万部次，清理有害低俗引流素材95.9万余条、不良弹幕评论4400余万条。抖音（红果短剧）、腾讯、快手等平台企业负责人在会上发言，爱奇艺、优酷、哔哩哔哩等平台负责人参会。会议还提出加快制定《微短剧发展管理办法》实施细则。专项治理期间，广电总局官网开设投诉举报入口，并组建观众、专家、媒体等观察团。上述数字均按广电总局微信公众号口径。",
+              "type": "文章",
+              "source": "新华网、中新网、IT之家",
+              "date": "12-02",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "微短剧专项治理剑指“流量至上”",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261202/5f6ea4b0d229482c9df8e306875549b7/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "广电总局部署微短剧专项治理 切实解决低俗化等问题",
+                  "site": "中新网",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-02/10741034.shtml",
+                  "lang": "zh"
+                },
+                {
+                  "title": "广电总局部署微短剧专项治理：切实解决流量至上、过度娱乐化、内容低俗化同质化、格调不高等问题",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/035/392.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "deepseek-deepinfer-ascend",
+              "title": "DeepSeek 开源昇腾平台生产级推理代码 DeepInfer",
+              "excerpt": "IT之家12月1日消息，DeepSeek当日宣布正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码，开源版本对核心算子、通信与内存管理、推理流程与任务调度等做了系统优化。\n\nDeepSeek 官方表示，基于本次已完成的优化，DeepInfer 在华为昇腾平台上实现了「全球第一梯队的低延迟和经济性」——这是公司的自我表述，不是第三方评测结论——并在生产环境中承接了 DeepSeek V4.1 Flash 的大规模用户流量。官方给出的线上运行数据（昇腾 950DT-PC16 UBL128 机型）为：平均 98K Tokens 输入长度下，P50 首字时延 277ms，单流输出速度 138Tokens/s，折合每卡每小时收入 118 元（按闲时价格）。DeepSeek 称希望通过开源全套源代码，帮助更多团队加快在国产算力上的部署和优化。",
+              "type": "文章",
+              "source": "IT之家、GitHub",
+              "date": "12-02",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/035/314.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "DeepInfer",
+                  "site": "GitHub",
+                  "href": "https://github.com/deepseek-ai/DeepInfer",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "tiangang-satellite-launch",
+              "title": "力箭一号遥十七火箭海上发射，送天罡系统01组卫星入轨",
+              "excerpt": "新华社广东阳江12月1日电（李国利、李宸），12月1日9时49分，我国太原卫星发射中心在广东阳江附近海域使用力箭一号遥十七运载火箭，成功将天罡系统01组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-02",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "我国成功发射天罡系统01组卫星",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261201/b068596d8c43420f9fa47209644e813a/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "huang-house-closed-interview-dec1",
+              "title": "黄仁勋国会山闭门问询：开场陈述称英伟达遵守所有相关法规",
+              "excerpt": "美东时间12月1日（周二），英伟达CEO黄仁勋在华盛顿国会山出席美国众议院外交事务委员会和中国问题特别委员会的闭门、有转录问询。据CNBC等媒体报道，他在问询前散发的开场陈述中表示，相信英伟达遵守了所有适用的出口管制和国家安全法律，没有向任何他认为会转运芯片到中国的客户出售受限芯片，就他所知 Megaspeed 没有把芯片转运到中国，他也不认为自己曾向黄乐（Alice Huang）提供敏感或机密信息，并不认为她是中国情报人员。他还在陈述中承认「在个人生活中犯了严重错误」。据BBC中文，他将于周四出席参议院银行委员会听证会，这将是他首次公开在国会作证，目前尚未举行。",
+              "type": "文章",
+              "source": "财新网、BBC中文、CNBC、BBC、The Verge",
+              "date": "12-02",
+              "region": "global",
+              "bodyZh": "美东时间12月1日（周二），英伟达CEO黄仁勋在华盛顿国会山出席美国众议院外交事务委员会和中国问题特别委员会的闭门、有转录的问询。这场问询是事先安排、当天举行的，不是公开听证；目前也没有公布完整证词，更没有形成任何问询结论。外界能看到的内容，主要来自他问询前散发的开场陈述，以及多家媒体对这场闭门会议的报道。\n\n据CNBC称，这份开场陈述共五页。黄仁勋在陈述中表示，他相信英伟达遵守了所有适用的出口管制和国家安全法律；英伟达没有向任何他认为会把芯片转运至中国的客户出售受限芯片；就他所知，Megaspeed 没有把芯片转运到中国；他也不认为自己曾向黄乐（Alice Huang）提供过有关英伟达或其他事情的敏感、机密信息。他同时表示，不认为黄乐是中国情报人员或间谍，并且从未收到美国政府关于她的防御性情报通报。\n\n这些内容属于当事人自己在开场陈述中的说法，不是监管机构或第三方调查的结论。多家英文媒体援引了这段表述；财新12月2日的报道同样援引开场陈述称，黄仁勋表示相信英伟达遵守所有适用的美国出口管制和国家安全法律，也未向被英伟达认为会转运芯片的客户出售受限芯片。\n\n开场陈述里他还谈到个人生活，承认「在个人生活中犯了严重错误」，称自己对妻子不忠，伤害了妻子、孩子和家人，希望他们能够愈合。\n\n相关背景此前已见诸报道，不是本次问询的新结论：黄仁勋上月因婚外情等报道被迫辞职后又复职；黄乐是英伟达新加坡客户 Megaspeed 的前高管，被指与中国情报部门有关；中国方面否认针对黄仁勋的间谍指控，称其为「毫无根据的猜测」（BBC）。\n\n按BBC中文的说法，黄仁勋之后还将于周四出席参议院银行委员会的听证会，这将是他首次公开在国会作证，截至发稿这场公开听证尚未举行。特朗普对开场陈述的评价是听起来「非常真实」，并称「假设一切没问题，我们得让他回去干活」——这是总统的表态，同样不是调查结论。",
+              "links": [
+                {
+                  "title": "黄仁勋接受9小时美众议院闭门质询 称英伟达遵守所有美国相关法规",
+                  "site": "财新网",
+                  "href": "https://international.caixin.com/2026-12-02/102510705.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "黄仁勋涉“中国间谍”争议，赴国会接受质询",
+                  "site": "BBC中文",
+                  "href": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/simp",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+                  "lang": "en"
+                },
+                {
+                  "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+                  "lang": "en"
+                },
+                {
+                  "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+                  "site": "The Verge",
+                  "href": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "cerebras-nvidia-inference",
+              "title": "Cerebras 与英伟达合作做拆分式推理，股价收盘涨17%",
+              "excerpt": "Cerebras 与英伟达12月1日在华盛顿宣布多年战略合作，把英伟达加速计算和 Dynamo 推理软件与 Cerebras 晶圆级引擎结合起来，用于拆分式（disaggregated）推理、加速智能体。按官方新闻稿，初始方案由英伟达 GB300 NVL72 负责提示/prefill 处理，Cerebras CS-3 负责 token 生成，由英伟达 Dynamo 协调；该方案将于今年内在 Cerebras Cloud 上线，客户数据中心的部署也已开始，2027年路线图包括英伟达 Vera Rubin NVL72 以及 Cerebras CS-4 和 CS-5。\n\nCNBC 报道称，Cerebras 股价周二收盘大涨17%。报道说合作面向开发者和 AI 推理市场，意在加快智能体类工作、改善响应时间，数据中心运营商可按需求灵活分配英伟达 GPU。",
+              "type": "文章",
+              "source": "Cerebras、CNBC",
+              "date": "12-02",
+              "region": "global",
+              "links": [
+                {
+                  "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+                  "site": "Cerebras",
+                  "href": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference",
+                  "lang": "en"
+                },
+                {
+                  "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "meta-muse-charm",
+              "title": "Meta 的 AI 硬件 Muse Charm 定价299美元，绑一年 Verizon 5G",
+              "excerpt": "CNBC 报道，Meta 周二宣布 Muse Charm 售价299美元，并在美国捆绑一年免费的 Verizon 5G 无线服务，用户可通过公司的 Muse AI 代理应用和网站下单。CNBC 称这是一款手持、类似蜂鸣器的装置，由CEO马克·扎克伯格在今年9月的 Connect 大会上公布。\n\nThe Verge（12月1日，Jay Peters）称该设备现在就可以通过向 Muse AI 代理下单，兼容 iPhone 和 Android，附带12个月 Verizon 5G，便于离开手机或未连 Wi-Fi 时使用；续航最长约24小时，有前置和后置摄像头，防护等级 IP54。据彭博，周四将在 Meta 门店发售（The Verge 转述）。",
+              "type": "文章",
+              "source": "CNBC、The Verge",
+              "date": "12-02",
+              "region": "global",
+              "links": [
+                {
+                  "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+                  "lang": "en"
+                },
+                {
+                  "title": "Muse Charm launches this week, and it’s going on sale today",
+                  "site": "The Verge",
+                  "href": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "markets",
+          "heading": "财经与市场",
+          "stories": [
+            {
+              "id": "a-share-close-dec1",
+              "title": "12月1日A股集体收跌，创业板指跌2.88%，成交缩量超4200亿",
+              "excerpt": "新华财经北京12月1日电（胡晨曦），A股三大指数12月1日全天低开调整、集体下跌，沪深两市成交额1.9万亿，较上一个交易日缩量4242亿。截至收盘，沪指报3653.22点，跌幅0.58%，成交8873亿元；深证成指报11001.46点，跌幅1.37%，成交10123亿元；创业板指报2469.09点，跌幅2.88%，成交5092亿元；科创综指报1546.94点，跌幅2.74%。\n\n盘面上，稀土永磁午后拉升，北方稀土、中国稀土、盛和资源等多股涨停；房地产逆势走强，万科A、华远控股、新大正涨停；MLCC、合成生物等方向活跃。下跌方面，AI漫剧概念下挫，华是科技跌超10%，家电走低，九阳股份跌停。财联社称全市场超3900只个股下跌，科创50指数跌超3%。这是12月1日（周二）的收盘行情。",
+              "type": "文章",
+              "source": "新华财经、财联社",
+              "date": "12-02",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "收评：创业板指震荡调整跌2.88% 稀土永磁板块逆势上涨",
+                  "site": "新华财经",
+                  "href": "https://www.cnfin.com/gs-lb/detail/20261201/4502789_1.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "收评：创业板指震荡调整跌2.88% 沪深两市成交额萎缩超4200亿",
+                  "site": "财联社",
+                  "href": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c30200208nu",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "pboc-reverse-repo-interbank-rate",
+              "title": "央行开展13970亿元隔夜逆回购，同业活期利率降至约1.25%",
+              "excerpt": "中新网12月1日援引中国人民银行网站消息，央行12月1日以固定利率、数量招标方式开展13970亿元隔夜逆回购操作，全额满足了一级交易商需求。新华财经债市日报显示，操作利率1.25%，投标量、中标量均为13970亿元；当日10835亿元逆回购到期，据此计算单日净投放3135亿元。\n\n央广网12月1日报道，从当天起非银金融机构同业活期存款利率由1.4%左右下调至1.25%左右，幅度约15个基点，除金融基础设施机构参考超额存款准备金利率0.35%定价外，与央行隔夜逆回购操作利率持平。报道称此次调整与2024年12月起实施的两项自律倡议、以及央行今年11月将主要政策利率换锚至隔夜逆回购有关。邮储银行研究员娄飞鹏认为，货币基金、现金管理类理财持有的同业活期收益可能随之下移一个小台阶，投资者应降低收益预期——这是专家建议，不是官方保证。",
+              "type": "文章",
+              "source": "中新网、新华财经、央广网",
+              "date": "12-02",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "12月1日央行开展13970亿元隔夜逆回购操作",
+                  "site": "中新网",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-01/10740401.shtml",
+                  "lang": "zh"
+                },
+                {
+                  "title": "债市日报：12月1日",
+                  "site": "新华财经",
+                  "href": "https://www.cnfin.com/yw-lb/detail/20261201/4502803_1.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "同业活期存款利率从12月1日起降至1.25%，畅通利率传导机制",
+                  "site": "央广网",
+                  "href": "https://finance.cnr.cn/txcj/20261201/t20261201_527889186.shtml",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "auto-sales-november",
+              "title": "11月车企销量陆续出炉：比亚迪50.02万辆，小米继续超5万",
+              "excerpt": "IT之家12月1日消息，11月汽车销量、交付数据陆续公布。比亚迪官方称11月销售500,170辆，海外乘用车及皮卡销售超17万辆，1—11月累计销售4,121,914辆；品牌海报显示王朝|海洋427,512辆、方程豹50,258辆、腾势15,044辆、仰望273辆。参考产销快报，比亚迪11月新能源汽车产量500,229辆，去年同期为474,175辆。\n\nIT之家汇总的其他车企：上汽集团439,097辆，吉利汽车控股312,237辆，零跑汽车111,823辆并称连续5个月月销超10万辆，小米汽车交付量继续保持超50,000辆水平；蔚来、小鹏、理想11月分别为34,323辆、60,041辆、45,250辆，其中小鹏创单月新高、同比增长63%；鸿蒙智行交付38,343辆。IT之家在文中提醒，交付和销量统计口径不一，数据仅供参考；小米仅公布「超5万」，按5万排序不代表真实排名。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-02",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "比亚迪 11 月各品牌销量公布：共售 500,170 辆汽车，海外乘用车及皮卡超 17 万辆",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/035/308.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "2026 年 11 月汽车销量 / 交付榜出炉：比亚迪重回 50 万辆稳居榜首，小米月销继续保持 5 万辆",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/035/353.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "warren-buffett-dies",
+              "title": "巴菲特去世，享年96岁",
+              "excerpt": "伯克希尔·哈撒韦公司12月1日在奥马哈发布公告，名誉董事长沃伦·巴菲特当日平静离世，享年96岁，公司董事会及领导层向他的家人、朋友、同事和他激励过的数百万人致哀。董事会主席霍华德·巴菲特说，家庭失去了一位父亲、祖父、曾祖父，并提到父亲在2026年9月卸任董事长时说过「公司已经交到可靠的人手中」。公告称，首席执行官格雷格·阿贝尔的悼词附于公告，伯克希尔和巴菲特家族将在下一届年度股东大会上纪念他的一生。\n\n阿贝尔的悼词提到，巴菲特1930年生于奥马哈，1965年接手当时陷入困境的新英格兰纺织厂伯克希尔，商业上只有一位合伙人查理·芒格。新华社快讯称，美国知名投资人沃伦·巴菲特12月1日逝世，享年96岁。财联社称他是全球最富有、最受尊敬的投资者之一，也是知名慈善家，积累了约1600亿美元个人财富（财联社表述）。去世日期为当地时间12月1日。",
+              "type": "文章",
+              "source": "伯克希尔·哈撒韦、新华网、财联社、IT之家、CNBC",
+              "date": "12-02",
+              "region": "global",
+              "featured": true,
+              "links": [
+                {
+                  "title": "新华社快讯：美国知名投资人沃伦·巴菲特逝世",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261202/79b96657a97f420ebd4f7e4663d0fac2/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "沃伦·巴菲特去世 享年96岁",
+                  "site": "财联社",
+                  "href": "https://www.cls.cn/detail/2550189",
+                  "lang": "zh"
+                },
+                {
+                  "title": "股神巴菲特去世，享年 96 岁",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/035/390.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
+                  "site": "Berkshire Hathaway",
+                  "href": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+                  "lang": "en"
+                },
+                {
+                  "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "us-stocks-dec1",
+              "title": "美股12月1日收涨，纳指涨1.31%，AI 相关股票被重新买入",
+              "excerpt": "新华社纽约12月1日电，纽约股市三大股指1日显著上涨。截至收盘，道琼斯工业平均指数上涨111.60点，收于50935.33点，涨幅0.22%；标准普尔500种股票指数上涨59.47点，收于7404.2点，涨幅0.81%；纳斯达克综合指数上涨320.84点，收于24800.05点，涨幅1.31%。标普500十一大板块六涨五跌，工业板块和科技板块分别以1.76%和1.66%领涨，医疗板块和必需消费品板块分别以1.46%和1.04%领跌。\n\nCNBC 报道称，交易员重新买入与人工智能相关的股票，英伟达涨约3%，AMD 涨8%，美光约6%，Palantir 涨7%。CNBC 还报道10年期美债收益率升破5%，最新报5.06%，上行逾13个基点（新华社通稿未提及收益率）。以上为美东时间12月1日周二收盘。",
+              "type": "文章",
+              "source": "新华网、CNBC",
+              "date": "12-02",
+              "region": "global",
+              "links": [
+                {
+                  "title": "纽约股市三大股指1日显著上涨",
+                  "site": "新华网",
+                  "href": "http://www.news.cn/20261202/71dff2acc71e471699444f6d8f6d3a7e/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "us-job-openings-october",
+              "title": "美国10月职位空缺升至774万，为2024年5月以来最高",
+              "excerpt": "CNBC 12月1日报道，美国劳工统计局当天公布的职位空缺与劳动力周转调查（JOLTS）显示，10月职位空缺增加21.4万个，至774万，为2024年5月以来最高。空缺增加很大程度上来自金融相关岗位，增加16.1万个；报道同时提到招聘实际有所下降。\n\n同篇报道还提到，11月 ISM 制造业指数为55.4，变化不大、仍处扩张——这是另一项数据，与 JOLTS 分开看。",
+              "type": "文章",
+              "source": "CNBC",
+              "date": "12-02",
+              "region": "global",
+              "links": [
+                {
+                  "title": "Job openings increased by 214,000 in October to 7.74 million, the highest total since May 2024",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "general",
+          "heading": "综合热点",
+          "stories": [
+            {
+              "id": "xi-kim-talks",
+              "title": "习近平同金正恩会谈，欢迎仪式与欢迎宴会同日举行",
+              "excerpt": "新华社12月1日报道，12月1日下午，中共中央总书记、国家主席习近平在北京人民大会堂同来华进行国事访问的朝鲜劳动党总书记、国务委员长金正恩举行会谈。会谈前，习近平和夫人彭丽媛在人民大会堂北大厅为金正恩和夫人李雪主举行欢迎仪式，军乐团奏中朝两国国歌，天安门广场鸣放礼炮21响，金正恩在习近平陪同下检阅中国人民解放军仪仗队并观看分列式；当晚，习近平和彭丽媛在金色大厅为金正恩夫妇举行欢迎宴会，并共同观看文艺演出。蔡奇、王毅等参加上述活动。\n\n据通稿，习近平指出今年是中朝关系史上具有特殊重要意义的标志性年份，6月他对朝鲜进行国事访问并达成一系列重要共识，金正恩短时间内两次访华，双方互派高级别团组纪念《中朝友好合作互助条约》签订65周年；他强调中方高度重视中朝传统友好的坚定立场不会改变，对金正恩领导朝鲜社会主义事业的坚定支持不会改变，维护双方共同利益和良好战略环境的坚定决心不会改变，并表示要推进跨境基础设施建设，推动中朝经贸关系健康稳定发展。金正恩表示将把发展朝中关系作为最坚定的战略选择和对外关系的第一战略事业，提到新鸭绿江大桥顺利开通、经贸和教育文化等合作取得进展，并表示朝方坚定支持一个中国政策。公开通稿未提及半岛无核化或朝美关系。",
+              "type": "文章",
+              "source": "中国政府网、新华网",
+              "date": "12-02",
+              "region": "cn",
+              "featured": true,
+              "links": [
+                {
+                  "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+                  "site": "中国政府网",
+                  "href": "https://www.gov.cn/yaowen/liebiao/202612/content_7087749.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261201/68ae7f325d604080a9d4136271f84a1a/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "visa-waiver-extended-2028",
+              "title": "对法国等49国单方面免签政策延长至2028年底",
+              "excerpt": "新华社北京12月1日电（董雪、冯歆然），外交部发言人毛宁1日在例行记者会上表示，为进一步扩大高水平对外开放、持续便利中外人员往来，中方决定将对法国等49国单方面免签政策延长至2028年12月31日，具体信息请关注外交部领事司和中国驻外使领馆发布的信息。中国驻沙特大使馆12月1日通知称，延期至2028年12月31日24时，上述国家持普通护照人员来华经商、旅游观光、探亲访友、交流访问、过境不超过30天可免办签证入境，不符合免签条件的仍需在入境前办妥签证。\n\n名单包括法国、德国、意大利、西班牙、荷兰、澳大利亚、新西兰、韩国、日本、俄罗斯、英国、加拿大等49国。领事直通车《单方面免签政策常见问题解答》（新华网转载）称，中方对文莱持普通护照人员的免签政策未设施行期限，对其余49国的政策施行至2028年12月31日；来华工作、学习、采访报道等人员不属于免签范围，建议携带邀请函、机票酒店订单等与来华事由相符的证明材料。",
+              "type": "文章",
+              "source": "新华网、中国驻沙特大使馆",
+              "date": "12-02",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "中方决定将对49国单免政策延长至2028年12月31日",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261201/4c53427d021045f49766174fafbce2ce/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "关于延长单方面免签政策的通知",
+                  "site": "中国驻沙特大使馆",
+                  "href": "https://sa.china-embassy.gov.cn/lsfw/lsbtz/202612/t20261201_12070881.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "单方面免签政策常见问题解答",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261201/43a554f4792945c088576064e7897026/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "chinese-cuisine-unesco",
+              "title": "「中餐」列入联合国教科文组织人类非遗代表作名录",
+              "excerpt": "新华社厦门12月1日电（徐壮、许雪毅），12月1日，我国申报的「中餐——中国人关于食物烹饪及享用的知识和实践」在福建厦门召开的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会上通过评审，列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有46个项目列入联合国教科文组织非物质文化遗产名录、名册。\n\n通稿称，「中餐」是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践，融汇于一日三餐，贯穿人生仪礼、传统节庆和日常社交。文化和旅游部官网同日发布内容与新华社通稿一致。",
+              "type": "文章",
+              "source": "新华网、文化和旅游部",
+              "date": "12-02",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "“中餐”申遗成功",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261201/53fe7a1a3cfb4c4f9d8250c37a52f0e2/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "“中餐——中国人关于食物烹饪及享用的知识和实践”列入联合国教科文组织人类非物质文化遗产代表作名录",
+                  "site": "文化和旅游部",
+                  "href": "https://www.mct.gov.cn/whzx/whyw/202612/t20261201_967823.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "el-salvador-mass-trial",
+              "title": "萨尔瓦多开审560多名「第18街帮」涉嫌成员",
+              "excerpt": "BBC 报道，萨尔瓦多开始对「第18街帮」（Barrio 18）560多名涉嫌成员进行大规模集体审判，他们被控2012年以来的14,000多起涉嫌犯罪，包括杀人和勒索等。BBC 称，许多被告已被关押多年，既未被起诉，也未被出示证据；这是萨尔瓦多今年第二场此类大规模审判，联合国专家批评大规模集体审判「损害辩方权利和无罪推定」。\n\n开庭时成排囚犯剃光头、身着白色制服、手脚戴铐。检察官 Max Muñoz 此前表示，470多名被告在押，约90人缺席受审；多数嫌疑人通过视频连线，从 Tecoluca 的大型监狱出庭。AFP 援引 Muñoz 称，被告还被控叛乱。萨尔瓦多自2022年3月以来处于有争议的紧急状态，政府称针对帮派后谋杀率大幅下降，人权组织则认为这导致任意拘留。",
+              "type": "文章",
+              "source": "BBC",
+              "date": "12-02",
+              "region": "global",
+              "links": [
+                {
+                  "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "mauritania-migrant-boat",
+              "title": "一艘驶往西班牙的移民船在毛里塔尼亚附近倾覆，至少224人死亡",
+              "excerpt": "BBC 12月1日报道（记者 Simi Jolaoso），塞内加尔官员告诉 BBC，一艘从塞内加尔驶往西班牙的移民船在毛里塔尼亚附近海域倾覆，至少224人死亡。船只从沿海城镇 Bargny 出发，在毛里塔尼亚城市努瓦迪布（Nouadhibou）附近倾覆。Bargny 市长办公室官员 Babacar Seck 说，船上395人中只有171人幸存，这场悲剧让该镇许多家庭陷入哀悼。\n\nBBC 称，这是通往西班牙加那利群岛的危险大西洋移民路线上一系列造成数百人死亡的悲剧之一。",
+              "type": "文章",
+              "source": "BBC",
+              "date": "12-02",
+              "region": "global",
+              "links": [
+                {
+                  "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "russia-ukraine-cherkasy-bridge",
+              "title": "俄军日间大规模袭击乌克兰，击中切尔卡瑟附近关键桥梁",
+              "excerpt": "BBC 报道（记者 Laura Gozzi），俄罗斯周二对乌克兰发动大规模日间袭击，打击了中部切尔卡瑟（Cherkasy）市附近一座关键桥梁。总统泽连斯基表示，俄方在乌克兰各地使用了4枚弹道导弹、36枚巡航导弹以及多达100架无人机。基辅当地部门称，仅在基辅就有5人死亡、54人受伤，基辅州另有一名男子死亡。\n\n泽连斯基当天早些时候曾警告首都可能遇袭，当局因此封桥限制交通。英国首相安迪·伯纳姆说，英国驻基辅大使官邸也被俄袭弹片击中，所有工作人员均安全。BBC 称，这座桥连接切尔卡瑟右岸与左岸的 Blahodatne 村，是第聂伯河上最大的通道之一。泽连斯基称俄方目标是继续打击乌克兰的物流和城市交通网络。",
+              "type": "文章",
+              "source": "BBC",
+              "date": "12-02",
+              "region": "global",
+              "links": [
+                {
+                  "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-01",
       "label": "12月1日 · 周二",
       "coverage": "过去约 24–48 小时（上海时区）",
