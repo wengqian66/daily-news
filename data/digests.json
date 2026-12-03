@@ -11,6 +11,485 @@
   },
   "digests": [
     {
+      "id": "2026-12-03",
+      "label": "12月3日 · 周四",
+      "coverage": "过去约 24–48 小时（上海时区）",
+      "summary": "黄仁勋国会闭门问询的后续仍在发酵，参议院公开听证要等今晚才开；联合国报告称中国首次迈入“极高人类发展水平”；A股三大指数收涨，鸿蒙终端设备数破 1.03 亿台。",
+      "categories": [
+        {
+          "id": "tech",
+          "heading": "科技与 AI",
+          "stories": [
+            {
+              "id": "humanoid-ethics-standard",
+              "title": "我国拟制定人形机器人伦理强制性国标，12月3日起公示",
+              "excerpt": "据新华社12月2日报道，工业和信息化部12月2日发布公示，就《人形机器人 伦理设计要求》强制性国家标准制修订计划项目公开征求意见，同时公示《人形机器人 电气安全要求》《人形机器人 机械安全要求》等8项强制性国标制修订计划。报道称，拟议标准意在给人形机器人全生命周期划定统一的伦理设计底线与技术管控体系，覆盖数据隐私、算法、人机交互、社会公平、责任追溯等环节。\n\n拟议的强制条款包括知情授权、私密场景自动防护、生物特征加密存储、数据限时清理、报废整机数据不可逆销毁；人机交互方面要求开机持续提示机器人身份、限制过度情感陪伴、亲密肢体交互需用户主动确认、配备情感模式一键关闭、禁止诱导用户产生情感依赖，设备还须绑定唯一不可篡改编码。IT之家12月2日转述央视新闻，内容一致。报道明确，这是立项征求意见，公示时间为12月3日至9日，不是已经发布实施的标准。",
+              "type": "文章",
+              "source": "新华网、中新网、IT之家",
+              "date": "12-03",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "我国拟制定标准规范人形机器人伦理设计要求",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/politics/20261202/b72b36502bad46bb888f47cfbda80132/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "我国拟制定标准规范人形机器人伦理设计要求",
+                  "site": "中新网",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml",
+                  "lang": "zh"
+                },
+                {
+                  "title": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/036/037.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "harmonyos-100-million",
+              "title": "华为称鸿蒙终端设备数突破 1.03 亿台",
+              "excerpt": "华为12月2日新闻稿称，截至12月2日，搭载HarmonyOS 5/6/7的终端设备数量已突破1.03亿台，鸿蒙生态物联网设备规模突破14.8亿，HarmonyOS注册开发者超过1200万，华为应用市场可获取的应用和元服务超过46万。当天华为在东莞举办“鸿蒙生态集体大功连表彰大会”，表彰61987名华为员工和9356名研发OD人员，并向合作伙伴、开发者和用户致谢。\n\n华为常务董事、终端BG董事长余承东在会上说：“鸿蒙的破局，要感谢所有的伙伴和开发者……鸿蒙生态的壮大，从来不是一蹴而就，而是无数人奋战在无数的小战场，一点一点汇聚起来的。”华为称已投入千亿元级资金推进研发和生态。IT之家12月3日报道，华为在海外发布题为《A Road Built Together》的发布会混剪视频，面向海外官宣鸿蒙终端设备数突破1亿，数字与官网一致。",
+              "type": "文章",
+              "source": "华为、IT之家",
+              "date": "12-03",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "鸿蒙终端设备数跨越1亿规模临界点，华为表彰七万余名公司及合作方员工",
+                  "site": "华为",
+                  "href": "https://www.huawei.com/cn/news/2026/12/harmonyos-collective-achievement-award",
+                  "lang": "zh"
+                },
+                {
+                  "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/036/049.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "dier-kuaizhou-launch",
+              "title": "快舟十一号遥十火箭成功发射迪迩六号、迪迩十一号",
+              "excerpt": "据新华社酒泉12月2日电（李国利、张艳），12月2日19时56分，我国在酒泉卫星发射中心使用快舟十一号遥十运载火箭，成功将迪迩六号、迪迩十一号空间试验器组合体发射升空，组合体顺利进入预定轨道，发射任务取得圆满成功。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-03",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "我国成功发射迪迩六号、迪迩十一号空间试验器组合体",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261202/10487bb9703a447e839197b087320495/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "China's Kuaizhou-11 rocket launches space experiment complex",
+                  "site": "新华网",
+                  "href": "https://english.news.cn/20261202/bada6f1622eb48d1902293beece2b5e4/c.html",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "huang-congress-followup",
+              "title": "黄仁勋国会问询后续：议员称其承认部分芯片被转运，公开听证今晚才开",
+              "featured": true,
+              "excerpt": "CNBC 12月2日报道，美国时间12月1日黄仁勋在国会山接受众议院外交事务委员会、对华特别委员会等闭门问询；该委员会资深成员、民主党众议员Gregory Meeks当晚在声明中称，黄仁勋在宣誓情况下“承认”他现在同意部分英伟达芯片曾被转运至中国。众议院外交事务委员会主席Brian Mast则对记者称，黄在国家安全与芯片交汇处存在“有意视而不见”。这些都是议员转述，不是已公布的逐字稿，也不是调查结论。\n\n12月2日，英伟达总法律顾问Tim Teter接受闭门问询，Mast称其证词在若干问题上与黄仁勋前一天说法矛盾。黄仁勋当天在华盛顿GTC大会上意外短暂现身。美国参议院银行委员会的公开听证定于美国东部时间12月3日10时（上海时间23时）举行，截稿时尚未开始。民主党参议员Warren、Wyden于12月2日致信黄仁勋，质询公司是否在联邦调查开始后改变会计口径；国务卿Rubio称英伟达已表示将全力配合相关调查（均据CNBC报道）。",
+              "bodyZh": "这条要分三层看：已经发生的闭门问询、议员事后转述，以及还没举行的公开听证。\n\n美国时间12月1日，黄仁勋在国会山接受众议院外交事务委员会、对华特别委员会等闭门问询。CNBC报道称持续约11小时（有议员转述为接近12小时，属媒体和议员说法）。众议院外交事务委员会资深成员、纽约州民主党众议员Meeks在当晚声明中称，黄仁勋在宣誓情况下“承认”他现在同意部分英伟达芯片曾被转运至中国，而他此前是否认转运的。众议院对华特别委员会主席Moolenaar称，黄不再坚持芯片走私是“假新闻”的说法。众议院外交事务委员会主席Mast对记者称，黄存在“有意视而不见”（willful blindness）；被问到与Megaspeed高管Alice Huang的关系时，最常听到的回答是“我不记得”“我不知道”。\n\n要和议员转述分开的是，黄仁勋事先散发的书面开场陈述仍称，英伟达“遵守了所有适用的出口管制和国家安全法律”，没有向任何它认为正在或将会把芯片转运到中国的客户出售受限制芯片，并称“据我所知，Megaspeed没有把芯片转运到中国”。这是书面陈述，不是已经公开的逐字答问。\n\n12月2日，英伟达总法律顾问Tim Teter接受闭门问询。Mast对记者说，Teter的证词在若干问题上与黄仁勋前一天的说法相矛盾，被问到是否如此时答“是的，绝对如此”；Mast与Moolenaar称Teter没有回避，也没有援引第五修正案。同日，黄仁勋在华盛顿GTC大会中途意外上台，说自己“大概两周没见到英伟达了”，约20分钟后离场。\n\n公开的那场还没开始：参议院银行委员会题为《保护美国AI优势：美国出口管制监督》的听证定于美国东部时间12月3日10时、即上海时间当晚23时举行，黄仁勋在证人名单上。截稿时尚未开始，还谈不上任何听证结论。商务部12月2日证实，部长Lutnick计划12月17日在该委员会公开作证。\n\n其他进展按媒体报道：国务卿Rubio 12月2日称，英伟达已向美国政府表示将全力配合任何关于芯片可能转运至中国的调查。民主党参议员Warren、Wyden 12月2日致信黄仁勋，质询公司在联邦调查人员2025年5月开始调查其与Megaspeed往来后是否改变会计口径，并要求12月14日前回复。芯片被转运一说仍属指控，尚无定论。",
+              "type": "文章",
+              "source": "财联社、CNBC、BBC",
+              "date": "12-03",
+              "region": "global",
+              "links": [
+                {
+                  "title": "黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周",
+                  "site": "财联社",
+                  "href": "https://www.cls.cn/detail/2551293",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+                  "lang": "en"
+                },
+                {
+                  "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+                  "lang": "en"
+                },
+                {
+                  "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+                  "lang": "en"
+                },
+                {
+                  "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+                  "lang": "en"
+                },
+                {
+                  "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+                  "lang": "en"
+                },
+                {
+                  "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "nvidia-kyber-galaxy-spacex",
+              "title": "英伟达联手 SpaceX，推出面向轨道数据中心的 Kyber Galaxy",
+              "excerpt": "英伟达在华盛顿GTC宣布与SpaceX合作推出面向轨道数据中心的太空计算平台Kyber Galaxy。官方新闻稿称，该系统把Vera Rubin NVL72算力做成航天合格、紧凑、无缆设计，连接72颗Rubin GPU和36颗Vera CPU，采用NVLink，具备抗辐射、单粒子翻转恢复和低放气材料，官方称与地面同等算力密度相比体积约为三分之一；计划与100%太阳能供电、部署在近地轨道的SpaceX卫星集成，用液冷回路和可展开辐射器向太空散热。\n\n马斯克在官方稿中说，随着Starship完全复用，把搭载超级算力的SpaceX Starmind卫星送入轨道将成为可能。CNBC 12月1日报道称系统将于明年随SpaceX发射；TechCrunch称英伟达预计2027年向客户提供、马斯克预计首批数据中心明年第三季度开始发射。",
+              "type": "文章",
+              "source": "英伟达、CNBC、The Verge",
+              "date": "12-03",
+              "region": "global",
+              "links": [
+                {
+                  "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+                  "site": "英伟达",
+                  "href": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+                  "lang": "en"
+                },
+                {
+                  "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+                  "lang": "en"
+                },
+                {
+                  "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+                  "site": "The Verge",
+                  "href": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+                  "lang": "en"
+                },
+                {
+                  "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+                  "site": "TechCrunch",
+                  "href": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "gemini-4-live",
+              "title": "谷歌发布 Gemini 4 Live 与 Live Translate：延迟大降",
+              "excerpt": "谷歌官方博客宣布推出Gemini 4 Live和Gemini 4 Live Translate。谷歌称，Gemini 4 Live相较上一代首音频输出延迟降低超过3倍，可选更高思考等级以改善多步推理，并为开发者增加定制语音复刻、主动视频和实时视觉响应；Gemini 4 Live Translate覆盖70多种语言，实时翻译启动时间接近减半，等待时长从3秒以上降到2秒以内，准确率提升并有自动回声消除。\n\n落地方面，两款模型在Google AI Studio和Gemini Live API推出，Gemini 4 Live已在Antigravity与Gemini App可用并向Search推送，Live Translate正向Google Translate和Google Meet推送，12月10日发售的内置Gemini智能眼镜将搭载相关能力。IT之家12月3日转述称初始延迟压至0.39秒、高思考模式下Tau Voice v2得分79.6%，这些数字仅见于该报道。",
+              "type": "文章",
+              "source": "谷歌、IT之家",
+              "date": "12-03",
+              "region": "global",
+              "links": [
+                {
+                  "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/036/051.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+                  "site": "谷歌",
+                  "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "markets",
+          "heading": "财经与市场",
+          "stories": [
+            {
+              "id": "a-share-close-dec2",
+              "title": "A股三大指数收涨，超3800只个股飘红",
+              "excerpt": "中新网12月2日（来源“中新经纬”）报道，2日A股三大指数午后拉涨后涨幅收窄，截至收盘沪指涨0.40%，深证成指涨0.55%，创业板指涨0.62%；报道称两市成交额约1.83万亿元，超3800只个股上涨。新华社英文12月2日报道，上证综指涨0.4%报3667.76点，深证成指涨0.55%报11062.43点；证券时报数据还显示创业板指报2484.30点。\n\n板块上，互联网、电脑硬件、软件、半导体、通信设备等上涨，AI安全、太空算力、AI算力、GPU、光通信等概念活跃；工程机械、汽车、石油化工、贵金属、保险等下跌，煤炭、稀土等概念下挫。",
+              "type": "文章",
+              "source": "中新网、新华社",
+              "date": "12-03",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "A股收评：超3800只个股飘红，三大指数集体收涨",
+                  "site": "中新网",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-02/10741358.shtml",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Chinese shares close higher Wednesday",
+                  "site": "新华网",
+                  "href": "https://english.news.cn/20261202/ccbf506ae305471098607dd47e35e8b8/c.html",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "pboc-reverse-repo-dec2",
+              "title": "央行12月2日开展7060亿元隔夜逆回购",
+              "excerpt": "中新网12月2日援引中国人民银行网站消息，央行当日以固定利率、数量招标方式开展7060亿元隔夜逆回购操作，全额满足一级交易商需求。财联社12月2日报道称，操作利率为1.25%。\n\n新华财经称，当日有13970亿元隔夜逆回购和5000亿元7天期逆回购到期，公开市场实现净回笼11910亿元；并称当天资金面整体宽松、短端利率下探，DR007跌破1.3%。",
+              "type": "文章",
+              "source": "中新网、财联社、新华财经",
+              "date": "12-03",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "12月2日央行开展7060亿元隔夜逆回购操作",
+                  "site": "中新网",
+                  "href": "https://www.chinanews.com/cj/2026/12-02/10741102.shtml",
+                  "lang": "zh"
+                },
+                {
+                  "title": "财联社12月2日电，央行今日进行7060亿元人民币隔夜逆回购操作，操作利率为1.25%。",
+                  "site": "财联社",
+                  "href": "https://www.cls.cn/detail/2550310",
+                  "lang": "zh"
+                },
+                {
+                  "title": "货币市场日报：12月2日",
+                  "site": "新华财经",
+                  "href": "https://www.cnfin.com/yw-lb/detail/20261202/4503578_1.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "a-share-nov-new-accounts",
+              "title": "A股11月新开户201.28万户，结束四连降",
+              "excerpt": "证券时报网12月2日报道，上交所数据显示，2026年11月A股新开户201.28万户，环比增长34.13%，较2025年11月的238.14万户下降15.48%；2026年累计新开户3063.93万户，同比增长23.35%。结构上，11月个人新开户199.68万户，机构1.6万户，报道称机构开户创年内新高。\n\n报道称，7月至10月新开户数分别为265.54万、239.73万、191.19万、150.06万户，10月为年内低点，11月结束四连降、重回200万上方。2025年全年新开户2743.69万户，2026年前11个月累计已超过这一水平。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-03",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "结束四连降！A股11月新开户201.28万户",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4363924.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "us-stocks-dec2",
+              "title": "美股涨跌不一，道指七连涨、英伟达跌3%",
+              "excerpt": "财联社12月3日报道，美东时间周三美股三大指数涨跌不一，AI概念股回落拖累纳指和标普小幅收跌，资金转向医疗、金融等板块，道指连续第七个交易日上涨。收盘标普500跌0.04%报7401.26点，纳指跌0.45%报24689.01点，道指涨0.63%报51257.32点，英伟达收跌3%。\n\n新华财经纽约12月2日电数字一致，并称英伟达跌3.16%收于每股151.72美元；标普11个板块七涨四跌，医疗涨1.68%、公用事业涨1.43%领涨，通信服务跌1.47%、科技跌0.93%领跌。财联社称10年期美债收益率连续第二个交易日维持在5%以上，纳斯达克金龙中国指数收涨0.73%报5358.70点。",
+              "type": "文章",
+              "source": "财联社、新华财经",
+              "date": "12-03",
+              "region": "global",
+              "links": [
+                {
+                  "title": "美股收盘：三大指数涨跌不一 道指豪取七连涨 英伟达跌3%",
+                  "site": "财联社",
+                  "href": "https://www.cls.cn/detail/2551337",
+                  "lang": "zh"
+                },
+                {
+                  "title": "【环球财经】市场消化近期涨幅 纽约股市三大股指2日涨跌不一",
+                  "site": "新华财经",
+                  "href": "https://www.cnfin.com/gs-lb/detail/20261203/4503660_1.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "salesforce-earnings",
+              "title": "Salesforce 业绩超预期，但指引偏弱、盘后跌约10%",
+              "excerpt": "CNBC 12月2日报道，Salesforce周三盘后股价下跌约10%，因当季指引低于分析师预期。公司业绩本身好于预期：调整后每股收益4.14美元，预期3.44美元；营收116.3亿美元，预期114.7亿美元，同比增长13%，季度截至10月31日。\n\nCNBC称，公司对第四财季的指引为每股收益3.39–3.41美元、营收121.4亿–122.9亿美元，意味着增长8%–10%，而LSEG分析师预期为每股3.55美元、营收123.4亿美元；自由现金流14.7亿美元，低于StreetAccount预期的19.4亿美元。公司当季完成36亿美元收购客服创业公司Fin，并宣布计划以56.6亿美元收购营销公司Braze。",
+              "type": "文章",
+              "source": "CNBC",
+              "date": "12-03",
+              "region": "global",
+              "links": [
+                {
+                  "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "adp-november-jobs",
+              "title": "ADP：美国11月私营部门新增就业7.6万",
+              "excerpt": "CNBC 12月2日报道，ADP数据显示美国11月私营企业就业增加7.6万人，高于向下修正后的10月6.7万人，比道琼斯共识预期多1000人。分行业看，教育和卫生服务增加4.0万，休闲酒店1.8万，金融活动1.3万，建筑1.2万；500人以上大企业仅增1.3万，地区上南部新增最多，为5.2万。\n\nADP首席经济学家Nela Richardson说：“The job market is following a familiar script, and in the short run that's a good thing. Longer term we'd like to see more dynamism in the labor market.”CNBC称，这份报告通常被视为周五劳工统计局非农数据的预览，华尔街共识预期非农增加8.6万人、失业率维持4.1%。ADP数据不是政府非农数据。",
+              "type": "文章",
+              "source": "CNBC",
+              "date": "12-03",
+              "region": "global",
+              "links": [
+                {
+                  "title": "Private companies added 76,000 jobs in November, close to expectations",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "general",
+          "heading": "综合热点",
+          "stories": [
+            {
+              "id": "china-hdi-very-high",
+              "title": "联合国报告：中国首次迈入“极高人类发展水平”",
+              "featured": true,
+              "excerpt": "据新华社联合国12月1日电（记者尚绪谦），联合国开发计划署12月1日发布《2026年人类发展报告》，显示2025年中国人类发展指数达到0.813，位列全球第74位，首次迈入“极高人类发展水平”。报告称，在1990年处于“低人类发展水平”的国家中，中国是首个迈入“极高人类发展水平”的国家，来自健康、教育和生活水平三个维度的长期稳定改善。\n\n开发计划署驻华代表李司帆在声明中说，中国首次迈入极高人类发展水平“是一个具有历史意义的里程碑”。同一份报告显示，除新冠疫情期间外，全球人类发展进程已放缓至历史最低点，2025年全球HDI仅上升0.001点；按当前速度，全球达到“极高人类发展水平”的时间将从2030年左右推迟到2060年左右。开发计划署中文新闻稿称，若计入二氧化碳排放和物质足迹，中国的“地球压力调整后人类发展指数”为0.652，比未调整前低19.8%。报告全球发布活动定于12月4日在德国波恩举行。",
+              "type": "文章",
+              "source": "新华网、联合国开发计划署",
+              "date": "12-03",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "联合国报告：中国首次迈入“极高人类发展水平”",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261202/5c123bad01e34c5c92e3f8ee26dc13b4/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "联合国开发计划署报告：中国首次迈入极高人类发展水平",
+                  "site": "联合国开发计划署",
+                  "href": "https://www.undp.org/zh/china/press-releases/lianheguokaifajihuashubaogaozhongguoshoucimairujigaorenleifazhanshuiping",
+                  "lang": "zh"
+                },
+                {
+                  "title": "联合国报告：全球人类发展进程放缓至历史最低点",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261202/44b409ca663142aab64d36e7db714e01/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "li-qiang-1plus10-dialogue",
+              "title": "李强在厦门同主要国际经济组织负责人举行“1+10”对话会",
+              "excerpt": "据新华社厦门12月2日电（记者邹伟、伍岳），国务院总理李强12月2日在厦门同主要国际经济组织负责人举行“1+10”对话会。出席者包括新开发银行行长罗塞芙、世行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃、世贸组织总干事伊维拉、联合国贸发会议代理秘书长马雷诺、经合组织秘书长科尔曼、国际清算银行总经理德科斯、亚投行行长邹加怡等。\n\n李强谈到世界经济的三个深层次问题：结构改革缓慢拖累增长，技术壁垒增多加剧发展鸿沟，资本过度集中积聚系统性风险。他称中国对世界经济的贡献正从“规模与数量”向“质量与效益”跃升，并用“超级买家”“超级卖家”“创新大国”概括，强调无论外部环境如何变化，中国经济融入世界、与世界共同发展的决心不变。与会负责人高度评价中国高质量发展，愿在贸易、金融、人工智能、绿色转型、脱贫等领域加强合作。",
+              "type": "文章",
+              "source": "新华网、中国政府网、外交部",
+              "date": "12-03",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/politics/20261202/6535049fe778416691a4e9c31581f10b/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
+                  "site": "中国政府网",
+                  "href": "https://www.gov.cn/yaowen/liebiao/202612/content_7087805.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
+                  "site": "外交部",
+                  "href": "https://www.mfa.gov.cn/wjdt_674879/gjldrhd_674881/202612/t20261202_12071524.shtml",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "basic-education-opinions",
+              "title": "中办国办印发意见：深入推进基础教育高质量发展",
+              "excerpt": "中国政府网发布《中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见》，文首写明“经党中央、国务院同意”。意见提出，到2030年九年义务教育优质均衡水平显著提升，免费教育范围稳步扩大，普通高中学位供给持续增加；到2035年，公平优质、充满活力、中国特色、世界领先的高质量基础教育体系全面建成。\n\n已核要点包括：始终将学生身心健康放在首位；统筹推进“双减”和教育教学质量提升，严控学科类校外培训；探索延长义务教育年限；深化普职融通，将技工学校纳入高中阶段教育；稳妥推进人工智能融入教育教学和学校治理；扭转唯分应试导向，严禁以中高考“状元”、名校率、升学率等评价奖励学校、教师和学生；巩固落实义务教育教师平均工资收入水平不低于当地公务员。注意“探索延长义务教育年限”并非已经延长。",
+              "type": "文章",
+              "source": "中国政府网",
+              "date": "12-03",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+                  "site": "中国政府网",
+                  "href": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "ukraine-kyiv-attacks",
+              "title": "乌方称基辅市中心遇袭，德国驻乌使馆受损",
+              "excerpt": "BBC报道，乌克兰官员称俄罗斯袭击造成乌全境25人死亡，基辅的德国大使馆受损。德国外长Johann Wadephul证实使馆正面受损、部分窗户破碎，袭击期间使馆人员均在掩蔽；德国驻乌大使Boris Ruge表示哀悼，并称使馆在基辅的工作将继续。乌克兰外长Andrii Sybiha称，损坏德国使馆的袭击是“a deliberate act of state terrorism and intimidation”。\n\nBBC称，使馆遇袭前一天，英国驻乌大使官邸被俄袭弹片击中，英国首相称袭击发生在周二早些时候，所有人员安全。俄罗斯国防部周三称对乌“能源和物流基础设施目标”实施了打击，报道未提及基辅或哈尔科夫。中新网12月3日综合外媒报道，泽连斯基2日称俄无人机袭击基辅市中心造成至少8人死亡，基辅市长克利奇科称无人机坠落碎片在舍甫琴科区引发火灾。需要注意，25人是全境口径，8人是基辅市中心口径。",
+              "type": "文章",
+              "source": "中新网、BBC",
+              "date": "12-03",
+              "region": "global",
+              "links": [
+                {
+                  "title": "乌称基辅市中心遭袭致多人死亡 德驻乌使馆遭损坏",
+                  "site": "中新网",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-03/10741747.shtml",
+                  "lang": "zh"
+                },
+                {
+                  "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "eu-shadow-fleet-boarding",
+              "title": "欧盟海军在阿拉伯海登上疑似俄“影子船队”油轮",
+              "excerpt": "BBC报道，欧盟海军部队周二在阿拉伯海登上一艘涉嫌属于俄罗斯“影子船队”、用于规避西方石油制裁的油轮，欧盟称这是该地区首次此类行动。船名为Soufia 1，已受到英国、美国和欧盟等多方制裁。欧盟打击海盗的“阿塔兰特”行动称，登船后确认该船“无船旗”。\n\n欧盟外交与安全政策高级代表Kaja Kallas称，欧盟正通过制裁、登船和取消船旗收紧对莫斯科影子船队的围堵。BBC Verify分析TankerTrackers.com数据称，自2021年1月以来Soufia 1累计运送近300万桶伊朗原油和220万桶俄罗斯原油，主要运往中国港口。欧盟海军部队称船长配合、由西班牙士兵登船，当时船上无货物、有24名船员；BBC称这艘船将如何处置尚不清楚。",
+              "type": "文章",
+              "source": "BBC",
+              "date": "12-03",
+              "region": "global",
+              "links": [
+                {
+                  "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "china-us-space-weapons",
+              "title": "五角大楼称中国试验太空武器，外交部回应",
+              "excerpt": "BBC报道，五角大楼称中国进行了一次新的太空武器试验，称“This event demonstrates that space is broadly recognised and treated as a warfighting domain”，并称中国正在积极发展威胁美国国家安全利益的武器能力；五角大楼未提供试验细节。BBC称，路透社此前引述匿名消息源报道，中国试验了一种可用导弹或抛射物打击卫星的动能武器系统，这属于路透报道。\n\n外交部发言人毛宁在例行记者会上说，中国一贯坚持和平利用外空，反对任何军备竞赛和“外空武器化”。BBC称，美国总统特朗普周二被问及此事时称美国正在“looking into”该问题，并说“We're testing a lot of things in space, also”。新华社华盛顿12月1日电，特朗普称美国“在太空中测试武器”，并说“我们在太空方面处于领先地位，因为我们拥有太空军……我们正在太空中进行大量测试”。",
+              "type": "文章",
+              "source": "新华网、BBC",
+              "date": "12-03",
+              "region": "global",
+              "links": [
+                {
+                  "title": "特朗普：美国“在太空中测试武器”",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261202/87bb93982f1348da9f4f30d37c6b2e6d/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "China tested a new space-based weapon, Pentagon says",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-02",
       "label": "12月2日 · 周三",
       "coverage": "过去约 24–48 小时（上海时区）",
