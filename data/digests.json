@@ -11,6 +11,404 @@
   },
   "digests": [
     {
+      "id": "2026-12-06",
+      "label": "12月6日 · 周日",
+      "coverage": "过去约 24–48 小时（上海时区）",
+      "summary": "OpenAI 与 Anthropic 称在未发布模型测试中发现互联网加密数学弱点并已报告美国政府；天问二号首次成功采样小行星；比特币延续跌势，成渝六年外贸规模近 12 万亿元。",
+      "categories": [
+        {
+          "id": "tech",
+          "heading": "科技与 AI",
+          "stories": [
+            {
+              "id": "zuchongzhi-logical-ops",
+              "title": "我国科学家首次在超导体系成套演示表面码逻辑运算",
+              "excerpt": "新华社合肥 12 月 4 日电，记者从中国科学技术大学获悉，潘建伟、朱晓波、彭承志、陈福升等科学家联合清华大学陈建鑫课题组，首次在超导体系上成套演示了表面码逻辑运算，成果当天发表在美国《科学》杂志。报道称，这标志着超导量子纠错从“受保护的逻辑存储”迈向“主动的容错逻辑运算”。\n\n据 IT之家 12 月 5 日 23:38 报道，实验在 107 比特超导量子处理器“祖冲之 3.2 号”上进行，所有操作都在码距为 3 的旋转表面码码块上完成，采用多轮综合征测量和神经网络解码，没有使用后选择；完成了逻辑态路由、逻辑 CNOT、逻辑 Hadamard 和逻辑 S 门，构成完整的逻辑克利福德生成门集。IT之家称，逻辑态路由的解码后保真度为 0.84 至 0.91；该报道还提到，CNOT 六种输入态生成的贝尔态保真度为 0.550 至 0.624，平均逻辑门保真度 0.643。研究目前仍局限于码距 3。",
+              "type": "文章",
+              "source": "新华社 / IT之家",
+              "date": "12-04",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "我国学者在量子纠错领域取得关键突破",
+                  "site": "新华网",
+                  "href": "https://www.xinhuanet.com/20261204/44e29bd010fa4cbdae89b146ffe9ff37/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/037/558.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Surface-code logical operations on a superconducting quantum processor",
+                  "site": "Science",
+                  "href": "https://doi.org/10.1126/science.aek2102",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "cr450-design-finalized",
+              "title": "CR450 动车组完成设计定型，时速 400 公里高铁距离“合格证”还差一步",
+              "excerpt": "新华社北京 12 月 5 日电，记者从中国国家铁路集团有限公司获悉，经过 70 项整车型式试验和 60 万公里运用考核，CR450 动车组近日完成设计定型。CR450 试验时速 450 公里、运营时速 400 公里；与现有 CR400 相比，整车减重 10%、运行阻力降低 22%，以 400 公里时速运行时，能耗和紧急制动距离与 CR400 以 350 公里运行时相当。\n\n国铁集团科信部装备技术处处长李永恒介绍，工程 2021 年正式实施，2024 年两列样车研制成功，2025 年至 2026 年在多条高铁线路完成试验考核，并创下单列时速 453 公里、相对交会时速 896 公里的纪录。科技日报 12 月 5 日报道补充，设计定型后还需由国家铁路局颁发型号合格证和制造许可证；国铁集团已启动批量动车组研制，待批量车按计划下线后，拟在成渝中线等线路开展动车组与基础设施匹配性研究。",
+              "type": "文章",
+              "source": "新华社 / 科技日报",
+              "date": "12-05",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "世界最快高铁列车完成设计定型",
+                  "site": "新华网",
+                  "href": "http://www.news.cn/20261205/c3aa5df7e3e04fc7ae061bfc51b240d2/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "CR450动车组完成设计定型 时速400公里高铁动车组距离获颁“合格证”只差一步之遥",
+                  "site": "科技日报",
+                  "href": "https://www.stdaily.com/web/gdxw/2026-12/05/content_624891.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "douyin-aigc-rules",
+              "title": "抖音生活服务更新 AIGC 创作规范：严禁用 AI 虚构排队抢购等火爆假象",
+              "excerpt": "IT之家 12 月 5 日报道，抖音生活服务 12 月 4 日更新《抖音生活服务 AIGC 创作规范》，明确 AI 标识、素材授权、营销真实性等要求。面向中国内地用户、使用 AIGC 或深度合成技术制作发布的内容，须通过平台创作者声明功能，在显著位置标注“内容由 AI 生成”；该要求依据《人工智能生成合成内容标识办法》制定。\n\n规范还要求，未经合法、明确、可追溯的授权，不得使用他人肖像、声音、作品做换脸、仿声、改编，也不得以未授权素材训练或生成内容。不得用 AIGC 虚构商品、门店、服务信息，展示的核心商品须与商品详情页及线下实际履约一致；严禁用 AI 虚构排队抢购等火爆假象，或用 AI 虚拟人代替真人到店体验并发表主观评价。餐饮菜品须基于真实实拍，住宿须为实景或基于实景优化，医疗美容禁止用 AIGC 宣传抗衰、抗皱等功效。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-04",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/037/527.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "openai-anthropic-crypto",
+              "title": "OpenAI 与 Anthropic 联合声明：未发布模型发现互联网加密弱点，已报告美国政府",
+              "excerpt": "OpenAI 和 Anthropic 12 月 5 日发布联合声明称，两家公司的研究人员近几个月在测试尚未发布的模型时，分别发现一些用于保护互联网的密码学存在弱点；弱点在底层数学中，而且一直存在。声明强调，这些发现不影响 NIST 的后量子标准，也不是对公众的即时威胁，两家公司已及时向美国政府报告，美国政府在 12 月 2 日的公告中提到了这些发现。\n\nBBC 12 月 5 日报道称，两家公司表示正是这些发现促使美国国家安全局（NSA）发出加密警告；NSA 称这些发现可能对在线安全构成“重大威胁”，但同时强调没有“即时且广泛的威胁”。两家公司称正把自身系统迁移从“数年之后”提前到 2027 年上半年，并强烈支持加快转向后量子密码学。英国首相府表示英国拥有“世界上最强的一些防御”，强调“没有迫在眉睫的风险”。",
+              "type": "文章",
+              "source": "IT之家 / OpenAI / BBC",
+              "date": "12-05",
+              "region": "global",
+              "featured": true,
+              "bodyZh": "12 月 5 日，OpenAI 和 Anthropic 发布联合声明，说两家公司的研究人员近几个月在测试尚未发布的模型时，各自发现一些用于保护互联网的密码学存在弱点。声明的措辞很克制：弱点在底层数学里，而且一直存在；这些发现不影响 NIST 的后量子标准，也不是对公众的即时威胁。\n\n时间线大致是先有发现，然后及时向美国政府报告，此后两家公司一直就披露内容和时间密切磋商。美国政府在 12 月 2 日的公告中提到了这些发现。BBC 报道称，正是这些发现促使美国国家安全局（NSA）发出加密警告；NSA 在周三的公告中称，这些发现可能对在线安全构成“重大威胁”，但同时强调没有“即时且广泛的威胁”。The Verge 称，两家公司承认自己就是 NSA 公告中提到的“frontier SI companies”。\n\n两家公司没有公开具体算法，也没有公开方法和发现时间线。它们说已限制对这些发现的访问、加强最强模型的安全，并加强对商业模型和内部模型的保护，防止被用于开发针对常用密码学的新型攻击。声明还特意说明，这些弱点与 Anthropic 近期关于格密码学的论文无关。\n\n应对上，两家公司强烈支持加快转向后量子密码学，理由是新标准基于不同数学原理，不具有相同弱点。它们正把自身系统的迁移从“数年之后”提前到 2027 年上半年，其中一些关键系统会更早完成。\n\n英国方面的表态偏向安抚。BBC 称，英国首相府表示英国拥有“世界上最强的一些防御”，呼吁公众保持设备更新，并强调“没有迫在眉睫的风险”。BBC 引英国首相安迪·伯纳姆说，需要对人工智能的发展速度保持关注，但不必“惊慌”。八家大型科技公司则敦促其他机构“尽快”更新安全系统。",
+              "links": [
+                {
+                  "title": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/037/562.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "site": "OpenAI",
+                  "href": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+                  "lang": "en"
+                },
+                {
+                  "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+                  "site": "BBC",
+                  "href": "https://www.bbc.com/news/articles/ckreg03197ygo",
+                  "lang": "en"
+                },
+                {
+                  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+                  "site": "The Verge",
+                  "href": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "huang-house-intel-dec10",
+              "title": "黄仁勋将于 12 月 10 日出席美国众议院情报委员会闭门听证会",
+              "excerpt": "CNBC 12 月 4 日报道，美国众议院常设情报委员会主席、阿肯色州共和党人里克·克劳福德表示，英伟达 CEO 黄仁勋已同意于 12 月 10 日出席该委员会的机密听证会。克劳福德称，期待在“获准进行涉密讨论的安全场所”听取黄仁勋说明，“以便查清一些严重的国家安全关切”。\n\nCNBC 称，黄仁勋此前已于 12 月 3 日在参议院银行委员会公开作证，并于本周二向众议院外交事务委员会及众议院中国共产党问题特设委员会领导人闭门作证。第一财经 12 月 5 日 06:54 报道了 12 月 10 日的听证安排。凤凰网科技 12 月 5 日引彭博社称，克劳福德此前因让该委员会退出本周早些时候黄仁勋的一场闭门听证而受到民主党同僚批评——这是凤凰网/彭博的表述。",
+              "type": "文章",
+              "source": "第一财经 / CNBC",
+              "date": "12-04",
+              "region": "global",
+              "links": [
+                {
+                  "title": "黄仁勋下周四出席美国众议院情报委员会闭门听证会",
+                  "site": "第一财经",
+                  "href": "https://www.yicai.com/news/103469245.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "黄仁勋同意12月10日赴美众议院情报委员会闭门作证",
+                  "site": "凤凰网科技",
+                  "href": "https://tech.ifeng.com/c/8ybI2vbJWoI",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "openai-revenue-shortfall",
+              "title": "《华尔街日报》称 OpenAI 年化营收约 500 亿美元，未达内部目标",
+              "excerpt": "CNBC 12 月 4 日援引《华尔街日报》报道称，OpenAI 截至 11 月底按公司口径的年化营收约 500 亿美元，几乎比其内部第四季度目标低约 20%，这一数字与 9 月底大致持平；报道称 GPT-6.2 推出后支出增长放缓。需要说明的是，这是媒体援引知情人士的说法，不是公司正式财报。\n\n报道冲击相关股票：CNBC 称周五纳指跌 2.37%，CoreWeave 跌 12.23%，Nebius 跌 11.49%，Iren 跌 11.17%，ARM 跌 10.15%，AMD 跌 8.01%，博通跌 7.82%，英特尔跌 7.22%；英伟达跌 7.81%，但 CNBC 同时提到该公司推迟 10-Q 的报道，不能把全部跌幅都归因于 OpenAI 营收这一条。OpenAI 发言人向 CNBC 表示，公司独特之处在于前沿研究和与每周使用 ChatGPT 的 12 亿人的直接关系，企业业务收入运行率第三季度翻倍，广告业务在迅速扩大。",
+              "type": "文章",
+              "source": "IT之家 / CNBC",
+              "date": "12-04",
+              "region": "global",
+              "links": [
+                {
+                  "title": "消息称 OpenAI 年化营收约 500 亿美元，增长未达预期",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/037/563.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "markets",
+          "heading": "财经与市场",
+          "stories": [
+            {
+              "id": "chengyu-trade-six-years",
+              "title": "成渝地区双城经济圈六年外贸进出口规模近 12 万亿元",
+              "excerpt": "重庆日报、每日经济新闻 12 月 5 日均转述央视新闻报道，据海关统计，成渝地区双城经济圈建设六年来，外贸进出口规模达 11.92 万亿元，占同期西部地区外贸进出口总值超四成，年均增速 6.5%。\n\n报道称，川渝两地已建成电子信息、装备制造、先进材料、特色消费品等四个万亿级产业集群；全球 50% 的笔记本电脑、10% 的智能手机产自成渝，全国每 9 辆汽车就有 1 辆“成渝造”。成都海关统计分析处副处长肖晓文介绍，六年来与成渝有贸易往来的国家和地区已有 240 多个，高新技术产品贸易占比 67%，13 个综合保税区贡献了超六成的外贸规模。中欧班列（成渝）累计开行超 3 万列，占全国开行总量近四分之一，运营线路 50 多条，覆盖欧亚 130 多个城市；西部陆海新通道建设线路已辐射全球 700 余个港口。",
+              "type": "文章",
+              "source": "重庆日报 / 每日经济新闻",
+              "date": "12-05",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "成渝地区双城经济圈六年来外贸进出口规模近12万亿元",
+                  "site": "重庆日报",
+                  "href": "https://www.cqrb.cn/shishi/2026-12-05/2838266_pc.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "成渝地区双城经济圈六年来外贸进出口规模近12万亿元",
+                  "site": "每日经济新闻",
+                  "href": "https://www.nbd.com.cn/articles/2026-12-05/4669600.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "bitcoin-slide-encryption",
+              "title": "比特币加速下跌一度跌破 4.1 万美元，渣打下调未来目标价",
+              "excerpt": "据财联社 12 月 5 日 10:47 报道，比特币在跌破 5 万美元后直线跳水，一度跌破 42000 美元；截至该稿发稿大跌近 17%，报 43779.9 美元，年内跌幅约 50%。CoinGlass 数据显示，近 24 小时全网近 52 万人爆仓，爆仓总金额接近 38 亿美元。同日 14:28 的另一篇财联社报道称，比特币一度暴跌 22%、跌破 42000 美元，创 2024 年初以来最低价；截至该稿发稿仍跌近 13%，报 44932.39 美元，CoinGlass 最新数据为近 53 万人爆仓、总金额超 39 亿美元。\n\n新浪财经 12 月 5 日 22:28 转引“财闻”称，比特币晚间再度跳水，一度跌破 4.1 万美元，发稿时报 42433.56 美元，24 小时跌幅收窄至 18.56%。CNBC 12 月 5 日报道，比特币周六早盘一度跌至 40906.74 美元（Coin Metrics），报道时交易于 42886.86 美元，较 11 月 4 日约跌 50%。渣打银行数字资产研究全球主管杰弗里·肯德里克周五在报告中把 2027 年比特币预测从 20 万美元下调至 10 万美元；新浪财经称，渣打还把今年年底预测从 10 万美元下调至 6 万美元。Glassnode 统计约 720 万枚比特币存放在公钥已暴露的地址中，占流通总量近三分之一，这是理论风险，不是已经发生盗币。财联社还提到一则未经证实的传闻，称有人援引匿名消息暗示比特币加密可能被破解，并写明 OpenAI 科学家 Dan Roberts 随后澄清公司并未取得相关成果。",
+              "type": "文章",
+              "source": "财联社 / CNBC",
+              "date": "12-05",
+              "region": "global",
+              "links": [
+                {
+                  "title": "加密货币全线暴跌致52万人爆仓 比特币年内跌50%",
+                  "site": "财联社",
+                  "href": "https://www.cls.cn/detail/2553792",
+                  "lang": "zh"
+                },
+                {
+                  "title": "一则传闻引爆币圈恐慌！比特币加速“失血”，原因找到了？",
+                  "site": "财联社",
+                  "href": "https://www.cls.cn/detail/2553827",
+                  "lang": "zh"
+                },
+                {
+                  "title": "比特币一度破4.1万美元，渣打未来四年目标价减半",
+                  "site": "新浪财经",
+                  "href": "https://finance.sina.com.cn/stock/t/2026-12-05/doc-inkcccwn4606943.shtml",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "hormuz-five-tankers",
+              "title": "伊朗称 5 艘油轮在霍尔木兹海峡东部海域爆炸起火",
+              "excerpt": "新华社德黑兰 12 月 5 日电，伊朗伊斯兰革命卫队海军 5 日发表声明称，5 艘“违规”油轮当天傍晚在霍尔木兹海峡东部海域发生爆炸并起火。声明称，这些油轮关闭定位系统，试图夜间经海峡南部未经授权的航线秘密运出原油，在该海域以船对船方式向超级油轮转运原油时发生爆炸并起火。这是伊方单方面声明。\n\nBBC 报道提供了不同口径：英国海上贸易行动办公室（UKMTO）称，周五阿联酋沿海有两艘油轮遭“不明投射物”袭击，周六又有三艘被击中；伊朗半官方塔斯尼姆通讯社援引革命卫队称打击了五艘船只。各方数字和表述不一致，不宜合并成“已核实五艘被击中”。",
+              "type": "文章",
+              "source": "新华社 / BBC",
+              "date": "12-05",
+              "region": "global",
+              "links": [
+                {
+                  "title": "伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261206/b71b0d2ff7e541de91056c4ff5dc3e27/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+                  "site": "BBC",
+                  "href": "https://www.bbc.com/news/articles/ck868y92xjy6o",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "general",
+          "heading": "综合热点",
+          "stories": [
+            {
+              "id": "tianwen-2-asteroid-sample",
+              "title": "天问二号首次成功开展小行星采样",
+              "excerpt": "新华社 12 月 5 日 16:23 发布快报，记者从国家航天局获悉，天问二号探测器当天对小行星 2016HO3 实施首次采样，成功获取小行星样品。探测器通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。\n\n后续，天问二号任务将在 2027 年 4 月启程返回地球前，在确保探测器安全的前提下，继续实施采样和科学探测。",
+              "type": "文章",
+              "source": "新华社",
+              "date": "12-05",
+              "region": "cn",
+              "featured": true,
+              "links": [
+                {
+                  "title": "新华社权威快报丨天问二号首次成功开展小行星采样",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261205/4fdc577777884f159b81bc09d559cf09/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "fuding-jikeng-tunnel-fire",
+              "title": "沈海高速福鼎段吉坑隧道着火事故致 26 人死亡",
+              "excerpt": "据新华社 12 月 5 日 23:57 发布的追踪报道，12 月 5 日零时许，沈海高速福鼎段吉坑隧道发生车辆着火事故，地点位于吉坑隧道 A 道 1874K+400 路段、福鼎市太姥山镇，单洞总长约 2.4 公里。车号粤 BFR903 的重型半挂牵引车牵引粤 BXA35 挂号车起火并产生大量浓烟，导致途经隧道内的鲁 BC3986 客车等 58 部车辆被困；经福建省有关部门初步核查，事故未发生车辆碰撞。\n\n截至 5 日 19 时，事故造成鲁 BC3986 客车内 26 人死亡、10 人受伤，遇难人员全部为该山东牌照客运大巴乘客，10 名伤员生命体征平稳。报道称，货车行驶至距隧道出口约 600 米处时轮胎起火，司机分离车头与挂车后驾车头撤离，起火挂车滞留隧道内；因出口被堵，逃生需往反方向跑约 1.8 公里。部分生还者表示，客车驾驶员未在起始阶段打开车门、未组织乘客及时逃生，后客车两名驾驶员和售票员自行逃离。目前事故客车及货车驾驶员等 5 人已被公安机关控制。国务院安委会已对该起事故查处挂牌督办，福建省政府成立事故调查组及医疗救治等 8 个工作组。",
+              "type": "文章",
+              "source": "新华社",
+              "date": "12-05",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "新华视点｜沈海高速福鼎段隧道着火事故追踪",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261205/21b8e3cd08364c7f870aefb5d42daf8a/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "沈海高速福鼎段隧道着火事故致26人死亡",
+                  "site": "新华网",
+                  "href": "https://www.xinhuanet.com/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "iwaya-japan-china",
+              "title": "日本前外相岩屋毅：日本是导致日中关系恶化的责任方",
+              "excerpt": "新华社东京 12 月 5 日电，据日本共同社 4 日报道，日本前外相岩屋毅 4 日表示，日本是导致日中关系恶化的责任方。他当天在共同社举办的研讨活动上说，为改善日中关系，与中国接触、沟通很重要。\n\n谈及日本首相高市早苗去年发表的涉台言论，岩屋毅说：“（日中关系恶化）最初的原因在日本，这是事实。”对于日本政府称“与中国的对话是开放的”，他表示，不能仅仅是敞开对话的大门，还必须努力去敲门。新华社背景称，去年 11 月，高市在国会答辩时发表挑衅性言论，妄称“台湾有事可能对日本构成存亡危机事态”，暗示武力介入台海可能性。",
+              "type": "文章",
+              "source": "新华社",
+              "date": "12-04",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "日本前外相：日本是导致日中关系恶化的责任方",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261205/bdf3fa81465049379ae642d94eed4d51/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "日本前外相：日本是导致日中关系恶化的责任方",
+                  "site": "澎湃新闻",
+                  "href": "https://www.thepaper.cn/newsDetail_forward_34632963",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "f16-hormuz-crash",
+              "title": "美军证实坠毁 F-16 战机飞行员获救，坠机原因各方说法不一",
+              "excerpt": "新华社华盛顿 12 月 4 日电，美军中央司令部 4 日在社交媒体上证实，当天在阿曼海岸附近“成功营救了一名紧急弹射跳伞的美军 F-16 战斗机飞行员”，飞行员状况良好，事件原因正在调查中。\n\n新华社 12 月 5 日综合报道称，美国《华尔街日报》4 日以“知情人士”为消息源报道，这架 F-16 在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。伊朗武装部队哈塔姆安比亚中央总部发言人说，坠毁的美军 F-16 系被美军另一架 F-16 发射的导弹击中，并称根据伊朗防空系统数据以及技术和情报调查，事件系美军中央司令部严重操作失误和错误识别所致。美国总统特朗普称坠机原因尚不清楚、还在调查，但飞行员“状态很好”。BBC 则引一名美国官员对 CBS 表示，战机被认为在周五被一枚地对空导弹击落；伊朗半官方 Mehr 通讯社起初称是伊朗防空击落，后来撤回，称报道“不准确”，伊朗官方伊通社则引军方总部发言人称是另一架美军 F-16 误击。各方口径不一致，尚无定论。",
+              "type": "文章",
+              "source": "新华社 / BBC",
+              "date": "12-04",
+              "region": "global",
+              "links": [
+                {
+                  "title": "美军证实坠毁F-16战机飞行员获救",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261205/c3276cbfebe3450f9d43e5f4e4f1c450/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "综合消息丨美方误打自家战机？特朗普称正在调查",
+                  "site": "新华网",
+                  "href": "https://www.xinhuanet.com/world/20261205/c6ac7803650540c285ba342bbea47c3c/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+                  "site": "BBC",
+                  "href": "https://www.bbc.com/news/articles/ck868y92xjy6o",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "pakistan-reko-diq-attack",
+              "title": "巴基斯坦雷科迪克铜矿项目遭袭，巴方称 8 人死亡、多人被扣",
+              "excerpt": "BBC 12 月 6 日报道，巴基斯坦政府称，俾路支省一矿业项目遭武装袭击，8 人死亡，其中 3 名外籍人士、5 名巴基斯坦人；外籍死者为 1 名澳大利亚人和 2 名南非人，身份尚未公布。另有人员被扣为人质，14 人受伤。政府称在人质救援行动中打死 7 名袭击者，疏散矿区 1000 多名雇员，一名士兵在交火中死亡。\n\n俾路支解放阵线（BLF）宣称对雷科迪克（Reko Diq）铜矿项目遇袭负责，并称扣押了 46 名人质，其中 2 名南非人、2 名澳大利亚人；这一人质数字与政府表述不一致。巴方指责印度资助袭击背后网络，印度方面否认，称“毫无根据”。与巴基斯坦政府共同拥有该矿的 Barrick Mining Corporation 称，4 名雇员和 4 名承包商死亡，合计 8 人，已通知家属；总裁 Mark Hill 称正与巴方全力确保其余人员安全，雷科迪克所有作业已暂停。雷科迪克位于俾路支省首府奎达以西约 310 英里（500 公里），靠近巴基斯坦与伊朗、阿富汗边境。",
+              "type": "文章",
+              "source": "BBC",
+              "date": "12-06",
+              "region": "global",
+              "links": [
+                {
+                  "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+                  "site": "BBC",
+                  "href": "https://www.bbc.com/news/articles/cm782xw1dw56o",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "waltz-press-secretary",
+              "title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书",
+              "excerpt": "CNBC 12 月 5 日报道，美国总统特朗普宣布，现任美国常驻联合国代表迈克尔·华尔兹将出任白宫新闻秘书。CNBC 称，特朗普在 Truth Social 发文宣布，并称他将于 1 月 1 日上任，继任的联合国大使人选将稍后公布。\n\nBBC 介绍，华尔兹 52 岁，是退役上校、前佛罗里达州共和党联邦众议员，2025 年曾担任国家安全顾问约五个月。他因在 Signal 群组中误将《大西洋》月刊主编 Jeffrey Goldberg 加入、群组内讨论敏感军事计划而离职，事件被称为“Signalgate”，其后转任驻联合国代表。BBC 称，此次任命距保守派评论员 Katie Zacharia 在任职五天后辞职约七周；CNBC 称，卡罗琳·莱维特 8 月离任新闻秘书后，这一职位人选几经变动，莱维特在 X 上称华尔兹是“朋友和真正的爱国者”。",
+              "type": "文章",
+              "source": "BBC / CNBC",
+              "date": "12-05",
+              "region": "global",
+              "links": [
+                {
+                  "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+                  "site": "BBC",
+                  "href": "https://www.bbc.com/news/articles/cwvg2vqem094o",
+                  "lang": "en"
+                },
+                {
+                  "title": "Trump names Michael Waltz as White House press secretary",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-05",
       "label": "12月5日 · 周六",
       "coverage": "过去约 24–48 小时（上海时区）",
