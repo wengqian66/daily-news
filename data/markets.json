@@ -1,27 +1,23 @@
 {
   "version": 1,
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-08T08:28:34+08:00",
+  "generatedAt": "2026-12-09T08:08:45+08:00",
   "quotes": [
     {
       "id": "au9999",
       "name": "沪金 Au99.99",
       "group": "gold",
       "detail": "Au99.99 现货",
-      "price": 807.83,
-      "change": 25.34,
-      "changePct": 3.24,
+      "price": 812.66,
+      "change": 4.83,
+      "changePct": 0.6,
       "unit": "元/克",
       "decimals": 2,
-      "sessionDate": "2026-12-07",
-      "asOf": "2026-12-07T15:30:00+08:00",
+      "sessionDate": "2026-12-08",
+      "asOf": "2026-12-08T15:30:00+08:00",
       "source": "上海黄金交易所",
       "sourceUrl": "https://www.sge.com.cn/sjzx/mrhq",
       "history": [
-        {
-          "date": "2026-06-12",
-          "close": 907.47
-        },
         {
           "date": "2026-06-15",
           "close": 937.51
@@ -497,6 +493,10 @@
         {
           "date": "2026-12-07",
           "close": 807.83
+        },
+        {
+          "date": "2026-12-08",
+          "close": 812.66
         }
       ],
       "clock": "15:30",
@@ -507,20 +507,16 @@
       "name": "纽约黄金",
       "group": "gold",
       "detail": "COMEX 黄金期货，主力连续",
-      "price": 3803.37,
-      "change": -2.03,
-      "changePct": -0.05,
+      "price": 3776.99,
+      "change": -6.21,
+      "changePct": -0.16,
       "unit": "美元/盎司",
       "decimals": 2,
-      "sessionDate": "2026-12-08",
-      "asOf": "2026-12-08T08:28:00+08:00",
+      "sessionDate": "2026-12-09",
+      "asOf": "2026-12-09T08:08:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/GC.shtml",
       "history": [
-        {
-          "date": "2026-06-26",
-          "close": 4102.4
-        },
         {
           "date": "2026-06-29",
           "close": 4030.4
@@ -995,10 +991,14 @@
         },
         {
           "date": "2026-12-08",
-          "close": 3803.37
+          "close": 3783.2
+        },
+        {
+          "date": "2026-12-09",
+          "close": 3776.99
         }
       ],
-      "clock": "08:28",
+      "clock": "08:08",
       "clockKind": "tick"
     },
     {
@@ -1006,20 +1006,16 @@
       "name": "沪银 Ag(T+D)",
       "group": "silver",
       "detail": "Ag(T+D) 延期交收",
-      "price": 10812.0,
-      "change": 589.0,
-      "changePct": 5.76,
+      "price": 10913.0,
+      "change": 101.0,
+      "changePct": 0.93,
       "unit": "元/千克",
       "decimals": 2,
-      "sessionDate": "2026-12-07",
-      "asOf": "2026-12-07T15:30:00+08:00",
+      "sessionDate": "2026-12-08",
+      "asOf": "2026-12-08T15:30:00+08:00",
       "source": "上海黄金交易所",
       "sourceUrl": "https://www.sge.com.cn/sjzx/mrhq",
       "history": [
-        {
-          "date": "2026-06-12",
-          "close": 15800.0
-        },
         {
           "date": "2026-06-15",
           "close": 16869.0
@@ -1495,6 +1491,10 @@
         {
           "date": "2026-12-07",
           "close": 10812.0
+        },
+        {
+          "date": "2026-12-08",
+          "close": 10913.0
         }
       ],
       "clock": "15:30",
@@ -1505,20 +1505,16 @@
       "name": "纽约白银",
       "group": "silver",
       "detail": "COMEX 白银期货，主力连续",
-      "price": 45.548,
-      "change": 0.108,
-      "changePct": 0.24,
+      "price": 45.01,
+      "change": -0.195,
+      "changePct": -0.43,
       "unit": "美元/盎司",
       "decimals": 3,
-      "sessionDate": "2026-12-08",
-      "asOf": "2026-12-08T08:26:00+08:00",
+      "sessionDate": "2026-12-09",
+      "asOf": "2026-12-09T08:07:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/SI.shtml",
       "history": [
-        {
-          "date": "2026-06-26",
-          "close": 59.59
-        },
         {
           "date": "2026-06-29",
           "close": 58.75
@@ -1993,10 +1989,14 @@
         },
         {
           "date": "2026-12-08",
-          "close": 45.548
+          "close": 45.205
+        },
+        {
+          "date": "2026-12-09",
+          "close": 45.01
         }
       ],
-      "clock": "08:26",
+      "clock": "08:07",
       "clockKind": "tick"
     },
     {
@@ -2004,20 +2004,16 @@
       "name": "布伦特原油",
       "group": "oil",
       "detail": "布伦特原油",
-      "price": 89.46,
-      "change": -0.09,
-      "changePct": -0.1,
+      "price": 90.78,
+      "change": 0.03,
+      "changePct": 0.03,
       "unit": "美元/桶",
       "decimals": 2,
-      "sessionDate": "2026-12-08",
-      "asOf": "2026-12-08T06:59:00+08:00",
+      "sessionDate": "2026-12-09",
+      "asOf": "2026-12-09T07:00:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/OIL.shtml",
       "history": [
-        {
-          "date": "2026-06-26",
-          "close": 73.5
-        },
         {
           "date": "2026-06-29",
           "close": 73.55
@@ -2492,10 +2488,14 @@
         },
         {
           "date": "2026-12-08",
-          "close": 89.46
+          "close": 90.75
+        },
+        {
+          "date": "2026-12-09",
+          "close": 90.78
         }
       ],
-      "clock": "06:59",
+      "clock": "07:00",
       "clockKind": "tick"
     },
     {
@@ -2503,20 +2503,16 @@
       "name": "WTI 原油",
       "group": "oil",
       "detail": "NYMEX WTI 原油期货，主力连续",
-      "price": 81.17,
-      "change": -0.05,
-      "changePct": -0.06,
+      "price": 82.15,
+      "change": -0.12,
+      "changePct": -0.15,
       "unit": "美元/桶",
       "decimals": 2,
-      "sessionDate": "2026-12-08",
-      "asOf": "2026-12-08T08:28:00+08:00",
+      "sessionDate": "2026-12-09",
+      "asOf": "2026-12-09T08:08:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/CL.shtml",
       "history": [
-        {
-          "date": "2026-06-26",
-          "close": 70.24
-        },
         {
           "date": "2026-06-29",
           "close": 70.42
@@ -2991,10 +2987,14 @@
         },
         {
           "date": "2026-12-08",
-          "close": 81.17
+          "close": 82.27
+        },
+        {
+          "date": "2026-12-09",
+          "close": 82.15
         }
       ],
-      "clock": "08:28",
+      "clock": "08:08",
       "clockKind": "tick"
     }
   ],
@@ -9888,6 +9888,13 @@
         ]
       }
     ],
-    "nextWindow": "12月10日"
-  }
+    "nextWindow": "12月10日",
+    "stale": true
+  },
+  "problems": [
+    {
+      "id": "fuel",
+      "message": "国内成品油这次没有刷新（<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.riyoujia.com'. (_ssl.c:1029)>），沿用上次快照"
+    }
+  ]
 }
