@@ -1,27 +1,23 @@
 {
   "version": 1,
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-11T08:09:14+08:00",
+  "generatedAt": "2026-12-12T08:11:20+08:00",
   "quotes": [
     {
       "id": "au9999",
       "name": "沪金 Au99.99",
       "group": "gold",
       "detail": "Au99.99 现货",
-      "price": 811.01,
-      "change": 3.61,
-      "changePct": 0.45,
+      "price": 789.99,
+      "change": -21.02,
+      "changePct": -2.59,
       "unit": "元/克",
       "decimals": 2,
-      "sessionDate": "2026-12-10",
-      "asOf": "2026-12-10T15:30:00+08:00",
+      "sessionDate": "2026-12-11",
+      "asOf": "2026-12-11T15:30:00+08:00",
       "source": "上海黄金交易所",
       "sourceUrl": "https://www.sge.com.cn/sjzx/mrhq",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 939.18
-        },
         {
           "date": "2026-06-18",
           "close": 935.86
@@ -497,6 +493,10 @@
         {
           "date": "2026-12-10",
           "close": 811.01
+        },
+        {
+          "date": "2026-12-11",
+          "close": 789.99
         }
       ],
       "clock": "15:30",
@@ -507,20 +507,16 @@
       "name": "纽约黄金",
       "group": "gold",
       "detail": "COMEX 黄金期货，主力连续",
-      "price": 3691.31,
-      "change": -13.69,
-      "changePct": -0.37,
+      "price": 3754.47,
+      "change": 1.37,
+      "changePct": 0.04,
       "unit": "美元/盎司",
       "decimals": 2,
-      "sessionDate": "2026-12-11",
-      "asOf": "2026-12-11T08:08:00+08:00",
+      "sessionDate": "2026-12-12",
+      "asOf": "2026-12-12T05:59:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/GC.shtml",
       "history": [
-        {
-          "date": "2026-07-01",
-          "close": 4044.1
-        },
         {
           "date": "2026-07-02",
           "close": 4135.5
@@ -995,10 +991,14 @@
         },
         {
           "date": "2026-12-11",
-          "close": 3691.31
+          "close": 3753.1
+        },
+        {
+          "date": "2026-12-12",
+          "close": 3754.47
         }
       ],
-      "clock": "08:08",
+      "clock": "05:59",
       "clockKind": "tick"
     },
     {
@@ -1006,20 +1006,16 @@
       "name": "沪银 Ag(T+D)",
       "group": "silver",
       "detail": "Ag(T+D) 延期交收",
-      "price": 10788.0,
-      "change": 68.0,
-      "changePct": 0.63,
+      "price": 10210.0,
+      "change": -578.0,
+      "changePct": -5.36,
       "unit": "元/千克",
       "decimals": 2,
-      "sessionDate": "2026-12-10",
-      "asOf": "2026-12-10T15:30:00+08:00",
+      "sessionDate": "2026-12-11",
+      "asOf": "2026-12-11T15:30:00+08:00",
       "source": "上海黄金交易所",
       "sourceUrl": "https://www.sge.com.cn/sjzx/mrhq",
       "history": [
-        {
-          "date": "2026-06-17",
-          "close": 16775.0
-        },
         {
           "date": "2026-06-18",
           "close": 16422.0
@@ -1495,6 +1491,10 @@
         {
           "date": "2026-12-10",
           "close": 10788.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 10210.0
         }
       ],
       "clock": "15:30",
@@ -1505,20 +1505,16 @@
       "name": "纽约白银",
       "group": "silver",
       "detail": "COMEX 白银期货，主力连续",
-      "price": 43.003,
-      "change": -0.207,
-      "changePct": -0.48,
+      "price": 43.944,
+      "change": 0.069,
+      "changePct": 0.16,
       "unit": "美元/盎司",
       "decimals": 3,
-      "sessionDate": "2026-12-11",
-      "asOf": "2026-12-11T08:08:00+08:00",
+      "sessionDate": "2026-12-12",
+      "asOf": "2026-12-12T05:59:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/SI.shtml",
       "history": [
-        {
-          "date": "2026-07-01",
-          "close": 59.6
-        },
         {
           "date": "2026-07-02",
           "close": 61.435
@@ -1993,10 +1989,14 @@
         },
         {
           "date": "2026-12-11",
-          "close": 43.003
+          "close": 43.875
+        },
+        {
+          "date": "2026-12-12",
+          "close": 43.944
         }
       ],
-      "clock": "08:08",
+      "clock": "05:59",
       "clockKind": "tick"
     },
     {
@@ -2004,20 +2004,16 @@
       "name": "布伦特原油",
       "group": "oil",
       "detail": "布伦特原油",
-      "price": 89.5,
-      "change": -0.06,
-      "changePct": -0.07,
+      "price": 84.43,
+      "change": -0.03,
+      "changePct": -0.04,
       "unit": "美元/桶",
       "decimals": 2,
-      "sessionDate": "2026-12-11",
-      "asOf": "2026-12-11T06:59:00+08:00",
+      "sessionDate": "2026-12-12",
+      "asOf": "2026-12-12T06:59:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/OIL.shtml",
       "history": [
-        {
-          "date": "2026-07-01",
-          "close": 71.13
-        },
         {
           "date": "2026-07-02",
           "close": 71.56
@@ -2492,7 +2488,11 @@
         },
         {
           "date": "2026-12-11",
-          "close": 89.5
+          "close": 84.46
+        },
+        {
+          "date": "2026-12-12",
+          "close": 84.43
         }
       ],
       "clock": "06:59",
@@ -2503,20 +2503,16 @@
       "name": "WTI 原油",
       "group": "oil",
       "detail": "NYMEX WTI 原油期货，主力连续",
-      "price": 81.07,
-      "change": -0.3,
-      "changePct": -0.37,
+      "price": 76.82,
+      "change": -0.11,
+      "changePct": -0.14,
       "unit": "美元/桶",
       "decimals": 2,
-      "sessionDate": "2026-12-11",
-      "asOf": "2026-12-11T08:08:00+08:00",
+      "sessionDate": "2026-12-12",
+      "asOf": "2026-12-12T05:59:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/CL.shtml",
       "history": [
-        {
-          "date": "2026-07-01",
-          "close": 68.08
-        },
         {
           "date": "2026-07-02",
           "close": 68.45
@@ -2991,10 +2987,14 @@
         },
         {
           "date": "2026-12-11",
-          "close": 81.07
+          "close": 76.93
+        },
+        {
+          "date": "2026-12-12",
+          "close": 76.82
         }
       ],
-      "clock": "08:08",
+      "clock": "05:59",
       "clockKind": "tick"
     }
   ],
