@@ -13,3 +13,5 @@ jobs:
         run: python3 scripts/check_digests.py
       - name: Validate data/markets.json
         run: python3 scripts/check_markets.py
+      - name: Validate data/weather.json
+        run: python3 scripts/check_weather.py
