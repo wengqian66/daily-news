@@ -174,6 +174,41 @@ python3 scripts/check_markets.py
 
 检查不过，GitHub Actions 也不会过。价格不是正数、单位对不上、历史对不上最新价、成品油不是 31 省、成品油历史对不上该省最新价，都会失败。某一品种整段缺失是允许的。成品油历史缺失只在没有成品油快照时允许。
 
+## 广州黄埔天气
+
+天气不是早报里的一则新闻。最新一天的首页，在日期和行情条之间，有一块广州黄埔的穿衣、带伞和未来几天提醒。页面只读 [`data/weather.json`](data/weather.json)，不在浏览器里请求气象接口，也不带密钥。文件读不到时，这块不出现，早报照常显示。
+
+早晨流水线可以跑：
+
+```bash
+python3 scripts/fetch_weather.py
+```
+
+脚本只用 Python 标准库。它调用本机的 `qc-meteo`（先找 `PATH`，没有再用 `/home/box/.local/bin/qc-meteo`），只请求这两样：
+
+- 黄埔 7 天逐时预报：`qc-meteo forecast --lat 23.1814 --lon 113.4806 --model ifs --hourly temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,precipitation,cloud_cover,shortwave_radiation --days 7 --format json`
+- 广州实时预警：`qc-meteo warnings --city 广州 --format json`
+
+不要用 `qc-meteo weather`，这个接口目前会返回 HTTP 500。
+
+没有密钥、或想重放一份已经保存的响应时，可以不访问网络：
+
+```bash
+python3 scripts/fetch_weather.py \
+  --forecast-json path/to/forecast.json \
+  --warnings-json path/to/warnings.json
+```
+
+`--output` 默认是 `data/weather.json`。预报成功、预警失败时，仍写入预报，并把 `warningsStatus` 标成 `error`。预报失败时不覆盖原文件，也不写入半截 JSON。写之前会跑和 `scripts/check_weather.py` 相同的检查，检查不过就不落盘。
+
+预报来自晴川观象（ECMWF IFS 数值预报），预警来自中央气象台（nmc.cn）。`chatBrief` 是给早晨短提醒用的一句话。黄埔和广州市级预警单独列出；其他区收成一句，避免同一类寒冷预警刷满整页。
+
+提交前：
+
+```bash
+python3 scripts/check_weather.py
+```
+
 ## 候选来源（RSS）
 
 RSS 是网站发布更新用的订阅格式，常见文件是 RSS 2.0 或 Atom 的 XML。脚本请求这个地址，就能拿到一批标题、链接和发布时间，不用去解析新闻首页。
@@ -214,7 +249,7 @@ gh api --method POST repos/wengqian66/daily-news/pages \
 
 ## 技术说明
 
-- 无构建：`index.html` + `css/styles.css` + `js/app.js`。启动时读取 `data/digests.json` 和 `data/markets.json`；近 30 天另读 `data/last30days/index.json`，打开一篇再读对应的报告文件。走势图是页面里的 SVG，不加载图表库，也不请求第三方统计。
+- 无构建：`index.html` + `css/styles.css` + `js/app.js`。启动时读取 `data/digests.json`、`data/markets.json` 和 `data/weather.json`；近 30 天另读 `data/last30days/index.json`，打开一篇再读对应的报告文件。走势图是页面里的 SVG，不加载图表库，也不请求第三方统计。天气文件缺失时首页不显示天气块。
 - 路由在 hash 里（`#/explore`、`#/markets`、`#/story/nvidia-board-inquiry`、`#/last30days`、`#/last30days/2026-11-24-ai`），刷新不会 404。
 - 分享：`index.html` 带 Open Graph 和 Twitter 卡片，图片是 [`assets/og.png`](assets/og.png)。打开某一则故事时，页面会改 `document.title`，并尽量更新 `og:title` 和 `og:description`。只读取首页 HTML、不跑脚本的爬虫，看到的仍是站点级卡片。
 - 仓库根目录有 `.nojekyll`，Pages 按原文件发布，不经过 Jekyll。
