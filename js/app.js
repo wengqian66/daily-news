@@ -1,5 +1,5 @@
 /* 每日资讯 — static hash router.
-   Content: data/digests.json, data/markets.json, and data/last30days/. */
+   Content: data/digests.json, data/markets.json, data/weather.json, and data/last30days/. */
 (function () {
   "use strict";
 
@@ -14,6 +14,7 @@
     reportPending: new Set(),
     markets: null,
     marketsError: null,
+    weather: null,
     chartSpan: 30,
     chartSeries: {},
     restoreFocus: "",
@@ -1070,6 +1071,186 @@
     });
   }
 
+  function weatherNum(value) {
+    if (!isNum(value)) return "";
+    const rounded = Math.round(value * 10) / 10;
+    if (Object.is(rounded, -0)) return "0";
+    return Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(1);
+  }
+
+  function weatherRange(min, max) {
+    const left = weatherNum(min);
+    const right = weatherNum(max);
+    if (!left || !right) return "";
+    return `${left}–${right}°`;
+  }
+
+  function weatherDayHTML(day, offset) {
+    if (!day || typeof day !== "object") return "";
+    const name = offset === 0
+      ? "今天"
+      : offset === 1
+        ? "明天"
+        : offset === 2
+          ? "后天"
+          : (day.weekday || weekdayZh(day.date) || "");
+    const date = isISODate(day.date) ? `${Number(day.date.slice(8, 10))}日` : "";
+    const summary = typeof day.summary === "string" ? day.summary : "";
+    const range = weatherRange(day.tempMin, day.tempMax);
+    const marks = Array.isArray(day.marks)
+      ? day.marks.filter((mark) => typeof mark === "string" && mark.trim())
+      : [];
+    const extra = [];
+    if (range) extra.push(range.replace(/°$/, "°C"));
+    if (typeof day.windLabel === "string" && day.windLabel.trim()) extra.push(day.windLabel.trim());
+    if (isNum(day.precipMm)) extra.push(`降水 ${weatherNum(day.precipMm)} mm`);
+    const title = [summary, ...extra].filter(Boolean).join("，");
+    return `<li class="weather-day${offset === 0 ? " is-today" : ""}"${title ? ` title="${esc(title)}"` : ""}>
+      <p class="wd-name">${esc(name)}</p>
+      <p class="wd-date">${esc(date)}</p>
+      <p class="wd-sum">${esc(summary)}</p>
+      <p class="wd-temp">${esc(range)}</p>
+      <p class="wd-marks">${marks.length ? esc(marks.join(" ")) : "&nbsp;"}</p>
+    </li>`;
+  }
+
+  function weatherTrendHTML(today, outlook) {
+    const days = [{
+      date: today.date,
+      weekday: today.weekday,
+      summary: today.summary,
+      tempMin: today.tempMin,
+      tempMax: today.tempMax,
+      marks: today.marks,
+      windLabel: today.windLabel,
+      precipMm: today.precipMm,
+      offset: 0,
+    }];
+    const ahead = outlook && Array.isArray(outlook.days) ? outlook.days : [];
+    ahead.forEach((day) => {
+      if (day && typeof day === "object") days.push(day);
+    });
+    const cells = days.slice(0, 7).map((day, index) => (
+      weatherDayHTML(day, Number.isInteger(day.offset) ? day.offset : index)
+    )).filter(Boolean);
+    if (!cells.length) return "";
+    return `<ol class="weather-trend" tabindex="0" aria-label="今天和未来几天">${cells.join("")}</ol>`;
+  }
+
+  function warningLevel(item) {
+    const level = item && item.levelEn;
+    if (level === "red" || level === "orange" || level === "yellow" || level === "blue") return level;
+    return "yellow";
+  }
+
+  function warningAlertHTML(item, scope) {
+    if (!item || typeof item !== "object") return "";
+    const kind = `${item.type || ""}${item.level || ""}`.trim();
+    const body = typeof item.description === "string" && item.description.trim()
+      ? item.description.trim()
+      : (typeof item.title === "string" ? item.title.trim() : "");
+    if (!kind && !body) return "";
+    const href = safeUrl(item.sourceUrl);
+    const link = href
+      ? `<a class="text-link" href="${esc(href)}" target="_blank" rel="noopener noreferrer">原文</a>`
+      : "";
+    const when = formatCutoff(item.issueTime);
+    const meta = [when ? esc(when) : "", link].filter(Boolean).join(" · ");
+    return `<article class="weather-alert" data-level="${warningLevel(item)}">
+      <p class="weather-alert-kicker">${esc(scope)}${kind ? ` · ${esc(kind)}` : ""}</p>
+      ${body ? `<p class="weather-alert-desc">${esc(body)}</p>` : ""}
+      ${meta ? `<p class="weather-alert-meta">${meta}</p>` : ""}
+    </article>`;
+  }
+
+  function weatherAlertsHTML(data) {
+    const warnings = data && data.warnings && typeof data.warnings === "object" ? data.warnings : null;
+    const failed = !warnings || warnings.status === "error" || data.warningsStatus === "error";
+    if (failed) return `<p class="weather-quiet">广州预警这次没有更新。</p>`;
+    const huangpu = Array.isArray(warnings.huangpu) ? warnings.huangpu : [];
+    const city = Array.isArray(warnings.city) ? warnings.city : [];
+    const cards = [
+      ...huangpu.map((item) => warningAlertHTML(item, "黄埔")),
+      ...city.map((item) => warningAlertHTML(item, "广州")),
+    ].filter(Boolean);
+    const other = warnings.otherSummary;
+    const nearby = other && typeof other.text === "string" && other.text.trim()
+      ? `<p class="weather-nearby">${esc(other.text.trim())}</p>`
+      : "";
+    if (!cards.length && !nearby) return `<p class="weather-quiet">广州暂无生效预警。</p>`;
+    return `<div class="weather-alerts">${cards.join("")}${nearby}</div>`;
+  }
+
+  function weatherCardHTML(data) {
+    const today = data && data.today;
+    if (!today || typeof today !== "object") return "";
+    const place = data.location && typeof data.location.name === "string" && data.location.name.trim()
+      ? data.location.name.trim()
+      : "广州黄埔";
+    const when = [isISODate(today.date) ? fmtMd(today.date) : "", today.weekday || weekdayZh(today.date)]
+      .filter(Boolean)
+      .join(" · ");
+    const zoneName = typeof data.timezone === "string" && data.timezone.trim() ? data.timezone.trim() : "Asia/Shanghai";
+    const calendar = calendarToday(zoneName);
+    const stale = isISODate(today.date) && isISODate(calendar) && today.date !== calendar
+      ? `<p class="weather-stale">这份预报对应 ${esc(fmtMd(today.date))}，不是今天（${esc(fmtMd(calendar))}）。</p>`
+      : "";
+    const lead = typeof today.lead === "string" ? today.lead.trim() : "";
+    const advice = today.advice && typeof today.advice === "object" ? today.advice : {};
+    const actions = [
+      ["怎么穿", advice.dress],
+      ["雨伞", advice.umbrella],
+      ["防晒与风", advice.sunWind],
+    ].filter(([, text]) => typeof text === "string" && text.trim());
+    const actionHTML = actions.length
+      ? `<ul class="weather-actions">${actions.map(([label, text]) => (
+        `<li class="weather-action"><p class="weather-action-label">${esc(label)}</p><p>${esc(text.trim())}</p></li>`
+      )).join("")}</ul>`
+      : "";
+    const metrics = Array.isArray(today.metrics)
+      ? today.metrics.filter((item) => item && typeof item.label === "string" && item.label.trim() && typeof item.value === "string" && item.value.trim())
+      : [];
+    const metricHTML = metrics.length
+      ? `<dl class="weather-metrics">${metrics.map((item) => (
+        `<div><dt>${esc(item.label.trim())}</dt><dd>${esc(item.value.trim())}</dd></div>`
+      )).join("")}</dl>`
+      : "";
+    const outlook = data.outlook && typeof data.outlook === "object" ? data.outlook : null;
+    const headline = outlook && typeof outlook.headline === "string" ? outlook.headline.trim() : "";
+    const trend = weatherTrendHTML(today, outlook);
+    const outlookHTML = headline || trend
+      ? `<div class="weather-outlook"><p class="weather-kicker">未来几天</p>${headline ? `<p class="weather-outlook-text">${esc(headline)}</p>` : ""}${trend}</div>`
+      : "";
+    const attribution = typeof data.attribution === "string" && data.attribution.trim()
+      ? data.attribution.trim()
+      : "预报：晴川观象（ECMWF IFS 数值预报）；预警：中央气象台（nmc.cn）。";
+    const updated = formatCutoff(data.generatedAt);
+    return `<section class="weather" aria-labelledby="huangpu-weather-title">
+      <h2 id="huangpu-weather-title" class="visually-hidden">${esc(place)}今日天气与出行</h2>
+      <div class="weather-top">
+        <p class="weather-kicker">${esc(place)} · 今天</p>
+        ${when ? `<p class="weather-when">${esc(when)}</p>` : ""}
+      </div>
+      ${stale}
+      ${weatherAlertsHTML(data)}
+      ${lead ? `<p class="weather-lead">${esc(lead)}</p>` : ""}
+      ${actionHTML}
+      ${metricHTML}
+      ${outlookHTML}
+      <p class="weather-source">${esc(attribution)}${updated ? ` 聚合于 ${esc(updated)}。` : ""}</p>
+    </section>`;
+  }
+
+  function weatherSectionHTML(digest, digests) {
+    try {
+      if (!digest || !digests.length || digest.id !== digests[0].id) return "";
+      if (!state.weather) return "";
+      return weatherCardHTML(state.weather);
+    } catch (err) {
+      return "";
+    }
+  }
+
   function viewBrief(route) {
     const digests = sortedDigests(state.data);
     const today = calendarToday(zone());
@@ -1147,6 +1328,7 @@
         <p class="dek">${esc(digest.coverage || "")}</p>
         <p class="subdek">${esc([tagline, countLine].filter(Boolean).join(" · "))}</p>
       </header>
+      ${weatherSectionHTML(digest, digests)}
       ${marketTeaserHTML()}
       ${regionRow}
       ${lede}
@@ -1707,6 +1889,7 @@
           <p>摘要和详述都是编者自己的话，用来判断要不要点开，不是通讯社稿，也不是原文全文。站点不转载原文，也不设账号或登录墙。搜索和筛选都在这台浏览器里完成。早报和内容广场可以只看国内或国外。</p>
           <p>侧栏的「近 30 天」是另一组主题综述，按一个时间窗口汇总社区讨论。报告放在 <code>data/last30days/</code>，不写进每日早报。<a class="text-link" href="#/last30days">打开近 30 天</a>可以看清单。</p>
           <p>侧栏的「行情」是黄金、白银、原油和国内成品油的每日快照，写在 <code>data/markets.json</code>。它不是早报里的新闻，也不是实时报价。周末和节假日显示最近一个交易日。<a class="text-link" href="#/markets">打开行情</a>可以换省份看 92 号、95 号和 0 号油价，选择记在这台浏览器里。</p>
+          <p>最新一天的早报上方有广州黄埔的穿衣、带伞和未来几天提醒，写在 <code>data/weather.json</code>。预报来自晴川观象的 ECMWF IFS，预警来自中央气象台。这份文件读不到时，早报照常显示。</p>
           <h2>三栏各自看什么</h2>
           <ul class="about-list">
             <li>科技与 AI：芯片、模型、算力和科技公司。</li>
@@ -2114,6 +2297,7 @@
     state.reportPending = new Set();
     state.markets = null;
     state.marketsError = null;
+    state.weather = null;
     state.chartSeries = {};
     render({ fromHash: false });
     const digestTask = (async () => {
@@ -2139,10 +2323,21 @@
       }
       return data;
     })();
-    const [digestOutcome, lastOutcome, marketsOutcome] = await Promise.all([
+    const weatherTask = (async () => {
+      const response = await fetch("data/weather.json", { cache: "no-cache" });
+      if (!response.ok) throw new Error(`读取 data/weather.json 失败（${response.status}）`);
+      const data = await response.json();
+      if (!data || typeof data !== "object" || Array.isArray(data) || typeof data.chatBrief !== "string" || !data.chatBrief.trim()) {
+        throw new Error("weather.json 缺少 chatBrief");
+      }
+      if (!data.today || typeof data.today !== "object") throw new Error("weather.json 缺少 today");
+      return data;
+    })();
+    const [digestOutcome, lastOutcome, marketsOutcome, weatherOutcome] = await Promise.all([
       digestTask.then((data) => ({ data })).catch((err) => ({ error: err })),
       lastTask.then((data) => ({ data })).catch((err) => ({ error: err })),
       marketsTask.then((data) => ({ data })).catch((err) => ({ error: err })),
+      weatherTask.then((data) => ({ data })).catch(() => ({ data: null })),
     ]);
     if (digestOutcome.data) {
       state.data = digestOutcome.data;
@@ -2165,6 +2360,7 @@
       state.markets = null;
       state.marketsError = marketsOutcome.error?.message || "无法读取行情";
     }
+    state.weather = weatherOutcome.data || null;
     render({ fromHash: true, arriving: true });
   }
 
