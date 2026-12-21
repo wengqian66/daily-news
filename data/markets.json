@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-20T08:09:58+08:00",
+  "generatedAt": "2026-12-21T08:12:12+08:00",
   "quotes": [
     {
       "id": "au9999",
@@ -507,20 +507,16 @@
       "name": "纽约黄金",
       "group": "gold",
       "detail": "COMEX 黄金期货，主力连续",
-      "price": 3672.32,
-      "change": -2.88,
-      "changePct": -0.08,
+      "price": 3691.54,
+      "change": 19.22,
+      "changePct": 0.52,
       "unit": "美元/盎司",
       "decimals": 2,
-      "sessionDate": "2026-12-19",
-      "asOf": "2026-12-19T05:59:00+08:00",
+      "sessionDate": "2026-12-21",
+      "asOf": "2026-12-21T08:11:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/GC.shtml",
       "history": [
-        {
-          "date": "2026-07-10",
-          "close": 4128.4
-        },
         {
           "date": "2026-07-13",
           "close": 4008.3
@@ -996,9 +992,13 @@
         {
           "date": "2026-12-19",
           "close": 3672.32
+        },
+        {
+          "date": "2026-12-21",
+          "close": 3691.54
         }
       ],
-      "clock": "05:59",
+      "clock": "08:11",
       "clockKind": "tick"
     },
     {
@@ -1505,20 +1505,16 @@
       "name": "纽约白银",
       "group": "silver",
       "detail": "COMEX 白银期货，主力连续",
-      "price": 43.16,
-      "change": 0.065,
-      "changePct": 0.15,
+      "price": 43.553,
+      "change": 0.393,
+      "changePct": 0.91,
       "unit": "美元/盎司",
       "decimals": 3,
-      "sessionDate": "2026-12-19",
-      "asOf": "2026-12-19T05:59:00+08:00",
+      "sessionDate": "2026-12-21",
+      "asOf": "2026-12-21T08:11:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/SI.shtml",
       "history": [
-        {
-          "date": "2026-07-10",
-          "close": 60.29
-        },
         {
           "date": "2026-07-13",
           "close": 57.975
@@ -1994,9 +1990,13 @@
         {
           "date": "2026-12-19",
           "close": 43.16
+        },
+        {
+          "date": "2026-12-21",
+          "close": 43.553
         }
       ],
-      "clock": "05:59",
+      "clock": "08:11",
       "clockKind": "tick"
     },
     {
@@ -2004,20 +2004,16 @@
       "name": "布伦特原油",
       "group": "oil",
       "detail": "布伦特原油",
-      "price": 88.33,
-      "change": 0.07,
-      "changePct": 0.08,
+      "price": 88.39,
+      "change": 0.06,
+      "changePct": 0.07,
       "unit": "美元/桶",
       "decimals": 2,
-      "sessionDate": "2026-12-19",
-      "asOf": "2026-12-19T07:00:00+08:00",
+      "sessionDate": "2026-12-21",
+      "asOf": "2026-12-21T08:11:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/OIL.shtml",
       "history": [
-        {
-          "date": "2026-07-10",
-          "close": 75.25
-        },
         {
           "date": "2026-07-13",
           "close": 83.16
@@ -2493,9 +2489,13 @@
         {
           "date": "2026-12-19",
           "close": 88.33
+        },
+        {
+          "date": "2026-12-21",
+          "close": 88.39
         }
       ],
-      "clock": "07:00",
+      "clock": "08:11",
       "clockKind": "tick"
     },
     {
@@ -2503,20 +2503,16 @@
       "name": "WTI 原油",
       "group": "oil",
       "detail": "NYMEX WTI 原油期货，主力连续",
-      "price": 81.1,
-      "change": 0.06,
-      "changePct": 0.07,
+      "price": 81.19,
+      "change": 0.09,
+      "changePct": 0.11,
       "unit": "美元/桶",
       "decimals": 2,
-      "sessionDate": "2026-12-19",
-      "asOf": "2026-12-19T05:59:00+08:00",
+      "sessionDate": "2026-12-21",
+      "asOf": "2026-12-21T08:11:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/CL.shtml",
       "history": [
-        {
-          "date": "2026-07-10",
-          "close": 71.5
-        },
         {
           "date": "2026-07-13",
           "close": 77.99
@@ -2992,9 +2988,13 @@
         {
           "date": "2026-12-19",
           "close": 81.1
+        },
+        {
+          "date": "2026-12-21",
+          "close": 81.19
         }
       ],
-      "clock": "05:59",
+      "clock": "08:11",
       "clockKind": "tick"
     }
   ],
