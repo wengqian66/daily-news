@@ -11,6 +11,373 @@
   },
   "digests": [
     {
+      "id": "2026-12-22",
+      "label": "12月22日 · 周二",
+      "coverage": "2026年12月21日—12月22日早间",
+      "summary": "SpaceX 星舰第 16 次试飞成功入轨并回收助推器，DeepSeek 被曝将首次向普通用户按量收费；美国众议院通过 AI 芯片出口管制法案，10 年期美债收益率重回 5%，习近平听取香港、澳门特首述职。",
+      "categories": [
+        {
+          "id": "tech",
+          "heading": "科技与 AI",
+          "stories": [
+            {
+              "id": "deepseek-pay-per-use-20261222",
+              "title": "消息称 DeepSeek 将首次向普通用户收费，采用按量计费",
+              "excerpt": "晚点 LatePost 昨晚爆料，DeepSeek 即将在网页和 App 端推出付费功能。和主流 AI 助手常见的订阅制不同，DeepSeek 选择按量计费。\n\n网页和 App 默认免费，用户用完免费额度后可以自己开启付费，在免费和付费模式之间切换，收费标准参考 DeepSeek API 的价格。这将是 DeepSeek 首次向普通用户提供付费服务，此前它主要通过面向开发者的 API 收费。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-21",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "消息称 DeepSeek 将首次向普通用户收费，采用按量计费",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/045/360.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "deepseek-openrouter-top3-20261222",
+              "title": "DeepSeek 包揽全球大模型周调用榜前三，中国模型调用量是美国的 7 倍以上",
+              "excerpt": "OpenRouter 测算，12 月 14 日至 20 日全球 AI 大模型总调用量 308 万亿 Token，环比增 23.20%。其中中国模型周调用量 192.63 万亿 Token，环比增 47.21%，居全球首位；美国模型为 26.88 万亿 Token，环比下滑 22.09%。\n\n全球前五的模型里中国模型占了四席。12 月 14 日发布的 DeepSeek V4.1 Flash 1214 上线首周就登顶，周调用量 110 万亿 Token，占全球三分之一以上。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-21",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/045/217.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "weili-satellite-launch-20261222",
+              "title": "我国成功发射微厘空间低轨卫星系统 07 组卫星",
+              "excerpt": "据央视新闻报道，12 月 22 日 2 时 37 分，我国在酒泉卫星发射中心用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统 07 组 01 星、02 星发射升空，卫星顺利进入预定轨道。\n\n这次任务是快舟一号甲运载火箭的第 31 次飞行。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-22",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "我国成功发射微厘空间低轨卫星系统 07 组 01 星、02 星",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/045/427.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "我国成功发射微厘空间低轨卫星系统07组01星02星",
+                  "site": "澎湃新闻",
+                  "href": "https://www.thepaper.cn/newsDetail_forward_34757178",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "starship-flight16-booster-catch-20261222",
+              "title": "SpaceX 星舰第 16 次试飞成功入轨，时隔近两年发射塔接住助推器",
+              "excerpt": "北京时间 12 月 22 日凌晨，星舰第 16 次试飞升空约 6 分半钟后，一级“超级重型”助推器被得克萨斯州发射塔上的机械臂成功捕获。这是自 2025 年 3 月第 8 次试飞以来，SpaceX 首次成功回收超级重型助推器，也是首次回收升级后的第三代（V3）助推器。\n\n此前一天的发射因地面系统燃料泄漏取消。上面级飞船 Ship 43 已进入距地面约 275 公里的近地轨道，将在轨停留近一天，之后尝试返回发射场。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-22",
+              "region": "global",
+              "featured": true,
+              "links": [
+                {
+                  "title": "SpaceX 星舰第 16 次试飞成功入轨，时隔近两年发射塔接住“超级重型”助推器",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/045/426.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "美“星舰”V3版新型助推器首次被发射塔捕获回收",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4390310.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "anthropic-claude-5-6-20261222",
+              "title": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，一句话就能生成 3D 打印模型",
+              "excerpt": "Anthropic 当地时间周一发布 Claude Sonnet 5.6 和 Opus 5.6，距离 9 月推出的 5.5 版本只隔了约三个月。两款模型重点提升了编程、法律等专业工作能力，加强了网络安全、生物学等领域的安全防护，定价保持不变。\n\n新亮点是“3D Builds”：用户描述想做的物品，Claude 就能生成 3D 模型，可以编辑、分享，或导出到 CAD 软件继续处理，方便日常 3D 打印。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-22",
+              "region": "global",
+              "links": [
+                {
+                  "title": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6：一段话就能生成可供 3D 打印的模型",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/045/428.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "openai-gpt-6-2-cyber-20261222",
+              "title": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，放宽部分安全限制",
+              "excerpt": "据 TechCrunch 报道，OpenAI 当地时间周一发布网络安全专用模型 GPT-6.2 Cyber，首批向 Daybreak Red 计划中通过资质审核的部分安全防御团队开放，同时放宽了现有模型中妨碍安全人员开展防御工作的部分限制。\n\nOpenAI 称，该模型在 ExploitBench Plus 测试中的成绩超过自家 GPT-6.3 Astra、谷歌 Gemini Titanium 和 Anthropic Claude Mythos 5.2，设计目标之一是协助安全人员做模拟攻击的红队测试。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-22",
+              "region": "global",
+              "links": [
+                {
+                  "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型，放宽护栏助力网络防御",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/045/429.htm",
+                  "lang": "zh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "markets",
+          "heading": "财经与市场",
+          "stories": [
+            {
+              "id": "ndrc-private-enterprise-symposium-20261222",
+              "title": "发改委主任郑栅洁主持民企座谈会：加力稳就业、稳企业、稳市场、稳预期",
+              "excerpt": "12 月 21 日，国家发展改革委主任郑栅洁主持召开民营企业座谈会，与鲁花集团、鼎力机械、三环集团、佳惠百货、镁伽科技 5 家企业负责人交流，听取对落实中央经济工作会议部署的意见建议。\n\n郑栅洁表示，发改委将把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，加力稳就业、稳企业、稳市场、稳预期，并扎实开展民营经济发展环境优化行动。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-22",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "国家发展改革委：加力稳就业、稳企业、稳市场、稳预期",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4390214.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "world-bank-china-growth-20261222",
+              "title": "世行上调 2026 年中国经济增速预期至 4.5%",
+              "excerpt": "世界银行 12 月 21 日发布最新一期《中国经济简报：弥合差距，提振需求》，指出在高科技投资和出口拉动下，今年三季度中国经济增长有所回升。\n\n世行预计今年中国经济增速有望达到 4.5%，比 7 月的预期调高 0.1 个百分点。世行方面建议加大对人的投资、公共服务和社会保障的投入，以提振内需。",
+              "type": "文章",
+              "source": "澎湃新闻",
+              "date": "12-21",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "世行上调2026年中国经济增速预期",
+                  "site": "澎湃新闻",
+                  "href": "https://www.thepaper.cn/newsDetail_forward_34749973",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "new-fund-issuance-1-1tn-20261222",
+              "title": "年内新基金发行规模突破 1.1 万亿元，成立数量为史上次高",
+              "excerpt": "据上海证券报，截至目前，2026 年内新基金发行规模突破 1.1 万亿元，新基金成立数量超过 1760 只，年度成立数量为公募基金史上次高，仅次于 2021 年。\n\n权益类基金是发行主力，产品创新持续为市场注入活力。",
+              "type": "文章",
+              "source": "上海证券报",
+              "date": "12-22",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "产品端多点开花 年内新基金发行规模突破1.1万亿元",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4390285.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "us-10y-yield-5pct-20261222",
+              "title": "美国 10 年期国债收益率重回 5%，市场等周三 PCE 数据",
+              "excerpt": "美国 10 年期国债收益率周一（当地时间 12 月 21 日）上涨超过 3 个基点，至 5.018%，重新站上 5%；2 年期收益率升至 4.86%。\n\n本周是圣诞前的缩短交易周，周三公布的 11 月 PCE 物价指数是焦点。交易员目前认为美联储下个月加息 25 个基点的概率为 85%。",
+              "type": "文章",
+              "source": "CNBC",
+              "date": "12-21",
+              "region": "global",
+              "links": [
+                {
+                  "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+                  "lang": "en"
+                }
+              ],
+              "bodyZh": "美国 10 年期国债收益率周一（当地时间 12 月 21 日）重新站上 5%。CNBC 报道，当天 10 年期美债收益率上涨超过 3 个基点，至 5.018%；30 年期收益率上行 3 个基点，至 5.403%；与美联储利率预期关系更密切的 2 年期收益率上涨超过 4 个基点，至 4.86%，比目前 4.00% 至 4.25% 的联邦基金利率目标区间高出半个百分点以上。收益率和债券价格反向变动，收益率上行意味着债市承压。\n\n背景是资金近期从债券流向股市。美股从 11 月和 12 月初的大幅下跌中反弹，科技股带动的回升延续到周一，已是连续第四个交易日。与此同时，本周是圣诞前的缩短交易周，周四（平安夜）美东时间下午 2 点提前收市，市场把目光放在周三公布的 11 月个人消费支出（PCE）物价指数上，这是美联储最看重的通胀指标。道琼斯调查的经济学家预计，整体通胀环比与 10 月持平，但同比上涨 3.7%，远高于美联储 2% 的目标。\n\n利率预期方面，纽约联储主席约翰·威廉姆斯上周五对 CNBC 表示，人工智能相关的资本开支可能“在未来几年带来更大的通胀压力”，并可能意味着更高的利率。他称，AI 相关投资和支出正在形成相当明显且更持久的需求冲击，推高消费者和企业价格。按 CME FedWatch 工具，交易员目前认为美联储下个月加息 25 个基点的概率为 85%。美联储 12 月会议已加息 25 个基点，这是劳动节以来的第二次加息，并暗示明年至少还可能再加息两次。\n\n也有不同看法。OnePoint BFG Wealth Partners 首席投资官彼得·布克瓦认为，如果科技股继续承压，美联储下个月应维持不动；AI 资本开支放缓会直接影响经济和市场。德意志银行分析师则提醒，本周日程不多，但圣诞前一周出现市场波动此前已有先例。PCE 数据偏高还是偏低，将直接影响市场对 1 月加息的押注。"
+            },
+            {
+              "id": "house-ai-chip-export-bill-20261222",
+              "title": "美国众议院通过 AI 芯片出口管制法案，送交特朗普",
+              "excerpt": "美国众议院当地时间 12 月 21 日以 331 比 0 通过一揽子先进 AI 芯片出口管制法案，送交总统特朗普。参议院此前已于周日一致通过。法案整合了《AI 监督法案》《MATCH 法案》和《芯片安全法案》的内容。\n\n中方此前已表示坚决反对美方泛化国家安全概念，将采取坚决措施保护中国企业正当权益。",
+              "type": "文章",
+              "source": "CNBC",
+              "date": "12-21",
+              "region": "global",
+              "links": [
+                {
+                  "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+                  "lang": "en"
+                },
+                {
+                  "title": "China vows measures against US laws to restrict AI chip exports",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "congress-prediction-market-bill-20261222",
+              "title": "美国国会通过首个预测市场法案，禁止恐怖、死亡、战争类事件合约",
+              "excerpt": "美国国会当地时间 12 月 21 日通过首个预测市场两党法案《死亡押注法案》，禁止在 CFTC 注册的机构挂出涉及恐怖主义、暗杀、死亡、战争或军事行动的事件合约。法案已送交特朗普。\n\n博彩业团体和工会则担心，法案对体育类合约保持沉默，可能让平台主张由 CFTC 继续允许体育博彩合约。",
+              "type": "文章",
+              "source": "CNBC",
+              "date": "12-21",
+              "region": "global",
+              "links": [
+                {
+                  "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+                  "lang": "en"
+                }
+              ],
+              "bodyZh": "美国国会当地时间 12 月 21 日通过了首个针对预测市场的两党法案。这项名为《死亡押注法案》（Death Bets Act）的立法，禁止在美国商品期货交易委员会（CFTC）注册的机构挂出涉及恐怖主义、暗杀、死亡、战争或军事行动的事件合约。法案 11 月 19 日已在参议院通过，周一在众议院以口头表决方式通过，接下来将送交总统特朗普，需经其签署才能成为法律。\n\n法案由民主党参议员亚当·希夫和共和党参议员约翰·柯蒂斯共同提出。希夫在声明中说：“没有理由拿生命去赌博，这样的市场也不会带来公共利益。”推动立法的背景之一是，上周五一名陆军特种部队士兵因在 Polymarket 上就美国突袭委内瑞拉领导人马杜罗的行动下注 3.3 万美元、获利近 41 万美元，被判电信欺诈罪。本月早些时候，负责监管预测市场的 CFTC 也建立了一套框架，用于判断涉及战争、恐怖主义或暗杀的事件合约是否违背公共利益。\n\n不过，法案也招来博彩业和工会的反对。据 CNBC 获得的一封信，美国博彩协会、印第安博彩协会以及代表 30 万工人的工会 Unite Here 周日致信众议员，要求投反对票。它们认为，法案明确禁止部分合约，却对博彩问题保持沉默，等于给平台留下空间，主张国会有意让 CFTC 继续允许体育博彩类合约。另外，24 名州总检察长上周提起诉讼，主张体育类合约应遵守各州的博彩法律。\n\n接下来看白宫态度。CNBC 就总统意向询问白宫，对方没有立即回应。如果总统否决，国会可以两院三分之二多数推翻否决；如果特朗普在 10 天内既不签署也不否决，法案将自动成为法律。CNBC 同时披露，该公司与预测市场平台 Kalshi 存在商业合作关系，包括获客合作和少数股权投资。"
+            }
+          ]
+        },
+        {
+          "id": "general",
+          "heading": "综合热点",
+          "stories": [
+            {
+              "id": "xi-hears-hk-macao-reports-20261222",
+              "title": "习近平听取香港特首李家超、澳门特首岑浩辉述职报告",
+              "excerpt": "国家主席习近平 21 日下午在中南海瀛台分别会见来京述职的香港特区行政长官李家超、澳门特区行政长官岑浩辉，听取他们对当前形势和特区政府工作的汇报，表示中央对两位行政长官和特区政府的工作充分肯定。\n\n习近平指出，2027 年香港将迎来回归祖国 30 周年；澳门要推动经济适度多元发展取得更大成效，深入推进横琴粤澳深度合作区建设。",
+              "type": "文章",
+              "source": "新闻联播",
+              "date": "12-21",
+              "region": "cn",
+              "featured": true,
+              "links": [
+                {
+                  "title": "习近平听取李家超述职报告；习近平听取岑浩辉述职报告",
+                  "site": "新闻联播文字版",
+                  "href": "https://cn.govopendata.com/xinwenlianbo/20261221/",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "cart-medical-fees-insurance-20261222",
+              "title": "国家医保局：CAR-T 细胞治疗相关医疗服务费用纳入医保支付",
+              "excerpt": "国家医保局今天印发通知，理顺 CAR-T 细胞治疗相关医疗服务收费渠道，试行新增“细胞治疗评估和方案制定费”“自体 T 细胞回输治疗费”“血液样本冷冻存储费”等价格项目，实行政府指导价。\n\n这些项目将纳入医保支付范围，其中血液样本冷冻存储费纳入医保甲类、全额支付。各省级医保部门要在 2027 年 1 月 15 日前出台落实政策。",
+              "type": "文章",
+              "source": "央视新闻",
+              "date": "12-22",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "事关肿瘤治疗，CAR-T医疗服务费用纳入医保支付",
+                  "site": "澎湃新闻",
+                  "href": "https://www.thepaper.cn/newsDetail_forward_34757913",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "chinese-word-of-year-2026-20261222",
+              "title": "2026 年度字词揭晓：国内字“智”、国内词“词元”",
+              "excerpt": "据新华社报道，“汉语盘点 2026”活动 12 月 21 日在京揭晓年度字词。经语料库大数据推荐、专家评议和网友投票，2026 国内字为“智”，国内词为“词元（Token）”。\n\n2026 国际字为“人”，国际词为“人工智能治理”。去年的国内字是“韧”，国内词是“深度求索（DeepSeek）”。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-21",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "2026 年度字词在京揭晓：国内字为“智”、国内词为“词元（Token）”",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/044/925.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "iran-strike-kuwait-us-base-20261222",
+              "title": "伊朗称打击科威特一处美国空军基地",
+              "excerpt": "据央视新闻，当地时间 22 日凌晨，伊朗伊斯兰革命卫队发表声明称，针对美军侵犯伊朗领空并企图对贾斯克地区目标实施侵略的行径，革命卫队航空航天部队发射地对地导弹，目标是美国部署在科威特阿里·萨利姆空军基地的“爱国者”导弹防御系统。\n\n革命卫队称，伊朗的领土完整及国家利益是不可逾越的“红线”。",
+              "type": "文章",
+              "source": "央视新闻",
+              "date": "12-22",
+              "region": "global",
+              "links": [
+                {
+                  "title": "伊朗称打击科威特一美国空军基地",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4390320.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "israel-pm-eisenkot-us-visit-20261222",
+              "title": "以色列新总理埃森科特今日首度访美，将与特朗普会晤",
+              "excerpt": "以色列新任总理埃森科特将于 22 日访问美国，与美国总统特朗普在佛罗里达州海湖庄园首次面对面会晤，重点讨论伊朗、加沙问题以及调整美以关系。以方官员透露，埃森科特“不会作出无法兑现的承诺”。\n\nBBC 报道，会晤前一天，加沙地带的以色列打击造成至少 7 名巴勒斯坦人死亡，以军称打击目标是哈马斯武装人员。",
+              "type": "文章",
+              "source": "央视新闻",
+              "date": "12-22",
+              "region": "global",
+              "links": [
+                {
+                  "title": "以色列新总理今日首度访美，以官员透露其“不会作出无法兑现的承诺”",
+                  "site": "澎湃新闻",
+                  "href": "https://www.thepaper.cn/newsDetail_forward_34757819",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "us-winter-storm-christmas-travel-20261222",
+              "title": "美国西北部冬季风暴致数十万户断电，圣诞出行受影响",
+              "excerpt": "经过周末的冬季风暴，美国华盛顿州、俄勒冈州和加利福尼亚州周一有数十万用户断电，其中华盛顿州近 40 万户。西雅图机场出现大面积延误和取消。\n\n风暴预计周二抵达美国东海岸并持续到圣诞节，美加官员提醒出行者防范延误。",
+              "type": "文章",
+              "source": "BBC",
+              "date": "12-21",
+              "region": "global",
+              "links": [
+                {
+                  "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+                  "lang": "en"
+                }
+              ],
+              "bodyZh": "一场冬季风暴席卷美国西北部，给即将到来的圣诞出行添了麻烦。BBC 报道，经过一个周末的冬季风暴，华盛顿州、加利福尼亚州和俄勒冈州周一有数十万用户断电。据 Poweroutage.us 统计，华盛顿州周一有近 40 万用户断电，俄勒冈州约 5.6 万户，加利福尼亚州约 2.6 万户。\n\n西雅图周日积雪 5 英寸（约 13 厘米），接近当地全年通常的 6.3 英寸降雪量。西雅图机场周日出现大面积延误，有乘客说在停机坪上的飞机里等了六个多小时，美国联邦航空管理局因天气发布了全面地面停飞指令。周一，西雅图进出港航班有 200 多架次取消、另有约 100 架次延误；全美当天进出港航班近 2000 架次延误、362 架次取消。美国国家气象局预计，俄勒冈州南部和加州北部降雪最多可达 9 英寸（约 22 厘米）。\n\n风暴预计本周二抵达美国东海岸，并持续到周五圣诞节当天。美国官员预计，今年假日季将是近 20 年来最繁忙的航空出行季之一，乘客可能多达 1800 万人。风暴将在本周东移，影响明尼苏达、威斯康星等中西部州，以及亚拉巴马、密西西比、路易斯安那等墨西哥湾沿岸地区。CBS 新闻估计，这场横跨美国的风暴将影响近 3 亿人。东南部的佐治亚、佛罗里达和卡罗来纳一带预计有大雨，随后强风将北上华盛顿和纽约，风速可能达到每小时 70 英里（约 113 公里）。南卡罗来纳州的气象部门称，当地和佐治亚州东南部可能降雨超过 2 英寸，局部地区可能出现洪涝；亚拉巴马州则可能在周二夜间到周三出现破坏性大风和少量龙卷风。\n\n加拿大东海岸也已受到影响，纽芬兰出现停电和学校停课，圣约翰斯机场周一所有出港航班和大部分进港航班取消。当地消防负责人提醒，除非有生死攸关的紧急情况，否则不要上路。美加官员都提醒出行者，为可能的延误和交通中断做好准备。"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-21",
       "label": "12月21日 · 周一",
       "coverage": "2026年12月20日—12月21日早间",
