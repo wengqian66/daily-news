@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-24T08:10:16+08:00",
+  "generatedAt": "2026-12-25T08:13:36+08:00",
   "location": {
     "name": "广州黄埔",
     "latitude": 23.1814,
@@ -29,33 +29,33 @@
     "forecast": "qc-meteo forecast --lat 23.1814 --lon 113.4806 --model ifs --hourly temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,precipitation,cloud_cover,shortwave_radiation --days 7 --format json",
     "warnings": "qc-meteo warnings --city 广州 --format json"
   },
-  "chatBrief": "广州黄埔今天 14–18.7°C，长袖加薄外套；不用带伞。明起明显降温，最低大约 3.3°C。",
+  "chatBrief": "广州黄埔今天 10.1–14.5°C，厚外套；早通勤有雨，带伞。黄埔寒冷黄色预警生效，广州同时有寒冷黄色预警，明起明显降温，最低大约 4.2°C。",
   "today": {
-    "date": "2026-12-24",
-    "weekday": "周四",
+    "date": "2026-12-25",
+    "weekday": "周五",
     "hourCount": 24,
-    "summary": "阴",
-    "lead": "穿长袖加薄外套。不用带伞。",
-    "tempMin": 14.0,
-    "tempMax": 18.7,
-    "tempMean": 16.1,
-    "apparentMin": 13.1,
-    "apparentMax": 18.4,
-    "diurnalRange": 4.7,
-    "precipMm": 0.0,
-    "windMaxMs": 4.82,
-    "windBeaufort": 3,
-    "windLabel": "3 级微风",
-    "cloudCover": 100,
-    "shortwavePeak": 265,
-    "shortwavePeakHour": "12:00",
+    "summary": "阴有小雨",
+    "lead": "穿厚外套。早通勤有雨，记得带伞。",
+    "tempMin": 10.1,
+    "tempMax": 14.5,
+    "tempMean": 12.3,
+    "apparentMin": 4.7,
+    "apparentMax": 12.6,
+    "diurnalRange": 4.4,
+    "precipMm": 3.3,
+    "windMaxMs": 6.9,
+    "windBeaufort": 4,
+    "windLabel": "4 级和风",
+    "cloudCover": 97,
+    "shortwavePeak": 231,
+    "shortwavePeakHour": "15:00",
     "morningCommute": {
       "label": "早通勤",
       "start": "07:00",
       "end": "09:00",
-      "precipMm": 0.0,
-      "rain": false,
-      "text": "无雨"
+      "precipMm": 0.6,
+      "rain": true,
+      "text": "有雨"
     },
     "eveningCommute": {
       "label": "晚通勤",
@@ -66,76 +66,58 @@
       "text": "无雨"
     },
     "advice": {
-      "dress": "长袖加一件薄外套。早上 7–9 点体感约 13.5°C，中午约 18.4°C，日温差 4.7°C。出门带着外套，中午可以敞开。早晚体感接近，一件外套可以穿一整天。",
-      "umbrella": "不用带伞。早通勤 7–9 点和晚通勤 17–20 点都没有降水。",
-      "sunWind": "云层很厚，紫外线弱，不必专门防晒。最大风速约 4.8 米/秒，3 级微风，不用防风。"
+      "dress": "厚外套，里面再加一层。早上 7–9 点体感约 6.8°C，中午约 8.7°C，日温差 4.4°C。早晚体感接近，一件外套可以穿一整天。",
+      "umbrella": "带伞。今天有小雨，累计约 3.3 毫米。早通勤 7–9 点有雨（约 0.6 毫米），晚通勤 17–20 点没有雨。降水主要在 0–8 点。",
+      "sunWind": "云层很厚，紫外线弱，不必专门防晒。最大风速约 6.9 米/秒，4 级和风，有风，但不用专门防风。"
     },
     "metrics": [
       {
         "label": "气温",
-        "value": "14–18.7°C"
+        "value": "10.1–14.5°C"
       },
       {
         "label": "体感",
-        "value": "13.1–18.4°C"
+        "value": "4.7–12.6°C"
       },
       {
         "label": "温差",
-        "value": "4.7°C"
+        "value": "4.4°C"
       },
       {
         "label": "风力",
-        "value": "3 级微风"
+        "value": "4 级和风"
       },
       {
         "label": "降水",
-        "value": "无"
+        "value": "小雨 3.3 mm"
       }
     ],
-    "marks": []
+    "marks": [
+      "雨"
+    ]
   },
   "outlook": {
-    "headline": "后天到下周一明显降温，最低大约 3.3°C，体感接近 0°C。下周二起回暖，下周三最高大约 21.8°C。",
-    "from": "2026-12-25",
-    "to": "2026-12-30",
+    "headline": "后天到下周一明显降温，最低大约 4.2°C，体感大约 -1°C。下周二起回暖，下周四最高大约 23.2°C。",
+    "from": "2026-12-26",
+    "to": "2026-12-31",
     "signals": [
       "降温",
       "回暖"
     ],
     "days": [
       {
-        "date": "2026-12-25",
-        "weekday": "周五",
-        "offset": 1,
-        "hourCount": 24,
-        "summary": "多云有小雨",
-        "tempMin": 10.6,
-        "tempMax": 15.8,
-        "tempMean": 13.3,
-        "apparentMin": 5.2,
-        "apparentMax": 12.5,
-        "precipMm": 1.8,
-        "windMaxMs": 6.6,
-        "windBeaufort": 4,
-        "windLabel": "4 级和风",
-        "marks": [
-          "雨",
-          "降温"
-        ]
-      },
-      {
         "date": "2026-12-26",
         "weekday": "周六",
-        "offset": 2,
+        "offset": 1,
         "hourCount": 24,
-        "summary": "多云",
+        "summary": "晴",
         "tempMin": 6.9,
-        "tempMax": 13.3,
-        "tempMean": 10.0,
-        "apparentMin": 1.0,
+        "tempMax": 13.2,
+        "tempMean": 9.5,
+        "apparentMin": 0.9,
         "apparentMax": 8.0,
         "precipMm": 0.0,
-        "windMaxMs": 6.1,
+        "windMaxMs": 6.12,
         "windBeaufort": 4,
         "windLabel": "4 级和风",
         "marks": [
@@ -145,14 +127,14 @@
       {
         "date": "2026-12-27",
         "weekday": "周日",
-        "offset": 3,
+        "offset": 2,
         "hourCount": 24,
         "summary": "晴",
         "tempMin": 4.2,
         "tempMax": 13.9,
         "tempMean": 8.3,
-        "apparentMin": -0.9,
-        "apparentMax": 10.8,
+        "apparentMin": -1.0,
+        "apparentMax": 10.9,
         "precipMm": 0.0,
         "windMaxMs": 4.67,
         "windBeaufort": 3,
@@ -162,16 +144,16 @@
       {
         "date": "2026-12-28",
         "weekday": "周一",
-        "offset": 4,
+        "offset": 3,
         "hourCount": 24,
         "summary": "晴",
-        "tempMin": 3.3,
-        "tempMax": 17.5,
-        "tempMean": 10.8,
-        "apparentMin": -0.1,
-        "apparentMax": 16.0,
+        "tempMin": 4.2,
+        "tempMax": 17.9,
+        "tempMean": 11.2,
+        "apparentMin": 0.5,
+        "apparentMax": 16.5,
         "precipMm": 0.0,
-        "windMaxMs": 2.45,
+        "windMaxMs": 2.36,
         "windBeaufort": 2,
         "windLabel": "2 级轻风",
         "marks": []
@@ -179,16 +161,16 @@
       {
         "date": "2026-12-29",
         "weekday": "周二",
-        "offset": 5,
+        "offset": 4,
         "hourCount": 24,
         "summary": "阴有小雨",
-        "tempMin": 12.1,
-        "tempMax": 18.0,
-        "tempMean": 15.0,
-        "apparentMin": 10.4,
-        "apparentMax": 17.5,
-        "precipMm": 0.6,
-        "windMaxMs": 2.31,
+        "tempMin": 11.3,
+        "tempMax": 19.0,
+        "tempMean": 15.3,
+        "apparentMin": 10.1,
+        "apparentMax": 19.5,
+        "precipMm": 1.2,
+        "windMaxMs": 3.11,
         "windBeaufort": 2,
         "windLabel": "2 级轻风",
         "marks": [
@@ -199,31 +181,94 @@
       {
         "date": "2026-12-30",
         "weekday": "周三",
-        "offset": 6,
+        "offset": 5,
         "hourCount": 24,
-        "summary": "多云到阴有小雨",
-        "tempMin": 14.5,
-        "tempMax": 21.8,
-        "tempMean": 17.6,
-        "apparentMin": 14.8,
-        "apparentMax": 23.3,
-        "precipMm": 1.2,
-        "windMaxMs": 1.8,
+        "summary": "多云",
+        "tempMin": 14.4,
+        "tempMax": 22.8,
+        "tempMean": 18.0,
+        "apparentMin": 14.7,
+        "apparentMax": 24.2,
+        "precipMm": 0.0,
+        "windMaxMs": 2.33,
         "windBeaufort": 2,
         "windLabel": "2 级轻风",
         "marks": [
-          "雨"
+          "升温"
         ]
+      },
+      {
+        "date": "2026-12-31",
+        "weekday": "周四",
+        "offset": 6,
+        "hourCount": 24,
+        "summary": "多云",
+        "tempMin": 15.0,
+        "tempMax": 23.2,
+        "tempMean": 18.3,
+        "apparentMin": 12.7,
+        "apparentMax": 23.9,
+        "precipMm": 0.0,
+        "windMaxMs": 6.04,
+        "windBeaufort": 4,
+        "windLabel": "4 级和风",
+        "marks": []
       }
     ]
   },
   "warnings": {
     "status": "ok",
-    "updatedAt": "2026-12-24T08:09:54+08:00",
+    "updatedAt": "2026-12-25T08:09:05+08:00",
     "source": "中央气象台 (nmc.cn)",
     "sourceUrl": "http://www.nmc.cn/",
-    "huangpu": [],
-    "city": [],
-    "otherSummary": null
+    "huangpu": [
+      {
+        "id": "44011241600000_20261224170916",
+        "adcode": "440112",
+        "title": "广东省广州市黄埔区气象台发布寒冷黄色预警信号",
+        "type": "寒冷",
+        "level": "黄色",
+        "levelEn": "yellow",
+        "issuer": "广东省广州市黄埔区气象台",
+        "issueTime": "2026-12-24T17:10:00+08:00",
+        "matchScope": "district",
+        "sourceUrl": "http://www.nmc.cn/publish/alarm/44011241600000_20261224170916.html",
+        "description": "【黄埔寒冷黄色预警信号】受冷空气影响，预计今天夜间起我区气温明显下降，未来几天日平均气温将降至12℃以下，黄埔区气象台于24日17时10分发布寒冷黄色预警信号，请注意防寒保暖。"
+      }
+    ],
+    "city": [
+      {
+        "id": "44010041600000_20261224170200",
+        "adcode": "440100",
+        "title": "广东省广州市气象台发布寒冷黄色预警信号",
+        "type": "寒冷",
+        "level": "黄色",
+        "levelEn": "yellow",
+        "issuer": "广东省广州市气象台",
+        "issueTime": "2026-12-24T17:00:00+08:00",
+        "matchScope": "city",
+        "sourceUrl": "http://www.nmc.cn/publish/alarm/44010041600000_20261224170200.html",
+        "description": "广州市气象台24日17时00分发布寒冷黄色预警信号:受中等偏强冷空气影响，预计25日白天广州市越秀区、天河区气温明显下降，未来几天日平均气温在12℃以下，从24日17时00分起，广州市越秀区、天河区寒冷黄色预警信号生效。请注意防寒保暖。广州市气象台12月24日17时00分发布。"
+      }
+    ],
+    "otherSummary": {
+      "districtCount": 6,
+      "text": "广州其他 6 个区有生效预警：荔湾、海珠、白云、番禺、南沙、增城为寒冷黄色。",
+      "groups": [
+        {
+          "type": "寒冷",
+          "level": "黄色",
+          "levelEn": "yellow",
+          "districts": [
+            "荔湾",
+            "海珠",
+            "白云",
+            "番禺",
+            "南沙",
+            "增城"
+          ]
+        }
+      ]
+    }
   }
 }
