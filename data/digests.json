@@ -11,6 +11,336 @@
   },
   "digests": [
     {
+      "id": "2026-12-27",
+      "label": "12月27日 · 周日",
+      "coverage": "2026年12月26日—12月27日早间",
+      "summary": "开源鸿蒙智能硬件突破13.5亿台，多家中国企业限制 Anthropic 获取相关资源；工信部提出明年整治无序竞争，并调控光伏、锂电池产能；以军称打死黎真主党武装总参谋长。",
+      "categories": [
+        {
+          "id": "tech",
+          "heading": "科技与 AI",
+          "stories": [
+            {
+              "id": "openharmony-devices-1-35b-20261227",
+              "title": "基于开源鸿蒙的智能硬件突破13.5亿台",
+              "excerpt": "12月26日上海海思首届开发者大会前后，海思披露：基于开源鸿蒙的智能硬件已超过13.5亿台，星闪芯片累计出货超过3.8亿颗，落地产品超过1100款。\n\n海思还面向开发者开放了星闪 Mesh。它主打统一组网、调度和时间，用来缓解智能家居设备变多后的卡顿和断连。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-27",
+              "region": "cn",
+              "featured": true,
+              "links": [
+                {
+                  "title": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/048/007.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "chinese-firms-restrict-anthropic-20261227",
+              "title": "多家中国企业限制 Anthropic 获取或使用相关资源",
+              "excerpt": "声湃、蚂蚁集团旗下 inclusionAI 和原点星辉先后出手，分别从内容访问和开源模型授权上，限制 Anthropic 获取或使用相关资源。\n\n起因是 Anthropic 宣布，从下一代 Claude Opus 起，限制外部用户用它做大语言模型预训练相关研究。声湃称，过去一年 ClaudeBot 等对其音频的抓取明显增多，但几乎没有给创作者带来听众。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-26",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/047/928.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "daily-token-calls-1200t-20261227",
+              "title": "我国日均词元调用量已超过1200万亿",
+              "excerpt": "国家数据局介绍，截至2026年11月底，我国日均词元调用量已超过1200万亿。这个数从2024年初的1000亿，增至今年6月的500万亿，近半年又增长了一倍多。\n\n国家数据局局长刘烈宏说，将2027年确定为“数智驱动 数据要素价值释放提升年”。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-26",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "我国日均词元调用量超1200万亿",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/fortune/20261226/75139023109544d88fe5840d95ec5b92/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "korea-modu-ai-sovereignty-20261227",
+              "title": "韩国总统李在明力推全民AI，称不能把命脉交给他国企业",
+              "excerpt": "韩国总统李在明12月26日在社交媒体谈政府全民AI服务 ModuAI，称AI已是日常生活的必需工具，国家命脉不能完全依赖他国民营企业。\n\n他说，外国AI眼下或许免费，但随时可能被封锁或大幅涨价，所以需要在最坏情况下仍能使用的主权AI。ModuAI 于12月15日上线。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-26",
+              "region": "global",
+              "links": [
+                {
+                  "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/047/982.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "microsoft-onedrive-ai-agents-20261227",
+              "title": "微软确认 OneDrive 和 SharePoint 开发已引入AI智能体编程",
+              "excerpt": "微软应用与智能体业务执行副总裁 Jeff Teper 12月24日发文确认，OneDrive 和 SharePoint 团队正在借助AI智能体做软件开发，目标是提升安全性、可靠性和运行速度。\n\n微软此前也承认，部分项目代码仓库里可能已有20%到30%的代码由软件自动生成。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-27",
+              "region": "global",
+              "links": [
+                {
+                  "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/047/993.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "japan-cyberattacks-double-20261227",
+              "title": "日本2026年网络攻击受害事件达1285起，同比翻倍",
+              "excerpt": "据共同社报道，趋势科技统计，截至12月15日，日本企业和地方政府公布的2026年网络攻击受害事件为1285起，超过上年的两倍。2025年是594起。\n\n趋势科技认为，滥用AI的现象已经很普遍，攻击更快、数量也明显增加。10月有269起，是年内单月最高。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-26",
+              "region": "global",
+              "links": [
+                {
+                  "title": "2026 年日本网络攻击受害事件达 1285 起，同比翻倍",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/047/926.htm",
+                  "lang": "zh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "markets",
+          "heading": "财经与市场",
+          "stories": [
+            {
+              "id": "miit-2027-competition-capacity-20261227",
+              "title": "工信部：2027年综合整治无序竞争，做好光伏、锂电池产能调控",
+              "excerpt": "全国工业和信息化工作会议12月25日至26日在京召开。会议提出，2027年要加强和改进行业治理，综合整治无序非理性竞争，做好光伏、锂电池等的产能调控。\n\n会上还提出，明年要全力保持工业经济平稳增长，实施新一轮制造业重点产业链高质量发展行动，提升关键矿产资源产业核心竞争力。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-26",
+              "region": "cn",
+              "featured": true,
+              "links": [
+                {
+                  "title": "工信部：2027年综合整治无序非理性竞争 做好光伏、锂电池等的产能调控",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4397037.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "工业和信息化部：明年全力保持工业经济平稳增长",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/fortune/20261226/8a3b70025fa24cbd9aca995c20c1f0ff/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "futures-options-177-20261227",
+              "title": "今年新增13个期货期权品种，全市场上市品种增至177个",
+              "excerpt": "2026年我国期货市场新增13个品种，全市场上市品种总数达到177个。新增里期货只有3个，分别是葵花籽油、氢氧化锂和瓦楞原纸，其余10个是期权。\n\n这些品种覆盖黑色、有色、能源、农产品、新能源和造纸包装等方向。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-26",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "2026年新增13个！我国期货、期权上市品种增至177个",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4397149.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "ai-glasses-retail-20261227",
+              "title": "前11个月AI眼镜网上零售额同比增长83.3%",
+              "excerpt": "商务部大数据监测显示，今年1月至11月，重点监测平台智能穿戴产品网上零售额同比增长14.5%。其中智能手表增长18.7%，AI眼镜增长83.3%。\n\n这组数据由中国国际电子商务中心主任徐兴锋12月26日在江西南昌介绍。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-27",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4397206.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "fed-minutes-year-end-markets-20261227",
+              "title": "全球市场迎年度收官，美联储会议纪要成下周焦点",
+              "excerpt": "财联社报道，2026年进入最后一周，海外经济数据和企业财报较为清淡。北京时间12月31日凌晨3点，美联储将公布12月货币政策会议纪要。\n\n12月议息会议上，美联储加息25个基点，联邦基金利率目标区间上调至4%至4.25%。美国财政部下周还将合计拍卖1830亿美元中期国债。美股今年只剩最后四个交易日。",
+              "type": "文章",
+              "source": "财联社",
+              "date": "12-27",
+              "region": "global",
+              "links": [
+                {
+                  "title": "环球下周看点：全球市场迎年度收官，美联储会议纪要成焦点",
+                  "site": "新浪财经",
+                  "href": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfnzve0098263.shtml",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "germany-industry-fifth-decline-20261227",
+              "title": "德国2026年工业产出预计连续第五年下降",
+              "excerpt": "德国工业联合会预测，2026年德国工业产出将下降1.5%，为连续第五年下降。\n\n联合会负责人塔娅·根纳说，许多工厂远低于产能运转，越来越多中小企业倒闭。她还表示，由于成本高，德国在吸引新投资上落后于其他欧洲国家。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-26",
+              "region": "global",
+              "links": [
+                {
+                  "title": "德国2026年工业产出预计连续第五年下降",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4397162.html",
+                  "lang": "zh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "general",
+          "heading": "综合热点",
+          "stories": [
+            {
+              "id": "ccdi-holiday-discipline-20261227",
+              "title": "中纪委印发通知，要求做好元旦春节期间正风肃纪工作",
+              "excerpt": "中共中央纪委日前印发通知，要求各级纪检监察机关做好2027年元旦春节期间正风肃纪工作。\n\n通知要求整治抓工作敷衍应付、搞总结弄虚作假等问题，并从严查处违规吃喝、违规收送礼品礼金、公车私用等行为。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-26",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "做好元旦春节期间正风肃纪工作 中纪委印发通知",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/politics/20261226/9ed8f5a8cc014859a91de5f48c18a3c4/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "zidan-ku-silk-returned-20261227",
+              "title": "子弹库战国帛书三卷全部回归祖国",
+              "excerpt": "国家文物局12月26日宣布，子弹库战国帛书第一卷回归祖国。加上去年5月回归的第二卷、第三卷，这批我国现存最早的帛书至此全部回归。\n\n子弹库帛书1942年发现，1946年流入美国。2026年11月9日，国家文物局接收了美国亚瑟·M·赛克勒基金会赠与的第一卷。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-26",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "国宝终得合璧 我国现存最早的帛书全部回归祖国",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/politics/20261226/df21f4bdc99c464081e60c820a8b1429/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "hengshui-huanghua-rail-20261227",
+              "title": "衡水至黄骅港高铁将于12月28日开通运营",
+              "excerpt": "国铁集团介绍，衡水至黄骅港高速铁路将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达。\n\n线路正线全长224公里，设计时速250公里，全线共设11座车站。开通初期每日最高安排开行动车组列车18列。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-26",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "衡水至黄骅港高铁12月28日开通运营",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/local/20261226/d32d36fa84c445439066dd6f808214ae/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "israel-hezbollah-chief-of-staff-20261227",
+              "title": "以军称打死黎真主党武装总参谋长",
+              "excerpt": "以色列国防军26日晚发表声明，称以军在对黎巴嫩代希耶地区的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。\n\n以军称，他约一年前出任这一职务。BBC的报道标题是以色列称已对这名高级指挥官发动空袭。黎巴嫩媒体另报道当晚另一次空袭造成3人死亡，是否与这次行动有关尚不清楚。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-27",
+              "region": "global",
+              "featured": true,
+              "links": [
+                {
+                  "title": "以军称打死黎真主党武装总参谋长",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261227/5b529bb3c1af403d9f51fcfb39c2b162/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "beirut-airport-protest-flights-20261227",
+              "title": "贝鲁特机场因抗议封路，27日上午暂停航班",
+              "excerpt": "黎巴嫩民航局和贝鲁特机场管理局说，受抗议者封锁通往机场道路影响，贝鲁特机场将于当地时间27日6时至12时暂停所有进出港航班。\n\n黎真主党支持者26日在机场附近设置路障，并焚烧轮胎。抗议从本月1日开始，反对黎内阁将一起涉及真主党的爆炸物运输案移交司法委员会审理。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-27",
+              "region": "global",
+              "links": [
+                {
+                  "title": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261227/2979fe5ba16949a9b14c25273e51b285/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "nigeria-crowd-crush-20261227",
+              "title": "尼日利亚再次发生踩踏事故，至少20人死亡",
+              "excerpt": "尼日利亚东北部包奇州政府26日说，该州当天发生踩踏，造成至少20人死亡。当地原计划举行圣诞食品发放活动，凌晨4时起就有大批民众聚集在州长官邸门口。\n\n此前一天，克罗斯河州一场圣诞慈善活动发放物资时也发生踩踏，造成19人死亡、12人受伤。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-27",
+              "region": "global",
+              "links": [
+                {
+                  "title": "尼日利亚再次发生踩踏事故 至少20人死亡",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261227/8e9f9c1277c64a4aa24a399ade53bc9b/c.html",
+                  "lang": "zh"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-26",
       "label": "12月26日 · 周六",
       "coverage": "2026年12月25日—12月26日早间",
