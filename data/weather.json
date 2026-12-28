@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-27T08:08:58+08:00",
+  "generatedAt": "2026-12-28T08:11:25+08:00",
   "location": {
     "name": "广州黄埔",
     "latitude": 23.1814,
@@ -29,25 +29,25 @@
     "forecast": "qc-meteo forecast --lat 23.1814 --lon 113.4806 --model ifs --hourly temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,precipitation,cloud_cover,shortwave_radiation --days 7 --format json",
     "warnings": "qc-meteo warnings --city 广州 --format json"
   },
-  "chatBrief": "广州黄埔今天 4.4–13.9°C，厚冬装；不用带伞。黄埔暂无单独预警，广州多区有森林火险黄色预警，明起明显降温，最低大约 2.9°C。",
+  "chatBrief": "广州黄埔今天 3–16.3°C，厚冬装；不用带伞。黄埔森林火险黄色预警生效，广州同时有森林火险黄色预警，未来几天会升温，最高大约 23.6°C。",
   "today": {
-    "date": "2026-12-27",
-    "weekday": "周日",
+    "date": "2026-12-28",
+    "weekday": "周一",
     "hourCount": 24,
-    "summary": "晴",
+    "summary": "晴到多云",
     "lead": "穿厚冬装。不用带伞。",
-    "tempMin": 4.4,
-    "tempMax": 13.9,
-    "tempMean": 8.3,
-    "apparentMin": -0.8,
-    "apparentMax": 10.7,
-    "diurnalRange": 9.5,
+    "tempMin": 3.0,
+    "tempMax": 16.3,
+    "tempMean": 9.5,
+    "apparentMin": -0.5,
+    "apparentMax": 13.8,
+    "diurnalRange": 13.3,
     "precipMm": 0.0,
-    "windMaxMs": 4.72,
-    "windBeaufort": 3,
-    "windLabel": "3 级微风",
-    "cloudCover": 0,
-    "shortwavePeak": 718,
+    "windMaxMs": 2.22,
+    "windBeaufort": 2,
+    "windLabel": "2 级轻风",
+    "cloudCover": 36,
+    "shortwavePeak": 661,
     "shortwavePeakHour": "13:00",
     "morningCommute": {
       "label": "早通勤",
@@ -66,26 +66,26 @@
       "text": "无雨"
     },
     "advice": {
-      "dress": "厚冬装，注意防寒。早上 7–9 点体感约 -0.7°C，中午约 10.7°C，日温差 9.5°C。昼夜温差大，早晚记得加衣服。晚通勤体感约 4.5°C，比早上暖和。",
+      "dress": "厚冬装，注意防寒。早上 7–9 点体感约 -0.3°C，中午约 13.8°C，日温差 13.3°C。昼夜温差大，早晚记得加衣服。晚通勤体感约 8.8°C，比早上暖和。",
       "umbrella": "不用带伞。早通勤 7–9 点和晚通勤 17–20 点都没有降水。",
-      "sunWind": "日照强，涂防晒并尽量戴帽，中午少暴晒。最大风速约 4.7 米/秒，3 级微风，不用防风。"
+      "sunWind": "日照较强，建议涂防晒、戴帽子。最大风速约 2.2 米/秒，2 级轻风，不用防风。"
     },
     "metrics": [
       {
         "label": "气温",
-        "value": "4.4–13.9°C"
+        "value": "3–16.3°C"
       },
       {
         "label": "体感",
-        "value": "-0.8–10.7°C"
+        "value": "-0.5–13.8°C"
       },
       {
         "label": "温差",
-        "value": "9.5°C"
+        "value": "13.3°C"
       },
       {
         "label": "风力",
-        "value": "3 级微风"
+        "value": "2 级轻风"
       },
       {
         "label": "降水",
@@ -95,102 +95,83 @@
     "marks": []
   },
   "outlook": {
-    "headline": "下周五到下周六明显降温，最低大约 8.2°C，体感大约 4.5°C。",
-    "from": "2026-12-28",
-    "to": "2027-01-02",
+    "headline": "明天起回暖，周四最高大约 23.6°C。",
+    "from": "2026-12-29",
+    "to": "2027-01-03",
     "signals": [
-      "降温"
+      "升温"
     ],
     "days": [
       {
-        "date": "2026-12-28",
-        "weekday": "周一",
-        "offset": 1,
-        "hourCount": 24,
-        "summary": "晴",
-        "tempMin": 2.9,
-        "tempMax": 17.2,
-        "tempMean": 10.2,
-        "apparentMin": -0.8,
-        "apparentMax": 15.6,
-        "precipMm": 0.0,
-        "windMaxMs": 2.44,
-        "windBeaufort": 2,
-        "windLabel": "2 级轻风",
-        "marks": []
-      },
-      {
         "date": "2026-12-29",
         "weekday": "周二",
-        "offset": 2,
+        "offset": 1,
         "hourCount": 24,
-        "summary": "多云到阴有小雨",
-        "tempMin": 12.4,
-        "tempMax": 21.0,
-        "tempMean": 15.5,
-        "apparentMin": 10.4,
-        "apparentMax": 21.2,
-        "precipMm": 1.5,
-        "windMaxMs": 2.2,
+        "summary": "晴到多云",
+        "tempMin": 7.6,
+        "tempMax": 20.5,
+        "tempMean": 14.1,
+        "apparentMin": 4.9,
+        "apparentMax": 19.5,
+        "precipMm": 0.0,
+        "windMaxMs": 2.31,
         "windBeaufort": 2,
         "windLabel": "2 级轻风",
         "marks": [
-          "雨",
           "升温"
         ]
       },
       {
         "date": "2026-12-30",
         "weekday": "周三",
-        "offset": 3,
+        "offset": 2,
         "hourCount": 24,
-        "summary": "阴有小雨",
-        "tempMin": 15.0,
-        "tempMax": 20.6,
-        "tempMean": 17.3,
-        "apparentMin": 15.6,
-        "apparentMax": 23.1,
-        "precipMm": 1.8,
-        "windMaxMs": 2.64,
+        "summary": "多云到阴",
+        "tempMin": 12.9,
+        "tempMax": 21.2,
+        "tempMean": 16.9,
+        "apparentMin": 12.1,
+        "apparentMax": 22.5,
+        "precipMm": 0.0,
+        "windMaxMs": 2.52,
         "windBeaufort": 2,
         "windLabel": "2 级轻风",
         "marks": [
-          "雨"
+          "升温"
         ]
       },
       {
         "date": "2026-12-31",
         "weekday": "周四",
-        "offset": 4,
+        "offset": 3,
         "hourCount": 24,
-        "summary": "多云有小雨",
-        "tempMin": 17.9,
-        "tempMax": 25.8,
-        "tempMean": 20.4,
-        "apparentMin": 16.3,
-        "apparentMax": 27.2,
-        "precipMm": 0.9,
-        "windMaxMs": 5.2,
+        "summary": "多云",
+        "tempMin": 16.3,
+        "tempMax": 23.6,
+        "tempMean": 19.2,
+        "apparentMin": 16.5,
+        "apparentMax": 25.0,
+        "precipMm": 0.0,
+        "windMaxMs": 4.3,
         "windBeaufort": 3,
         "windLabel": "3 级微风",
         "marks": [
-          "雨",
           "升温"
         ]
       },
       {
         "date": "2027-01-01",
         "weekday": "周五",
-        "offset": 5,
+        "offset": 4,
         "hourCount": 24,
-        "summary": "多云",
-        "tempMin": 14.4,
-        "tempMax": 18.4,
-        "tempMean": 16.4,
+        "summary": "阴",
+        "tempMin": 14.6,
+        "tempMax": 17.7,
+        "tempMean": 16.0,
         "apparentMin": 11.8,
-        "apparentMax": 15.8,
+        "apparentMax": 15.6,
         "precipMm": 0.0,
-        "windMaxMs": 5.0,
+        "windMaxMs": 4.63,
         "windBeaufort": 3,
         "windLabel": "3 级微风",
         "marks": [
@@ -200,20 +181,36 @@
       {
         "date": "2027-01-02",
         "weekday": "周六",
-        "offset": 6,
+        "offset": 5,
         "hourCount": 24,
-        "summary": "阴有小雨",
-        "tempMin": 8.2,
-        "tempMax": 14.0,
-        "tempMean": 11.3,
-        "apparentMin": 4.5,
-        "apparentMax": 11.3,
-        "precipMm": 1.2,
-        "windMaxMs": 5.41,
+        "summary": "多云到阴",
+        "tempMin": 12.1,
+        "tempMax": 18.5,
+        "tempMean": 14.9,
+        "apparentMin": 8.4,
+        "apparentMax": 16.6,
+        "precipMm": 0.0,
+        "windMaxMs": 4.81,
         "windBeaufort": 3,
         "windLabel": "3 级微风",
+        "marks": []
+      },
+      {
+        "date": "2027-01-03",
+        "weekday": "周日",
+        "offset": 6,
+        "hourCount": 24,
+        "summary": "多云到阴",
+        "tempMin": 8.8,
+        "tempMax": 14.5,
+        "tempMean": 12.0,
+        "apparentMin": 5.2,
+        "apparentMax": 12.3,
+        "precipMm": 0.0,
+        "windMaxMs": 3.01,
+        "windBeaufort": 2,
+        "windLabel": "2 级轻风",
         "marks": [
-          "雨",
           "降温"
         ]
       }
@@ -221,21 +218,54 @@
   },
   "warnings": {
     "status": "ok",
-    "updatedAt": "2026-12-27T08:05:34+08:00",
+    "updatedAt": "2026-12-28T08:06:59+08:00",
     "source": "中央气象台 (nmc.cn)",
     "sourceUrl": "http://www.nmc.cn/",
-    "huangpu": [],
-    "city": [],
+    "huangpu": [
+      {
+        "id": "44011241600000_20261227113024",
+        "adcode": "440112",
+        "title": "广东省广州市黄埔区气象台发布森林火险黄色预警信号",
+        "type": "森林火险",
+        "level": "黄色",
+        "levelEn": "yellow",
+        "issuer": "广东省广州市黄埔区气象台",
+        "issueTime": "2026-12-27T11:30:00+08:00",
+        "matchScope": "district",
+        "sourceUrl": "http://www.nmc.cn/publish/alarm/44011241600000_20261227113024.html",
+        "description": "【黄埔森林火险黄色预警信号】预计未来几天我区天气干燥，森林火险气象等级为三级，林内可燃物较易燃烧，森林火灾较易发生，黄埔区气象台于27日11时30分发布黄埔区森林火险黄色预警信号，请注意森林防火和家居用火用电安全。"
+      }
+    ],
+    "city": [
+      {
+        "id": "44010041600000_20261227113131",
+        "adcode": "440100",
+        "title": "广东省广州市气象台发布森林火险黄色预警信号",
+        "type": "森林火险",
+        "level": "黄色",
+        "levelEn": "yellow",
+        "issuer": "广东省广州市气象台",
+        "issueTime": "2026-12-27T11:30:00+08:00",
+        "matchScope": "city",
+        "sourceUrl": "http://www.nmc.cn/publish/alarm/44010041600000_20261227113131.html"
+      }
+    ],
     "otherSummary": {
-      "districtCount": 1,
-      "text": "黄埔暂无单独预警。广州其他 1 个区有生效预警：从化为森林火险黄色。",
+      "districtCount": 7,
+      "text": "广州其他 7 个区有生效预警：荔湾、海珠、白云、番禺、花都、南沙、增城为森林火险黄色。",
       "groups": [
         {
           "type": "森林火险",
           "level": "黄色",
           "levelEn": "yellow",
           "districts": [
-            "从化"
+            "荔湾",
+            "海珠",
+            "白云",
+            "番禺",
+            "花都",
+            "南沙",
+            "增城"
           ]
         }
       ]

@@ -11,6 +11,365 @@
   },
   "digests": [
     {
+      "id": "2026-12-28",
+      "label": "12月28日 · 周一",
+      "coverage": "2026年12月27日—12月28日早间",
+      "summary": "前11个月规上工业利润增长14.8%，特朗普改口称不会签署芯片管制法案但允许其生效；比亚迪推送天神之眼C城市领航，京沪高铁今起可一站直达；古巴国家主席称不希望但也不惧怕战争。",
+      "categories": [
+        {
+          "id": "tech",
+          "heading": "科技与 AI",
+          "stories": [
+            {
+              "id": "china-intelligent-computing-308-pflops-20261228",
+              "title": "国家数据局：我国智算规模达308万PFLOPS",
+              "excerpt": "据中青报报道，国家数据局介绍，截至目前我国智算规模已达308万PFLOPS。智算主要指面向AI训练和推理的算力，由GPU等加速芯片主导。\n\n国家数据局还提到，2027年将深化全国一体化数据市场建设，加快出台支持合法获取的数据用于AI训练和推理的政策，并组织制定《国家数据基础设施建设行动计划》。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-27",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "国家数据局：我国智算规模达 308 万 PFLOPS",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/048/211.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "byd-gods-eye-c-city-noa-20261228",
+              "title": "比亚迪发布天神之眼C城市领航（视觉版），300万用户可终身免费使用",
+              "excerpt": "12月27日晚的比亚迪智能化发布会上，天神之眼C城市领航（视觉版）正式发布，即日起分批OTA推送，覆盖300万用户，并承诺终身免费。首批覆盖钛7、汉、宋Pro、海豚、海狮06。\n\n比亚迪说，这次推的是城市领航，不是此前规划的记忆领航。系统用了专属的MoE混合专家模型，路测投入500名工程师，在全国100多座城市累计测试超过350万公里。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-27",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/048/226.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "geely-constellation-07-launch-20261228",
+              "title": "我国成功发射吉利星座07组卫星",
+              "excerpt": "12月27日8时51分，太原卫星发射中心在山东海阳附近海域用捷龙三号运载火箭，成功把吉利星座07组卫星送入预定轨道。\n\n央广网报道称，这次采用“一箭12星”方式发射，任务取得圆满成功。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-27",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "我国成功发射吉利星座07组卫星",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/photo/20261227/2b9341c26e284a5eb7a6c771ee9bb0c3/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "央广财经早报｜黄金上涨；多部门共商完善稳市机制；前11月规模以上工业企业利润同比增长14.8%",
+                  "site": "央广网",
+                  "href": "https://finance.cnr.cn/ycbd/20261228/t20261228_527917990.shtml",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "sk-hynix-hbm4e-mass-production-20261228",
+              "title": "SK海力士宣布启动HBM4E量产",
+              "excerpt": "SK海力士当地时间27日表示，已开始生产下一代八层HBM4E芯片。首款产品堆叠容量32GB，公司称单引脚速率超过每秒160亿比特，能效比上一代提升超过20%。\n\nSK海力士说，尽早量产可以更快向全球多家客户提供用于认证的生产级产品。三星和美光此前也公布了各自的HBM4E样品进展。",
+              "type": "文章",
+              "source": "财联社",
+              "date": "12-27",
+              "region": "global",
+              "links": [
+                {
+                  "title": "SK海力士宣布启动HBM4E量产！内存霸主之争日渐白热化",
+                  "site": "财联社",
+                  "href": "https://www.cls.cn/detail/2573652",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "google-gemini-crypto-abuse-guard-20261228",
+              "title": "谷歌为Gemini新模型部署防滥用措施，禁止用来破解密码学方案",
+              "excerpt": "Google DeepMind周日宣布，已开始为最新的Gemini模型Carbon和Neon部署安全防护，防止用户利用Gemini破解目前广泛使用的密码学方案。\n\n谷歌还会更新生成式AI禁止使用政策，明确禁止用旗下模型削弱主流加密软件的安全性。防御人员仍可用Gemini做合法安全工作，比如把现有代码迁移到后量子密码方案。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-28",
+              "region": "global",
+              "links": [
+                {
+                  "title": "谷歌开始为 Gemini 新模型部署防滥用措施，禁止破解密码学方案",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/048/278.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "vodafone-uk-cyberattack-20261228",
+              "title": "英国运营商沃达丰遭网络攻击，部分客户信息被未授权访问",
+              "excerpt": "英国移动运营商沃达丰确认遭受网络攻击，部分客户的少量信息泄露。公司称事件发生在12月22日，受影响客户不足2.5万人，已直接通知这些客户。\n\n沃达丰已把此事通报执法部门和监管机构，并表示事件发生后没有监测到其他可疑活动。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-28",
+              "region": "global",
+              "links": [
+                {
+                  "title": "英国运营商沃达丰遭网络攻击，部分客户信息遭未授权访问",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/048/277.htm",
+                  "lang": "zh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "markets",
+          "heading": "财经与市场",
+          "stories": [
+            {
+              "id": "industrial-profits-jan-nov-20261228",
+              "title": "前11个月规上工业利润增长14.8%，电子行业利润同比翻倍",
+              "excerpt": "国家统计局12月27日公布，1—11月份全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。11月份利润同比增长4.9%，增速较前期有所放缓。\n\n电子行业利润同比增长一倍，拉动全部规上工业企业利润增长10个百分点。1—11月份高技术制造业利润增长51.3%，装备制造业利润增长18.8%，都明显快于工业整体。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-27",
+              "region": "cn",
+              "featured": true,
+              "links": [
+                {
+                  "title": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/fortune/20261227/ab8d3e4e3a2f4c1ea15a197ceec88582/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "前11月规上工业利润增长14.8% 新动能持续壮大 电子行业利润同比翻倍",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4397506.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "mofcom-us-trade-barrier-probe-done-20261228",
+              "title": "商务部：对美两起贸易壁垒调查已如期完成，结论将适时公布",
+              "excerpt": "商务部新闻发言人表示，针对美方相关对华两起301调查，商务部今年3月27日对等发起两起贸易壁垒调查，涉及美国“破坏全球产供链”和“阻碍绿色产品贸易”，后延期至12月27日。\n\n发言人说，截至目前两案调查已如期完成，商务部已依法得出最终调查结论，将适时公布。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-27",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/fortune/20261227/95c7efcfa81b4c1a8e1c97aa716649f6/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "a-share-dividends-2-51-trillion-20261228",
+              "title": "A股年末迎来分红潮，年内现金分红规模达2.51万亿元",
+              "excerpt": "Wind数据显示，截至12月27日，按股权登记日统计，年内A股上市公司现金分红规模已达2.51万亿元，连续第五年站上2万亿元台阶。\n\n2026年最后一周，又一批上市公司将完成分红派息。证券时报提到，新“国九条”以来，监管围绕分红与回购搭了一套政策体系，推动上市公司提高投资者回报。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-27",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "A股年末迎来分红潮 全年规模突破2.5万亿元 上市公司现金分红规模已连续第五年站上2万亿元台阶",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4397510.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "trump-wont-sign-chip-export-bill-20261228",
+              "title": "特朗普称不会签署芯片管制法案，但允许其在没有签名的情况下成为法律",
+              "excerpt": "美国总统特朗普当地时间27日发文称，不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。BBC报道说，他同时表示会允许这项立法在没有他签名的情况下推进。\n\n如果总统在收到法案后10天内既不签署也不否决，法案会自动成为法律。BBC指出，这和他本周早些时候表示会签署国会通过的这项法案相比，是一次转变。",
+              "type": "文章",
+              "source": "财联社",
+              "date": "12-28",
+              "region": "global",
+              "featured": true,
+              "links": [
+                {
+                  "title": "特朗普发文称不会签署芯片管制法案 因为它“没有必要”且会严重损害美中关系",
+                  "site": "财联社",
+                  "href": "https://www.cls.cn/detail/2573856",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Trump says he will let export-control bill become law without his signature",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+                  "lang": "en"
+                },
+                {
+                  "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "korea-japan-stocks-open-lower-20261228",
+              "title": "日韩股市周一开盘走低，韩国KOSPI跌1.4%",
+              "excerpt": "界面新闻快讯显示，12月28日韩国KOSPI指数开盘下跌1.4%，报5173.20点；日经225指数低开0.24%，报60102.01点。\n\nCNBC随后报道，日本股市周一盘中日经225跌0.36%，韩国KOSPI跌1.32%，澳大利亚市场因假日休市。",
+              "type": "文章",
+              "source": "界面新闻",
+              "date": "12-28",
+              "region": "global",
+              "links": [
+                {
+                  "title": "日韩股市开盘",
+                  "site": "界面新闻",
+                  "href": "https://www.jiemian.com/article/15493223.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Stock futures are little changed ahead of final trading week of 2026: Live updates",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "general",
+          "heading": "综合热点",
+          "stories": [
+            {
+              "id": "rail-timetable-beijing-shanghai-direct-20261228",
+              "title": "全国铁路今起实行新运行图，京沪高铁首次开行一站直达",
+              "excerpt": "12月28日零时起，全国铁路实行2027年一季度列车运行图，同时实施第二批列车车次变更，启用新的动车组列车车次编码体系。\n\n京沪高铁首次开行北京南至上海虹桥的一站直达列车4列，1318公里中途不停，最快4小时08分。调图后，京沪高铁列车全部由复兴号担当、按时速350公里运行，平均旅行速度提升3.6%。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-28",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "12月28日起全国铁路实行新列车运行图",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/photo/20261227/8a2e1970694e4389a65e69654d84472a/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "仅需 4 小时 08 分：今起京沪高铁可“一站直达”，1318 公里中途不停",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/048/276.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "shandong-hongkong-direct-train-20261228",
+              "title": "山东首趟直达香港高铁开行",
+              "excerpt": "12月28日6时56分，G870次列车从青岛站始发前往香港西九龙站，山东省首趟直达香港的高铁列车开行。\n\n列车途经济南西、合肥西、南昌西、深圳北等27个车站，串联沿途5省18市，当日20时10分抵达香港西九龙站，全程运行13小时14分。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-28",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "山东首趟直达香港高铁列车开行",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4397580.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "ren-zhufeng-under-investigation-20261228",
+              "title": "江西省委原常委任珠峰接受审查调查",
+              "excerpt": "新华社12月27日报道，江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-27",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "江西省委原常委任珠峰接受审查调查",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/politics/20261227/05266250e1354914b77d77b257cfa032/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "cuba-president-not-afraid-of-war-20261228",
+              "title": "古巴国家主席：不希望但也不惧怕发生战争",
+              "excerpt": "古巴国家主席迪亚斯-卡内尔27日表示，古巴不希望但也不惧怕发生战争，将不惜一切代价捍卫自身主权。他说，美国对古巴的军事侵略不可能有任何正当理由，古巴并非也永远不会成为美国的威胁。\n\n同一天，美国总统特朗普称古巴拥有并正在生产导弹和无人机，但拒绝谈论可能对古采取军事行动的具体细节。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-27",
+              "region": "global",
+              "links": [
+                {
+                  "title": "古巴国家主席：不希望但也不惧怕发生战争",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261228/c21fa8df0f354bbe9492f529f2f0682f/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "特朗普称古巴拥有并正在生产导弹和无人机",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261228/0fbedc51889d4bdbb74a63542a679752/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "mozambique-attack-34-killed-20261228",
+              "title": "莫桑比克北部发生恐怖袭击，至少34人死亡",
+              "excerpt": "据莫桑比克《国家报》27日报道，该国北部尼亚萨省尼佩佩区日前发生恐怖袭击，造成至少34人死亡、16人失踪。\n\n报道援引当地人士的话称，武装人员20日袭击了尼佩佩区一座正在举行宗教活动的教堂，随后发现34具遗体。莫桑比克警察副总司令证实了上述报道。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-28",
+              "region": "global",
+              "links": [
+                {
+                  "title": "莫桑比克北部发生恐怖袭击致至少34人死亡",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261228/9da7843de1144bfd9feff4b0399caa38/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "serbia-presidential-election-sajcic-20261228",
+              "title": "塞尔维亚“学生再次获胜”团体宣布萨伊契奇赢得总统选举",
+              "excerpt": "当地时间27日晚，“学生再次获胜”公民团体宣布，其推举的总统候选人、贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜，首轮得票率大幅超过50%，无需进入第二轮。\n\n塞尔维亚选举委员会仍在陆续公布计票结果。截至当地时间27日22时10分，8307个投票站中有2840个完成计票，实时结果显示萨伊契奇得票率82.07%。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-28",
+              "region": "global",
+              "links": [
+                {
+                  "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261228/823fa48333c445eaa8a1ec001a7c5c8d/c.html",
+                  "lang": "zh"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-27",
       "label": "12月27日 · 周日",
       "coverage": "2026年12月26日—12月27日早间",

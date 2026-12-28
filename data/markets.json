@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-27T08:08:54+08:00",
+  "generatedAt": "2026-12-28T08:12:21+08:00",
   "quotes": [
     {
       "id": "au9999",
@@ -507,20 +507,16 @@
       "name": "纽约黄金",
       "group": "gold",
       "detail": "COMEX 黄金期货，主力连续",
-      "price": 3653.85,
-      "change": 2.85,
-      "changePct": 0.08,
+      "price": 3632.87,
+      "change": -20.98,
+      "changePct": -0.57,
       "unit": "美元/盎司",
       "decimals": 2,
-      "sessionDate": "2026-12-25",
-      "asOf": "2026-12-25T02:44:00+08:00",
+      "sessionDate": "2026-12-28",
+      "asOf": "2026-12-28T08:11:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/GC.shtml",
       "history": [
-        {
-          "date": "2026-07-17",
-          "close": 4022.7
-        },
         {
           "date": "2026-07-20",
           "close": 4011.8
@@ -996,9 +992,13 @@
         {
           "date": "2026-12-25",
           "close": 3653.85
+        },
+        {
+          "date": "2026-12-28",
+          "close": 3632.87
         }
       ],
-      "clock": "02:44",
+      "clock": "08:11",
       "clockKind": "tick"
     },
     {
@@ -1505,20 +1505,16 @@
       "name": "纽约白银",
       "group": "silver",
       "detail": "COMEX 白银期货，主力连续",
-      "price": 42.83,
-      "change": 0.025,
-      "changePct": 0.06,
+      "price": 42.567,
+      "change": -0.263,
+      "changePct": -0.61,
       "unit": "美元/盎司",
       "decimals": 3,
-      "sessionDate": "2026-12-25",
-      "asOf": "2026-12-25T02:44:00+08:00",
+      "sessionDate": "2026-12-28",
+      "asOf": "2026-12-28T08:11:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/SI.shtml",
       "history": [
-        {
-          "date": "2026-07-17",
-          "close": 56.205
-        },
         {
           "date": "2026-07-20",
           "close": 56.66
@@ -1994,9 +1990,13 @@
         {
           "date": "2026-12-25",
           "close": 42.83
+        },
+        {
+          "date": "2026-12-28",
+          "close": 42.567
         }
       ],
-      "clock": "02:44",
+      "clock": "08:11",
       "clockKind": "tick"
     },
     {
@@ -2004,20 +2004,16 @@
       "name": "布伦特原油",
       "group": "oil",
       "detail": "布伦特原油",
-      "price": 87.91,
-      "change": -0.06,
-      "changePct": -0.07,
+      "price": 87.33,
+      "change": -0.58,
+      "changePct": -0.66,
       "unit": "美元/桶",
       "decimals": 2,
-      "sessionDate": "2026-12-25",
-      "asOf": "2026-12-25T03:00:00+08:00",
+      "sessionDate": "2026-12-28",
+      "asOf": "2026-12-28T08:11:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/OIL.shtml",
       "history": [
-        {
-          "date": "2026-07-17",
-          "close": 88.33
-        },
         {
           "date": "2026-07-20",
           "close": 88.81
@@ -2493,9 +2489,13 @@
         {
           "date": "2026-12-25",
           "close": 87.91
+        },
+        {
+          "date": "2026-12-28",
+          "close": 87.33
         }
       ],
-      "clock": "03:00",
+      "clock": "08:11",
       "clockKind": "tick"
     },
     {
@@ -2503,20 +2503,16 @@
       "name": "WTI 原油",
       "group": "oil",
       "detail": "NYMEX WTI 原油期货，主力连续",
-      "price": 80.6,
-      "change": -0.02,
-      "changePct": -0.02,
+      "price": 80.18,
+      "change": -0.42,
+      "changePct": -0.52,
       "unit": "美元/桶",
       "decimals": 2,
-      "sessionDate": "2026-12-25",
-      "asOf": "2026-12-25T02:44:00+08:00",
+      "sessionDate": "2026-12-28",
+      "asOf": "2026-12-28T08:11:00+08:00",
       "source": "新浪财经",
       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/CL.shtml",
       "history": [
-        {
-          "date": "2026-07-17",
-          "close": 81.77
-        },
         {
           "date": "2026-07-20",
           "close": 82.42
@@ -2992,9 +2988,13 @@
         {
           "date": "2026-12-25",
           "close": 80.6
+        },
+        {
+          "date": "2026-12-28",
+          "close": 80.18
         }
       ],
-      "clock": "02:44",
+      "clock": "08:11",
       "clockKind": "tick"
     }
   ],
@@ -9894,7 +9894,7 @@
   "problems": [
     {
       "id": "fuel",
-      "message": "国内成品油这次没有刷新（HTTP Error 404: Not Found），沿用上次快照"
+      "message": "国内成品油这次没有刷新（<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>），沿用上次快照"
     }
   ]
 }
