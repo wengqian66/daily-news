@@ -11,6 +11,364 @@
   },
   "digests": [
     {
+      "id": "2026-12-29",
+      "label": "12月29日 · 周二",
+      "coverage": "2026年12月28日—12月29日早间",
+      "summary": "今天最大的事是古巴宣布和美国断交；国内 2027 年关税调整方案出炉，A股成交缩到一年半新低，摩尔线程也要发新一代旗舰 GPU。",
+      "categories": [
+        {
+          "id": "tech",
+          "heading": "科技与 AI",
+          "stories": [
+            {
+              "id": "tencent-hunyuan-hypa-physical-agent-20261229",
+              "title": "腾讯混元发布物理世界智能体 Hypa",
+              "excerpt": "腾讯混元推出面向物理世界的智能体 Hypa，基于 Hy4 训练出专攻机器人操作的 Hy4-Hypa。\n\n思路挺有意思：直接复用 Claude Code、Codex 这类编程智能体的框架，通过 /spec、/status、/observe、/act、/finish 五个接口操控机器人，不给仿真器特权信息。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-28",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "腾讯混元发布物理世界智能体 Hypa",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/048/787.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "moonshot-kimi-k32-flash-api-20261229",
+              "title": "Kimi K3.2 Flash 上线开放平台，五档推理强度可选",
+              "excerpt": "月之暗面把 Kimi K3.2 Flash 的 API 搬上了 Kimi 开放平台，支持 low 到 max 五档推理强度，官方推荐默认用 medium 或 high。\n\n价格是每百万 token 输入 2 元、输出 8 元，命中缓存输入只要 0.04 元。这个模型是 12 月 22 日刚推出的。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-28",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "Kimi K3.2 Flash 上线开放平台，五档推理强度可选",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/048/778.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "moore-threads-musa-s6000-20261229",
+              "title": "摩尔线程今明两天发 MTT S6000 等新品",
+              "excerpt": "摩尔线程公告，12 月 29 日至 30 日在北京办 MUSA 开发者大会，会发布新一代旗舰 GPU MTT S6000，面向云端大模型训练和推理。\n\n同场还有推理 GPU MTT T1000、全功能显卡 MTT S180 和专业显卡 MTT X500。不过公司也提醒，这些新产品还没形成销售收入。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-28",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "摩尔线程今明两天发 MTT S6000 等新品",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/048/773.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "openai-codex-cloud-ios-preview-20261229",
+              "title": "OpenAI 给 Codex Cloud 加了 iPhone 实时预览",
+              "excerpt": "OpenAI 给 Codex Cloud 新增 iPhone/iPad 应用实时预览，用自然语言就能在 iPhone 上开发 iOS 应用，不用自己配 Xcode，已向 ChatGPT Plus、Pro、Business 用户开放。\n\n预览在浏览器里跑，支持部分 SwiftUI；不过要原生构建、签名和装到手机上，还是得有一台跑 Xcode 的 Mac。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-29",
+              "region": "global",
+              "links": [
+                {
+                  "title": "OpenAI 给 Codex Cloud 加了 iPhone 实时预览",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/048/818.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "france-finance-ministry-cadastre-hack-20261229",
+              "title": "法国经济财政部遭黑客攻击，地籍数据被盗",
+              "excerpt": "法国公共财政总局发现地籍图查询系统被入侵，12 月 24 日起暂停了地籍门户网站的对外访问。\n\n被盗数据涉及 cadastre.gouv.fr 的用户账户，以及地块、房屋和业主信息；税务网站公共财政账户不受影响。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-29",
+              "region": "global",
+              "links": [
+                {
+                  "title": "法国经济财政部遭黑客攻击，地籍数据被盗",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/048/821.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "singapore-megaspeed-nvidia-charges-20261229",
+              "title": "新加坡成为全球首个指控 Megaspeed 的国家",
+              "excerpt": "新加坡依据反腐败法，对 Megaspeed 提出两项与 Nvidia 芯片流转相关的刑事指控，成为全球首个对这家公司提出指控的国家。\n\n美国那边也在调查 Megaspeed 是否违反出口管制、协助把 Nvidia 芯片运往中国。",
+              "type": "文章",
+              "source": "BBC、CNBC",
+              "date": "12-28",
+              "region": "global",
+              "links": [
+                {
+                  "title": "新加坡成为全球首个指控 Megaspeed 的国家",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+                  "lang": "en"
+                },
+                {
+                  "title": "新加坡成为全球首个指控 Megaspeed 的国家",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "markets",
+          "heading": "财经与市场",
+          "stories": [
+            {
+              "id": "state-council-2027-tariff-adjustment-20261229",
+              "title": "2027 年关税调整方案出炉，936 项商品享低税率",
+              "excerpt": "国务院关税税则委员会 12 月 28 日发布《2027 年关税调整方案》，自 2027 年 1 月 1 日起，对 936 项商品实施低于最惠国税率的进口暂定税率。\n\n降税覆盖燃料电池用气体扩散层等关键零部件、天青石等矿产资源、人工晶状体等医疗产品，还有饲料用虾粉等原料；高速针刺机、液晶玻璃基板、硝酸钡等则取消进口暂定税率。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-28",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "2027 年关税调整方案出炉，936 项商品享低税率",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/fortune/20261228/22162801a5ee44c3b45aab1606df777f/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "2027 年关税调整方案出炉，936 项商品享低税率",
+                  "site": "财政部",
+                  "href": "https://gss.mof.gov.cn/gzdt/zhengcejiedu/202612/t20261228_4007459.htm",
+                  "lang": "zh"
+                }
+              ],
+              "featured": true
+            },
+            {
+              "id": "a-share-turnover-18-month-low-20261229",
+              "title": "A股成交缩到 1.14 万亿元，创一年半新低",
+              "excerpt": "12 月 28 日 A 股三市成交 1.14 万亿元，比上一交易日少了近 940 亿元，是 2025 年 6 月 20 日以来新低，也是今年成交首次跌破 1.2 万亿元。\n\n指数方面，沪指收 3553.67 点、跌 0.11%，深成指跌 0.34%，创业板指涨 0.23%。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-28",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "A股成交缩到 1.14 万亿元，创一年半新低",
+                  "site": "证券时报",
+                  "href": "https://stcn.com/article/detail/4398840.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "power-market-trading-volume-20261229",
+              "title": "前 11 个月电力市场交易电量同比增长 18.7%",
+              "excerpt": "国家能源局数据：2026 年 1 至 11 月，全国电力市场交易电量 71564 亿千瓦时，同比增长 18.7%；其中 11 月交易 6646 亿千瓦时，同比增长 21.2%。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-28",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "前 11 个月电力市场交易电量同比增长 18.7%",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/fortune/20261228/69f4a35d2246450e90ccb337fe6c9e0b/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "us-stocks-close-lower-20261229",
+              "title": "美股三大指数集体收跌，半导体设备逆势涨",
+              "excerpt": "美股三大指数集体收跌，道指跌 0.11%，纳指跌 0.38%，标普 500 跌 0.16%。\n\n大型科技股普遍走低，特斯拉跌近 2%，谷歌、Anthropic、Meta 跌超 1%；半导体设备与材料板块涨幅居前，阿斯麦涨超 4%。",
+              "type": "文章",
+              "source": "财联社",
+              "date": "12-29",
+              "region": "global",
+              "links": [
+                {
+                  "title": "美股三大指数集体收跌，半导体设备逆势涨",
+                  "site": "财联社",
+                  "href": "https://www.cls.cn/detail/2575009",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "trump-canada-auto-tariff-threat-20261229",
+              "title": "特朗普威胁把对加拿大汽车关税提到 50%",
+              "excerpt": "特朗普 8 月曾威胁，自 1 月 1 日起把美国对加拿大汽车、卡车和零部件的关税提高到 50%，北美车企和供应商都在盯着谈判进展。",
+              "type": "文章",
+              "source": "CNBC",
+              "date": "12-28",
+              "region": "global",
+              "links": [
+                {
+                  "title": "特朗普威胁把对加拿大汽车关税提到 50%",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "trump-fed-dangerous-enemy-20261229",
+              "title": "特朗普称美联储是美国「最危险的敌人」",
+              "excerpt": "特朗普又开炮，说美联储是美国「最危险的敌人」，要求降低利率。美联储 12 月 9 日年内最后一次会议加息 25 个基点，联邦基金利率到了 4%–4.25%。\n\n他还给了一个理由：截至 2026 年 9 月的财年，利息支出高达 1.05 万亿美元。",
+              "type": "文章",
+              "source": "CNBC",
+              "date": "12-28",
+              "region": "global",
+              "links": [
+                {
+                  "title": "特朗普称美联储是美国「最危险的敌人」",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "general",
+          "heading": "综合热点",
+          "stories": [
+            {
+              "id": "npc-session-review-drafts-20261229",
+              "title": "全国人大常委会审议国有资产法、金融法等草案",
+              "excerpt": "十四届全国人大常委会第二十六次会议 12 月 28 日在京举行，赵乐际主持，审议国有资产法草案、刑事诉讼法修正草案、金融法草案等。\n\n其中国有资产法草案三审稿充实了境外国有资产管理、数据资产开发利用等内容。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-28",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "全国人大常委会审议国有资产法、金融法等草案",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/politics/leaders/20261228/7f2318ed687b4fcba11e4cd8fa2eb82f/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "yinchuan-bayanhaote-railway-open-20261229",
+              "title": "银巴铁路通车，巴彦浩特结束不通铁路的历史",
+              "excerpt": "12 月 28 日，银川至巴彦浩特铁路正式通车。这是国内首条时速 200 公里的单线高速铁路，内蒙古巴彦浩特从此告别不通铁路的历史。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-28",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "银巴铁路通车，巴彦浩特结束不通铁路的历史",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/local/20261228/d4e4e21c7b6942e4b65b1a38741037f8/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "sun-shaocheng-prosecution-bribery-20261229",
+              "title": "孙绍骋涉嫌受贿案被提起公诉",
+              "excerpt": "最高检通报：十四届全国人大社会建设委员会原副主任委员孙绍骋涉嫌受贿案，大庆市人民检察院已向大庆市中级人民法院提起公诉。\n\n检方指控他利用职务便利非法收受他人财物，数额特别巨大。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-28",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "孙绍骋涉嫌受贿案被提起公诉",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/legal/20261228/77e3e4d877f4412795e56aa78a681561/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "cuba-us-diplomatic-break-20261229",
+              "title": "古巴宣布与美国断绝外交关系",
+              "excerpt": "古巴外长罗德里格斯 28 日宣布，古巴与美国断绝外交关系，美国外交人员必须立即撤离。他说袭击发生在人口稠密地区，约 6000 人生命安全受到威胁，袭击前后古巴没有与美国谈判。\n\n特朗普则称对古巴军事行动目标已达成，不认为有必要采取更多行动，还提到国务卿鲁比奥可能与古巴高层会谈。安理会定于美东时间 29 日就古巴局势举行紧急会议，是俄罗斯和中国提请的。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-29",
+              "region": "global",
+              "links": [
+                {
+                  "title": "古巴宣布与美国断绝外交关系",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261229/803c1d81a84d46bd82e3db804de79a20/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "古巴宣布与美国断绝外交关系",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261229/4bc72ea9d20d489cbab0c0b57d7a76a4/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "古巴宣布与美国断绝外交关系",
+                  "site": "BBC",
+                  "href": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+                  "lang": "en"
+                }
+              ],
+              "featured": true
+            },
+            {
+              "id": "putin-missile-finland-airspace-20261229",
+              "title": "普京承认俄导弹因故障误入芬兰，称并非蓄意",
+              "excerpt": "普京 28 日说，一枚俄罗斯 KH-101 空射巡航导弹 23 日因技术故障偏离路线，误入芬兰领空并落在芬兰境内，俄方会彻查，强调并非蓄意。\n\n他当天与芬兰总统斯图布通了电话。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-29",
+              "region": "global",
+              "links": [
+                {
+                  "title": "普京承认俄导弹因故障误入芬兰，称并非蓄意",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261229/d07ac654ec62456aba9911d605af5932/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "japan-education-minister-resigns-20261229",
+              "title": "日本文部科学大臣关芳弘递交辞呈",
+              "excerpt": "日本文部科学大臣关芳弘 28 日向首相高市早苗递交辞呈，此前因邀请政府官员参加政治筹款活动等问题受到质疑。\n\n他是高市内阁成立以来第二名因丑闻辞职的阁僚。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-28",
+              "region": "global",
+              "links": [
+                {
+                  "title": "日本文部科学大臣关芳弘递交辞呈",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261228/a8459cb986fe416cba01b94c2485a70b/c.html",
+                  "lang": "zh"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-28",
       "label": "12月28日 · 周一",
       "coverage": "2026年12月27日—12月28日早间",
