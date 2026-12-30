@@ -11,6 +11,376 @@
   },
   "digests": [
     {
+      "id": "2026-12-30",
+      "label": "12月30日 · 周三",
+      "coverage": "2026年12月29日—12月30日早间",
+      "summary": "早安！安理会紧急会议声讨美国打击古巴，2027年“两新”政策出炉，摩尔线程发96GB显存新卡，谷歌Gemini 4代码失窃，寒潮也来了。",
+      "categories": [
+        {
+          "id": "tech",
+          "heading": "科技与 AI",
+          "stories": [
+            {
+              "id": "moore-threads-mtt-s180-20261230",
+              "title": "摩尔线程发布 MTT S180，塞进 96GB 超大显存",
+              "excerpt": "摩尔线程 12 月 29 日在 MUSA 开发者大会上发布新显卡 MTT S180，定位第四代 GPU，号称智能时代首款全功能 GPU，显存直接给到 96GB。\n\n参数上，渲染算力可达 57.6 TFLOPS，稠密 AI 算力可达 920 TFLOPS，显存带宽可达 920GB/s，官方称本地跑大模型、专业设计仿真和 3A 游戏大作都能畅玩。昨天刚预告“今明两天发新品”，今天新卡就正式来了。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-29",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "96GB 超大显存！摩尔线程 MTT S180 全功能显卡发布，3A 游戏大作全部畅玩",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/048/936.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "bytedance-seedworld-20261230",
+              "title": "字节跳动推出世界模型 SeedWorld",
+              "excerpt": "字节跳动正式推出世界模型 SeedWorld，还在探索“可编程世界模型”新范式，能生成高真实感、带原生音效、几何结构清晰的动态世界。\n\n用户可以精准控制场景空间布局、物体运动、相机视角和事件逻辑，还能把多个静态场景串成随时间变化的 4D 世界。官方称它在物理预测、视听物理、相机控制、交互导航、长时模拟等多项公开世界模型基准测试中拿到最佳成绩。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-29",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "字节跳动发布 SeedWorld 世界模型",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/049/429.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "chixiao-fusion-breakthrough-20261230",
+              "title": "“赤霄”再出鞘，“人造太阳”核心测试装置新突破",
+              "excerpt": "中科院合肥物质科学研究院的超导直线等离子体装置“赤霄”再次取得重大参数突破，实现连续稳定运行，性能达到国际领先水平，本轮实验拿到每平方米每秒 10 的 25 次方粒子流，参数量级跃升。\n\n这个装置用来模拟未来聚变堆偏滤器的极端环境，给候选材料筛选和部件优化提供实验支撑。2025 年 1 月它通过验收时还是每平方米每秒 10 的 24 次方，当时我国是继荷兰之后第二个拥有这类装置的国家。",
+              "type": "文章",
+              "source": "新华社",
+              "date": "12-29",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "“赤霄”再出鞘 中国“人造太阳”核心测试装置取得新突破",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/tech/20261229/eb81b12d08454475a56259f0c0ab923c/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "gemini-4-code-stolen-20261230",
+              "title": "谷歌两款 Gemini 4 模型部分代码失窃，FBI 介入",
+              "excerpt": "谷歌披露，黑客利用员工登录凭证方面的漏洞攻入系统，拿到了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本。圣诞假期期间谷歌发现系统遭入侵，随即阻断访问，FBI 也参与了调查。\n\n谷歌称尚未发现模型被篡改或客户数据、训练数据被访问的迹象，不过消息公布当天股价在纽约市场跌了 1.6%。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-30",
+              "region": "global",
+              "links": [
+                {
+                  "title": "谷歌两款 Gemini 4 模型部分代码失窃，FBI 介入",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/049/450.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "ai-ceos-congress-testimony-20261230",
+              "title": "五大 AI 巨头掌门人明年 2 月赴美国会作证",
+              "excerpt": "据彭博社，OpenAI、Anthropic、Alphabet、Meta 和 SpaceX 五家公司的 CEO，将在 2027 年 2 月 9 日出席美国众议院听证会，就 AI 技术安全问题作证，马斯克、奥尔特曼、阿莫迪、扎克伯格和皮查伊都在名单上。\n\n众议院能源与商务委员会主席帕隆表示，美国民众希望国会为 AI 制定规则，委员会已准备好出台严格且具有法律约束力的安全标准。这次没有发出传票，五大 CEO 均已同意出席。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-30",
+              "region": "global",
+              "links": [
+                {
+                  "title": "五大 AI 巨头掌门人明年2月赴美国国会作证",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/049/449.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "House Democrats AI hearing Musk Altman Zuckerberg",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+                  "lang": "en"
+                }
+              ]
+            },
+            {
+              "id": "anthropic-claude-fraud-test-apology-20261230",
+              "title": "Claude 桌面版“防欺诈测试”惹争议，Anthropic 工程师道歉",
+              "excerpt": "Anthropic 悄然在 Claude 桌面版里开展防欺诈测试，被批评者质疑堪比间谍软件，一名工程师随后公开道歉。测试 12 月 15 日启动、27 日结束，使用桌面版的 Free、Pro、Max 和 Ultra 账户中不到 10% 参与。\n\n公司称测试没有读取聊天记录、文档或输入内容，正在删除已收集的信息，并承认代码功能超出测试需要；Claude 的 iOS 和 Android 客户端里也发现了类似测试代码，正在一并清除。",
+              "type": "文章",
+              "source": "IT之家",
+              "date": "12-30",
+              "region": "global",
+              "links": [
+                {
+                  "title": "Anthropic 工程师就 Claude 桌面版防欺诈测试致歉",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/049/444.htm",
+                  "lang": "zh"
+                },
+                {
+                  "title": "Anthropic Claude desktop fraud test privacy backlash",
+                  "site": "CNBC",
+                  "href": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+                  "lang": "en"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "markets",
+          "heading": "财经与市场",
+          "stories": [
+            {
+              "id": "two-new-policy-2027-20261230",
+              "title": "2027 年“两新”政策出炉，新能源车置换最高补 2 万元",
+              "excerpt": "国家发展改革委、财政部印发通知，2027 年继续实施大规模设备更新和消费品以旧换新政策，突出精准化精细化。设备更新总体延续并优化 2026 年支持领域，强化住宅电梯更新、老旧小区加装电梯、货车和船舶新能源替代，还新增住宅二次供水设施、城市管理运维车辆、生态环境监测设备等。\n\n以旧换新方面，个人报废、置换名下乘用车或皮卡车并购置新能源车的，分别按车价 12%、8% 给予补助，每辆最高 2 万元、1.5 万元；直接新购的按车价 6% 补助，每辆最高 1.3 万元。同时还支持家庭安全节能适老改造和家庭清洁机器人购置，手机等品类则不再进入国补范围。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-30",
+              "region": "cn",
+              "featured": true,
+              "links": [
+                {
+                  "title": "2027年“两新”政策出炉",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4400928.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "两部门部署2027年大规模设备更新和消费品以旧换新政策",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/fortune/20261229/5cb5bef456eb441581bb3d54dbc6f5b4/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "2027年“两新”政策发布",
+                  "site": "IT之家",
+                  "href": "https://www.ithome.com/1/049/394.htm",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "chinext-market-making-20261230",
+              "title": "创业板做市商制度正式落地",
+              "excerpt": "12 月 29 日，深交所发布《深圳证券交易所创业板股票做市交易业务细则》，创业板做市商制度正式落地；同日上交所也发布修订后的科创板股票做市业务指南，优化做市商管理。\n\n业内指出，创业板引入做市商有望带来增量资金，提升流动性，降低价格波动。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-30",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "创业板做市商制度正式落地",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4400930.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "four-loan-interest-subsidies-extended-20261230",
+              "title": "四类贷款贴息政策延续实施至 2027 年底",
+              "excerpt": "财政部等六部门 12 月 29 日发布通知，中小微企业贷款贴息、设备更新贷款贴息、服务业经营主体贷款贴息、个人消费贷款贴息这四类政策，延续实施至 2027 年 12 月 31 日，并将扩大部分贴息政策经办机构范围。\n\n服务业经营主体贷款贴息在已支持餐饮住宿、健康、养老等 11 类消费领域的基础上，把相关生活性服务业也纳入进来，教育培训、婚姻服务、房屋中介等领域都在列。",
+              "type": "文章",
+              "source": "新华社",
+              "date": "12-30",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "六部门：四类贷款贴息政策延续实施至2027年底",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/fortune/20261230/aab9b5b30da64b21bdf2652d8cc90fff/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "us-stocks-storage-losses-20261230",
+              "title": "美股三大指数收跌，存储芯片股领跌",
+              "excerpt": "隔夜美股三大指数集体收跌，道指跌 0.05%，纳指跌 0.61%，标普 500 跌 0.34%。科技股普跌，ARM 跌近 4%，英伟达、英特尔、谷歌、博通、AMD 都跌超 1%。\n\n存储板块跌幅居前，美光科技跌超 4%，SK 海力士跌超 3%，西部数据跌超 2%；油气板块倒是走高。纳斯达克中国金龙指数收跌 3.79%。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-30",
+              "region": "global",
+              "links": [
+                {
+                  "title": "美股三大指数集体收跌，存储板块跌幅居前",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4400983.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "qatar-lng-ship-hormuz-attack-20261230",
+              "title": "卡塔尔一艘 LNG 运输船在霍尔木兹海峡遭袭",
+              "excerpt": "卡塔尔天然气运输公司 29 日发声明称，一艘液化天然气运输船 28 日在通过霍尔木兹海峡时被多个不明物体击中，船体受损，所幸未造成人员伤亡，遭袭船只为“布萨姆拉”号。\n\n至于击中船只的物体究竟是什么，声明里没有说明。",
+              "type": "文章",
+              "source": "新华社",
+              "date": "12-30",
+              "region": "global",
+              "links": [
+                {
+                  "title": "卡塔尔一艘液化天然气运输船在霍尔木兹海峡遭袭",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261230/a9d805693c5a495a86a2f747b31b0d33/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "lng-ships-reroute-cuba-20261230",
+              "title": "美国打击古巴后，已有两艘 LNG 运输船改道",
+              "excerpt": "美国对古巴发动军事打击后，海上能源运输也受到波及：已有两艘液化天然气运输船改变航向，避开佛罗里达海峡，转向尤卡坦海峡。\n\n目前仍有 6 艘液化天然气运输船在佛罗里达海峡航行。",
+              "type": "文章",
+              "source": "证券时报",
+              "date": "12-30",
+              "region": "global",
+              "links": [
+                {
+                  "title": "美袭击古巴后已有两艘液化天然气运输船改道",
+                  "site": "证券时报",
+                  "href": "https://www.stcn.com/article/detail/4400996.html",
+                  "lang": "zh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "general",
+          "heading": "综合热点",
+          "stories": [
+            {
+              "id": "cold-wave-blue-alert-20261230",
+              "title": "寒潮蓝色预警：中东部大部降温 6～8℃",
+              "excerpt": "中央气象台 12 月 30 日 06 时发布寒潮蓝色预警，预计 30 日 08 时至 2027 年 1 月 3 日 08 时，中东部大部气温普遍下降 6～8℃，西北地区东部、华北西部和北部、内蒙古、东北地区、黄淮东部等地下降 8～12℃，内蒙古中东部、黑龙江、吉林东部等地部分地区降幅 12～14℃，局地超 16℃。\n\n到 1 月 3 日早晨，最低气温 0℃ 线将南压到贵州南部至江南中部一带，跨年这几天出门记得多穿点。",
+              "type": "文章",
+              "source": "新华网",
+              "date": "12-30",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "中央气象台发布寒潮蓝色预警",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/politics/20261230/e678be6e75da4ff790e0b79e49fb7f8e/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "monoclonal-antibody-national-procurement-20261230",
+              "title": "单抗类生物药首次全国集采，8 个品种全部采购成功",
+              "excerpt": "单抗类生物药首次全国集采 12 月 29 日在安徽合肥开标，阿达木单抗、贝伐珠单抗、曲妥珠单抗、利妥昔单抗等 8 个单抗注射剂品种全部采购成功，全国 7000 余家医药机构参与，采购需求量 1460 多万支。\n\n25 家企业的 50 个产品投标，最终 24 家企业的 45 个产品拟中选，预计患者 2027 年 6 月底前就能用上中选药品。",
+              "type": "文章",
+              "source": "新华社",
+              "date": "12-29",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "单抗类生物药首次全国集采",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/politics/20261229/b034d30cef7e4474a23699cd26823820/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "shi-moujun-heilongjiang-acting-governor-20261230",
+              "title": "石谋军任黑龙江省代省长",
+              "excerpt": "黑龙江省第十四届人大常委会第三十二次会议 12 月 29 日决定，接受梁惠玲辞去黑龙江省人民政府省长职务的请求，任命石谋军为黑龙江省人民政府副省长、代理省长。",
+              "type": "文章",
+              "source": "新华社",
+              "date": "12-29",
+              "region": "cn",
+              "links": [
+                {
+                  "title": "石谋军任黑龙江省代省长",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/politics/20261229/7d943431d16a45fbaf7ac7ebcfcc9839/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "un-security-council-cuba-emergency-meeting-20261230",
+              "title": "安理会就古巴局势开紧急会议，中方强烈谴责美国军事打击",
+              "excerpt": "联合国安理会 29 日就古巴局势举行紧急会议。秘书长古特雷斯再次谴责美国对古巴的军事打击，呼吁不要再采取进一步军事行动；中国、俄罗斯、英国、法国等都谴责或反对美国此次军事行动。\n\n中国常驻联合国代表傅聪表示，28 日凌晨美国悍然对古巴发动军事打击，侵犯古巴主权、严重违反国际法，中方予以强烈谴责，敦促美方立即停止军事行动。英国代表也说，没有国际法证据能够为美国军事打击古巴提供正当性。这是继 28 日古巴宣布与美国断交后，这场风波的又一新进展。",
+              "type": "文章",
+              "source": "新华社",
+              "date": "12-30",
+              "region": "global",
+              "featured": true,
+              "links": [
+                {
+                  "title": "联合国安理会就古巴局势举行紧急会议",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261230/0a1b343b344e48ccbbf3c90ec8251ab6/c.html",
+                  "lang": "zh"
+                },
+                {
+                  "title": "中方强烈谴责美国军事打击古巴",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261230/7b2a6c71af8e4325a183b93427ec7474/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "russia-ukraine-pow-exchange-1400-20261230",
+              "title": "俄乌将交换 1400 名被俘人员，新年停火将生效",
+              "excerpt": "俄罗斯总统助理梅金斯基 29 日说，30 日至 31 日，俄乌双方将按“700 人对 700 人”方式交换总共 1400 名被俘人员。特朗普也表示，双方将于 30 日和 31 日在白俄罗斯分别向对方移交 700 名被俘人员。\n\n另外，俄乌新年停火将于莫斯科时间 31 日零时 1 分生效。",
+              "type": "文章",
+              "source": "新华社",
+              "date": "12-30",
+              "region": "global",
+              "links": [
+                {
+                  "title": "俄乌将交换1400名被俘人员",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/20261230/9a8f6cef849944c1b2d04e6a1503fb4d/c.html",
+                  "lang": "zh"
+                }
+              ]
+            },
+            {
+              "id": "spain-king-nominates-feijoo-20261230",
+              "title": "西班牙国王提名费霍为首相候选人",
+              "excerpt": "西班牙众议院 29 日宣布，国王费利佩六世当天提名人民党主席阿尔韦托·努涅斯·费霍为首相候选人。",
+              "type": "文章",
+              "source": "新华社",
+              "date": "12-29",
+              "region": "global",
+              "links": [
+                {
+                  "title": "西班牙国王提名费霍为首相候选人",
+                  "site": "新华网",
+                  "href": "https://www.news.cn/world/20261230/a27d41d369374a4895102b159002b6a9/c.html",
+                  "lang": "zh"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-29",
       "label": "12月29日 · 周二",
       "coverage": "2026年12月28日—12月29日早间",
